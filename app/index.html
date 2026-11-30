@@ -1,5 +1,10 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0f17">
 <title>ScreenScout</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600&display=swap">
@@ -140,6 +145,8 @@ table.pr tr:last-child td { border-bottom: 0; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 
+</head>
+<body>
 <div id="app">
   <header class="top"><div class="pad hrow" id="hdr"></div></header>
   <main class="pad" id="main"></main>
@@ -684,3 +691,5 @@ window.addEventListener("hashchange", () => { const h = location.hash.slice(1); 
 window.__ss = { get S() { return S; }, SHOWS: () => SHOWS, filmStatus, FILMS, CINEMAS };
 init();
 </script>
+</body>
+</html>
