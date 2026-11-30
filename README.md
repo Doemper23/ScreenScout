@@ -4,14 +4,26 @@ Ez a repó a brief első, **tesztelhető szelete**:
 
 | Mappa | Tartalom | Állapot |
 |---|---|---|
-| `app/index.html` | Mobil-első, sötét módú kliens (HU/EN), önálló fájl. Műsor, szűrők, filmstátuszok, mozi-adatlapok, jegyárak, watchlist, push-szimuláció, Pro-kapu. | Működik, **demóadattal** |
-| `backend/src/titleParser.js` | Film-azonosítás 1. lépés: nyelv- és formátumjelzők kinyerése a mozi nyers címéből + TMDB-egyeztetés (bigram-hasonlóság, küszöb alatt kézi review). | Működik, 8 teszt (`cd backend && npm test`) |
-| `backend/db/schema.sql` | PostgreSQL séma: mozi, film, vetítés, idősoros jegyár, watchlist, kattintásmérés, scrape-futások, kiemelt slotok. | Séma, nincs migrációs eszköz |
+| `app/index.html` | Mobil-első, sötét módú kliens (HU/EN). Az `app/data/showtimes.json`-t olvassa; ahol egy mozinál nincs adat, ott ezt jelzi, kitalált műsort nem tölt fel. | Működik, **valós adattal** (5 / 14 mozi) |
+| `app/data/showtimes.json` | A scraperek kimenete: vetítések + mozinkénti státusz (`ok` / `structure_changed` / `error` / `disabled`), utolsó futás. | Generált, ne szerkeszd |
+| `backend/src/scrapers/` | Közös adapterkeret (`core.js`, `http.js`) és mozinkénti adapterek; `registry.js` a 14 mozi listája. | Lásd `docs/sources.md` |
+| `backend/src/titleParser.js` | Film-azonosítás 1. lépés: nyelv- és formátumjelzők kinyerése a nyers címből + TMDB-egyeztetés. | Működik |
+| `backend/scripts/scrape.js` | Lefuttatja az összes adaptert, és kiírja a JSON-t (csak akkor ír, ha az adat változott). | Működik |
+| `backend/test/` | Tesztek, valós fixture-ökkel (`backend/test/fixtures/`). | `cd backend && npm test` |
+| `backend/db/schema.sql` | PostgreSQL séma. | Séma, nincs migrációs eszköz |
+| `.github/workflows/scrape.yml` | Ütemezés: kedd/szerda 14–20 UTC óránként, egyébként napi 3×; változáskor commitolja a JSON-t. | Az alapértelmezett ágon fut |
+| `docs/sources.md` | Mozinkénti forrás, robots.txt, felhasználási feltételek, döntés. | |
+
+## Mozik állapota (2026-11-30)
+- **Működik:** Cinema MOM, ETELE Cinema, GOBUDA Mozi, Uránia, Cirko-Gejzír.
+- **Szándékosan nincs scraper (feltételek tiltják, írásbeli engedély kell):** Cinema City Arena/WestEnd/Allee; Puskin, Művész, Toldi, Tabán, Kino Cafe (Budapest Film Zrt.).
+- **Nincs forrás:** Bem Mozi.
+- A Mom Park mozi már nem Cinema City, hanem önálló Cinema MOM.
 
 ## Ami még nincs meg (szándékosan nem színlelem)
-- **Valódi scraperek.** A mozik oldalait nem elemeztem; az app adata generált minta (`SPECS` az `index.html`-ben). A deep-linkek `*.example` címek.
-- Natív iOS/Android build, Apple/Google bejelentkezés, FCM/APNs, RevenueCat, Redis: az app ezeket csak szimulálja (profil → fejlesztői demó).
-- TMDB-hívás (API-kulcs kell).
+- A fenti 9 mozi adata. Jegyár csak a GOBUDA és a Cinema MOM vetítéseinél van (a mozi saját rendelőoldaláról); máshol az app „nincs adat”-ot mutat.
+- Film-összepárosítás: egyelőre a tisztított cím alapján (TMDB-kulcs nincs), ezért a más nyelvű címvariánsok külön filmként jelennek meg. Műfaj, hossz, leírás, plakát nincs.
+- Távolság-rendezés (nincs ellenőrzött koordináta), push-értesítés, natív build, bejelentkezés, fizetés: az app ezeket nem valósítja meg; a Pro/belépés gombok „demó”-ként vannak jelölve.
 
 ## Javasolt stack a brief 6.1 pontjához
 - Mobil: **React Native (Expo)**; a jelenlegi kliens logikája (szűrők, státuszok, árszámítás) közvetlenül portolható.
@@ -19,4 +31,7 @@ Ez a repó a brief első, **tesztelhető szelete**:
 - Push: FCM (Android) + APNs (iOS), Expo Notifications vagy közvetlen; a szabálymotor a `watchlist_item.rules` alapján fut vetítés-diff után.
 
 ## Futtatás
-`app/index.html` böngészőben megnyitható. Tesztek: `cd backend && npm test`.
+- App: a `app/` mappát szolgáld ki HTTP-n (pl. `cd app && python3 -m http.server`), mert a `data/showtimes.json`-t `fetch`-sel tölti be; fájlként megnyitva hibaüzenetet ad.
+- Tesztek: `cd backend && npm test` (hálózat nélkül, fixture-ökkel).
+- Scraper: `node backend/scripts/scrape.js` (Node 22+). Proxy mögött: `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=<ca-bundle> node backend/scripts/scrape.js`.
+- A `lastRunAt` mező azt az utolsó futást jelöli, amely az adatot módosította; változatlan adatnál a fájl nem íródik újra (nincs zajos commit).

@@ -97,6 +97,9 @@ nav.tabs button[aria-current="page"]::before { content: ""; position: absolute; 
 .st.sold { opacity: .55; }
 .st.sold b { text-decoration: line-through; }
 
+.banner { margin: 8px 0 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.nodata { color: var(--muted); font-style: italic; font-weight: 400; font-size: 10.5px; }
+.pill.err { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 40%, var(--line)); }
 .empty { text-align: center; color: var(--muted); padding: 40px 20px; }
 .searchbox { display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 0 12px; height: 44px; margin-block: 10px; }
 .searchbox input { flex: 1; min-width: 0; background: none; border: 0; color: var(--fg); font: inherit; height: 100%; }
@@ -162,217 +165,146 @@ table.pr tr:last-child td { border-bottom: 0; }
 const I18N = {
   hu: {
     program: "Műsor", films: "Filmek", cinemas: "Mozik", watchlist: "Figyelő", profile: "Profil",
-    today: "Ma", filters: "Szűrők", sort: "Rendezés", s_time: "Idő", s_dist: "Távolság", s_price: "Ár",
+    today: "Ma", filters: "Szűrők", sort: "Rendezés", s_time: "Idő", s_price: "Ár",
     noShows: "Nincs találat erre a napra és szűrésre.", clearFilters: "Szűrők törlése",
-    lang: "Nyelv", format: "Formátum", type: "Mozitípus", district: "Kerület", daypart: "Napszak", maxkm: "Max. távolság",
-    OV: "Eredeti nyelv + felirat", DUB: "Magyar szinkron", "SUB-EN": "Angol felirat", HU: "Magyar nyelvű",
-    ov_s: "OV", dub_s: "Szinkron", sub_s: "Egyéb felirat", hu_s: "Magyar",
-    multiplex: "Multiplex", art: "Art mozi", all: "Mind", any: "Bármekkora",
+    lang: "Nyelv", format: "Formátum", type: "Mozitípus", district: "Kerület", daypart: "Napszak",
+    OV: "Eredeti nyelv", DUB: "Magyar szinkron", "SUB-EN": "Angol felirat", HU: "Magyar nyelvű",
+    ov_s: "OV", dub_s: "Szinkron", sub_s: "Angol felirat", hu_s: "Magyar",
+    multiplex: "Multiplex", art: "Art mozi", all: "Mind",
     morning: "Délelőtt", afternoon: "Délután", evening: "Este", late: "Késő este",
-    st_now: "Műsoron", st_last: "Utolsó vetítések", st_presale: "Elővétel elindult", st_soon: "Hamarosan érkezik", st_none: "Jelenleg nincs műsoron",
-    thisWeek: "{n} vetítés ezen a héten", firstShow: "Első vetítés: {d}", releases: "Premier: {d}",
     searchPh: "Film keresése…", showtimes: "Vetítések", nextShows: "Következő vetítések",
-    addWatch: "Figyelőre", watching: "Figyelve", removeWatch: "Levétel a figyelőről",
-    rules: "Értesítési szabályok", r_presale: "Elővétel indul", r_rerun: "Újravetítés / különleges esemény",
-    r_last: "Utolsó esély (heti vetítésszám zuhan)", r_fmt: "Csak OV vagy prémium formátum", r_price: "Kedvezmény- és árfigyelő",
-    pro: "Pro", proOnly: "Pro funkció", free: "Ingyenes",
+    addWatch: "Figyelőre", watching: "Figyelve",
+    pro: "Pro", free: "Ingyenes",
     watchLimit: "Az ingyenes csomagban legfeljebb {n} filmet figyelhetsz.", upgrade: "Pro aktiválása (demó)",
-    proTitle: "ScreenScout Pro", proBody: "Korlátlan figyelőlista, azonnali prioritásos push, formátum- és mozi-specifikus szabályok, ár- és kedvezményriasztás.",
+    proTitle: "ScreenScout Pro (demó)", proBody: "Korlátlan figyelőlista. A push-értesítés még nincs megvalósítva.",
     watchEmpty: "Még nincs figyelt filmed. Nyiss meg egy filmet, és koppints a „Figyelőre” gombra.",
-    feed: "Értesítések", feedEmpty: "Még nincs értesítés. A Profil → Fejlesztői demó alatt szimulálhatsz egy scraper-futást.",
-    guest: "Vendég mód", guestNote: "A műsor, filmkereső és mozi-adatlapok belépés nélkül működnek. A figyelőlista és a push szinkronizálásához jelentkezz be.",
-    signedIn: "Bejelentkezve (demó): {m}", signOut: "Kijelentkezés", apple: "Folytatás Apple-lel", google: "Folytatás Google-lal", email: "Folytatás e-maillel",
-    language: "Nyelv / Language", theme: "Téma", location: "Helyzetem", gps: "GPS használata", loc_deak: "Deák Ferenc tér", loc_blaha: "Blaha Lujza tér", loc_mom: "Széll Kálmán tér", loc_arena: "Népliget", loc_buda: "Móricz Zsigmond körtér",
-    address: "Cím", halls: "Termek", tech: "Technika", concession: "Büfé", discountDays: "Kedvezményes napok", prices: "Jegyárak", priceTrend: "Teljes árú jegy, utolsó 12 hét",
-    t_full: "Teljes árú", t_student: "Diák", t_senior: "Nyugdíjas", t_child: "Gyermek", t_vip: "VIP / prémium szék", t_glasses: "3D szemüveg felár",
-    buy: "Jegyvásárlás a mozi oldalán", copyUrl: "Link másolása", hall: "Terem", total: "Fizetendő (teljes árú)", discountApplied: "Kedvezmény ({l}) beszámítva",
-    soldOut: "Telt ház", sampleData: "Demóadat: a filmek, vetítések és árak példák, nem valós mozis adatok.",
-    clicks: "Kimenő kattintás (B2B)", ops: "Üzemeltetői nézet (demó)", scraper: "Scraper-állapot", simulate: "Következő scraper-futás szimulálása", simDone: "Minden esemény lefutott. Visszaállítás:", reset: "Demó visszaállítása",
-    proToggle: "Pro előfizetés (RevenueCat helyett demó kapcsoló)", close: "Bezár", back: "Vissza", distanceKm: "{n} km",
-    ev_presale: "Elindult az elővétel", ev_rerun: "Újravetítés érkezett", ev_last: "Utolsó esély", ev_fmt: "Új OV / prémium vetítés", ev_price: "Árváltozás", alert: "Riasztás",
-    ev_notWatched: "Nem figyelt film, nem ment push", ev_proBlocked: "Pro szabály, ingyenes fiókon nem aktív", sentTo: "Push elküldve",
-    structChanged: "Oldalstruktúra megváltozott", okRun: "OK", lastRun: "Utolsó futás",
-    perWeek: "vetítés / hét", noWatchRule: "Nincs bekapcsolt szabály", filmsAll: "Minden film", showing: "Műsoron", upcoming: "Hamarosan", past: "Nincs műsoron",
+    notifNote: "Push-értesítés még nincs bekötve: a figyelőlista egyelőre csak ezen az eszközön tárolódik.",
+    guest: "Vendég mód", guestNote: "A műsor, filmkereső és mozi-adatlapok belépés nélkül működnek.",
+    signedIn: "Bejelentkezve (demó): {m}", signOut: "Kijelentkezés", apple: "Folytatás Apple-lel (demó)", google: "Folytatás Google-lal (demó)", email: "Folytatás e-maillel (demó)",
+    language: "Nyelv / Language", theme: "Téma",
+    address: "Cím", website: "Weboldal", prices: "Jegyárak", noData: "nincs adat",
+    buy: "Jegyvásárlás a mozi oldalán", copyUrl: "Link másolása", hall: "Terem",
+    clicks: "Kimenő kattintás (csak ezen az eszközön)", ops: "Adatforrások állapota", proToggle: "Pro előfizetés (demó kapcsoló)", close: "Bezár", back: "Vissza",
+    structChanged: "Az oldal szerkezete megváltozott", okRun: "OK", errRun: "Hiba", disabled: "Nincs adat", lastChange: "Adat utolsó változása", lastOk: "Utolsó sikeres futás",
+    nShows: "{n} vetítés", showsNext: "{n} vetítés a következő napokban", noShowsFilm: "Jelenleg nincs vetítés az elérhető mozikban.",
+    loadFail: "A vetítési adat nem tölthető be (data/showtimes.json). Nincs tartalék adat: az app nem tölt fel kitalált műsort. Nyisd meg az appot weboldalként (nem fájlként).",
+    coverage: "Valós adat: {ok} / {all} moziból. A többi mozinál nincs adat, ezeket nem pótoljuk kitalált műsorral.",
+    cinemaNoData: "Ennél a moziénál nincs adat.", reason: "Ok", stale: "Az adat régi lehet (utolsó változás: {d}).",
+    priceNote: "A jegyár a mozi saját foglalási oldaláról származik. Online vásárláskor kényelmi díj ({fee}) is felszámítható.",
+    priceNone: "Ennél a vetítésnél nincs ár-adat (a mozi forrása nem közöl árat).",
+    priceNoneCinema: "Mozi-szintű árlistát nem töltünk be. Ár csak ott jelenik meg, ahol a mozi foglalási oldala vetítésenként közli (GOBUDA, Cinema MOM).",
+    priceFrom: "érvényes {d}-től", t_full: "Teljes árú", t_reduced: "Kedvezményes", unknownLang: "nyelv: nincs adat", unknownHall: "terem: nincs adat",
+    matchNote: "A filmek összevonása egyelőre a tisztított cím alapján történik (TMDB még nincs bekötve), ezért ugyanaz a film különböző címváltozatokkal külön szerepelhet.",
+    cinemasShown: "Mozik:", showing: "Műsoron",
   },
   en: {
     program: "Showtimes", films: "Films", cinemas: "Cinemas", watchlist: "Watchlist", profile: "Profile",
-    today: "Today", filters: "Filters", sort: "Sort", s_time: "Time", s_dist: "Distance", s_price: "Price",
+    today: "Today", filters: "Filters", sort: "Sort", s_time: "Time", s_price: "Price",
     noShows: "No screenings for this day and filter.", clearFilters: "Clear filters",
-    lang: "Language", format: "Format", type: "Cinema type", district: "District", daypart: "Time of day", maxkm: "Max distance",
-    OV: "Original + Hungarian subs", DUB: "Hungarian dub", "SUB-EN": "English subtitles", HU: "Hungarian-language",
-    ov_s: "OV", dub_s: "Dubbed", sub_s: "Other subs", hu_s: "Hungarian",
-    multiplex: "Multiplex", art: "Art house", all: "All", any: "Any",
+    lang: "Language", format: "Format", type: "Cinema type", district: "District", daypart: "Time of day",
+    OV: "Original language", DUB: "Hungarian dub", "SUB-EN": "English subtitles", HU: "Hungarian-language",
+    ov_s: "OV", dub_s: "Dubbed", sub_s: "English subs", hu_s: "Hungarian",
+    multiplex: "Multiplex", art: "Art house", all: "All",
     morning: "Morning", afternoon: "Afternoon", evening: "Evening", late: "Late night",
-    st_now: "Now showing", st_last: "Last screenings", st_presale: "Presale open", st_soon: "Coming soon", st_none: "Not currently showing",
-    thisWeek: "{n} screenings this week", firstShow: "First screening: {d}", releases: "Release: {d}",
     searchPh: "Search films…", showtimes: "Screenings", nextShows: "Next screenings",
-    addWatch: "Watch", watching: "Watching", removeWatch: "Remove from watchlist",
-    rules: "Notification rules", r_presale: "Presale starts", r_rerun: "Re-release / special event",
-    r_last: "Last chance (weekly screenings collapse)", r_fmt: "Only OV or premium format", r_price: "Discount and price alerts",
-    pro: "Pro", proOnly: "Pro feature", free: "Free",
+    addWatch: "Watch", watching: "Watching",
+    pro: "Pro", free: "Free",
     watchLimit: "The free plan allows up to {n} watched films.", upgrade: "Activate Pro (demo)",
-    proTitle: "ScreenScout Pro", proBody: "Unlimited watchlist, instant priority push, format- and cinema-specific rules, price and discount alerts.",
+    proTitle: "ScreenScout Pro (demo)", proBody: "Unlimited watchlist. Push notifications are not implemented yet.",
     watchEmpty: "No watched films yet. Open a film and tap “Watch”.",
-    feed: "Notifications", feedEmpty: "Nothing yet. Simulate a scraper run under Profile → Developer demo.",
-    guest: "Guest mode", guestNote: "Showtimes, film search and cinema pages work without an account. Sign in to sync your watchlist and push.",
-    signedIn: "Signed in (demo): {m}", signOut: "Sign out", apple: "Continue with Apple", google: "Continue with Google", email: "Continue with email",
-    language: "Language / Nyelv", theme: "Theme", location: "My location", gps: "Use GPS", loc_deak: "Deák Ferenc tér", loc_blaha: "Blaha Lujza tér", loc_mom: "Széll Kálmán tér", loc_arena: "Népliget", loc_buda: "Móricz Zsigmond körtér",
-    address: "Address", halls: "Screens", tech: "Technology", concession: "Concessions", discountDays: "Discount days", prices: "Ticket prices", priceTrend: "Full price ticket, last 12 weeks",
-    t_full: "Full price", t_student: "Student", t_senior: "Senior", t_child: "Child", t_vip: "VIP / premium seat", t_glasses: "3D glasses fee",
-    buy: "Buy on the cinema’s site", copyUrl: "Copy link", hall: "Screen", total: "You pay (full price)", discountApplied: "Discount ({l}) applied",
-    soldOut: "Sold out", sampleData: "Demo data: films, screenings and prices are examples, not real cinema data.",
-    clicks: "Outbound clicks (B2B)", ops: "Operator view (demo)", scraper: "Scraper status", simulate: "Simulate next scraper run", simDone: "All events played. Reset:", reset: "Reset demo",
-    proToggle: "Pro subscription (demo switch instead of RevenueCat)", close: "Close", back: "Back", distanceKm: "{n} km",
-    ev_presale: "Presale started", ev_rerun: "Re-release announced", ev_last: "Last chance", ev_fmt: "New OV / premium screening", ev_price: "Price change", alert: "Alert",
-    ev_notWatched: "Film not watched, no push sent", ev_proBlocked: "Pro rule, inactive on free account", sentTo: "Push sent",
-    structChanged: "Page structure changed", okRun: "OK", lastRun: "Last run",
-    perWeek: "screenings / week", noWatchRule: "No rule enabled", filmsAll: "All films", showing: "Now showing", upcoming: "Upcoming", past: "Not showing",
+    notifNote: "Push notifications are not wired up yet: the watchlist is stored on this device only.",
+    guest: "Guest mode", guestNote: "Showtimes, film search and cinema pages work without an account.",
+    signedIn: "Signed in (demo): {m}", signOut: "Sign out", apple: "Continue with Apple (demo)", google: "Continue with Google (demo)", email: "Continue with email (demo)",
+    language: "Language / Nyelv", theme: "Theme",
+    address: "Address", website: "Website", prices: "Ticket prices", noData: "no data",
+    buy: "Buy on the cinema’s site", copyUrl: "Copy link", hall: "Screen",
+    clicks: "Outbound clicks (this device only)", ops: "Data source status", proToggle: "Pro subscription (demo switch)", close: "Close", back: "Back",
+    structChanged: "Page structure changed", okRun: "OK", errRun: "Error", disabled: "No data", lastChange: "Data last changed", lastOk: "Last successful run",
+    nShows: "{n} screenings", showsNext: "{n} screenings in the coming days", noShowsFilm: "No screenings at the available cinemas right now.",
+    loadFail: "Showtime data could not be loaded (data/showtimes.json). There is no fallback: the app will not fill in an invented schedule. Open the app as a web page (not as a file).",
+    coverage: "Real data from {ok} of {all} cinemas. The others have no data; they are not filled with an invented schedule.",
+    cinemaNoData: "No data for this cinema.", reason: "Reason", stale: "Data may be outdated (last change: {d}).",
+    priceNote: "The price comes from the cinema’s own booking page. Online purchase may add a service fee ({fee}).",
+    priceNone: "No price data for this screening (the cinema’s source does not publish one).",
+    priceNoneCinema: "No cinema-level price list is loaded. Prices appear only where the cinema’s booking page states them per screening (GOBUDA, Cinema MOM).",
+    priceFrom: "valid from {d}", t_full: "Full price", t_reduced: "Reduced", unknownLang: "language: no data", unknownHall: "screen: no data",
+    matchNote: "Films are merged by cleaned title for now (TMDB is not connected yet), so the same film under different title variants may appear separately.",
+    cinemasShown: "Cinemas:", showing: "Now showing",
   },
 };
 const FREE_LIMIT = 5;
 
-/* ============================== demo data ============================== */
-const LOCS = {
-  deak: { k: "loc_deak", lat: 47.4975, lng: 19.0540 }, blaha: { k: "loc_blaha", lat: 47.4960, lng: 19.0705 },
-  mom: { k: "loc_mom", lat: 47.5071, lng: 19.0245 }, arena: { k: "loc_arena", lat: 47.4885, lng: 19.0985 },
-  buda: { k: "loc_buda", lat: 47.4786, lng: 19.0465 },
+/* ============================== data ============================== */
+// Static, source-backed cinema facts only. District/address come from the cinemas' own pages or
+// the postal code of their listed address; null = not verified -> shown as "no data".
+const META = {
+  "cc-arena": { kind: "multiplex", district: "VIII.", addr: "Kerepesi út 9., 1087" },
+  "cc-westend": { kind: "multiplex", district: "VI.", addr: "Váci út 1-3., 1062" },
+  "cc-allee": { kind: "multiplex", district: "XI.", addr: "Október huszonharmadika utca 8-10., 1117" },
+  mom: { kind: "multiplex", district: "XII.", addr: "Alkotás utca 53." },
+  etele: { kind: "multiplex", district: "XI.", addr: null },
+  gobuda: { kind: "multiplex", district: "III.", addr: "Bécsi út 154., 1032" },
+  puskin: { kind: "art", district: "V.", addr: "Kossuth Lajos utca 18." },
+  muvesz: { kind: "art", district: "VI.", addr: "Teréz körút 30." },
+  toldi: { kind: "art", district: "V.", addr: "Bajcsy-Zsilinszky út 36-38." },
+  taban: { kind: "art", district: "I.", addr: "Krisztina körút 87-89., 1016" },
+  kino: { kind: "art", district: "XIII.", addr: "Szent István körút 16., 1137" },
+  urania: { kind: "art", district: "VIII.", addr: "Rákóczi út 21., 1088" },
+  bem: { kind: "art", district: "II.", addr: "Margit körút 5., 1027" },
+  cirko: { kind: "art", district: "V.", addr: "Balassi Bálint utca 15-17., 1055" },
 };
-const P = (full, student, senior, child, vip) => ({ full, student, senior, child, vip });
-const CINEMAS = [
-  { id: "cc-arena", name: "Cinema City Arena", chain: "Cinema City", kind: "multiplex", district: "VIII.", addr: "Kerepesi út 9.", lat: 47.4979, lng: 19.0947, halls: 12, tech: ["IMAX", "Atmos", "3D", "VIP"], buffet: "Popcorn 1 790–3 290 Ft, üdítő 1 190–1 790 Ft", disc: { dow: 2, pct: 20, label: "Kedd" }, base: P(3490, 2790, 2790, 2490, 5490) },
-  { id: "cc-westend", name: "Cinema City WestEnd", chain: "Cinema City", kind: "multiplex", district: "VI.", addr: "Váci út 1–3.", lat: 47.5128, lng: 19.0587, halls: 9, tech: ["Atmos", "3D", "ScreenX", "VIP"], buffet: "Popcorn 1 790–3 290 Ft, üdítő 1 190–1 790 Ft", disc: { dow: 2, pct: 20, label: "Kedd" }, base: P(3490, 2790, 2790, 2490, 5490) },
-  { id: "cc-allee", name: "Cinema City Allee", chain: "Cinema City", kind: "multiplex", district: "XI.", addr: "Október huszonharmadika u. 8–10.", lat: 47.4752, lng: 19.0463, halls: 10, tech: ["Atmos", "3D", "4DX"], buffet: "Popcorn 1 790–3 290 Ft", disc: { dow: 2, pct: 20, label: "Kedd" }, base: P(3390, 2690, 2690, 2390, 5290) },
-  { id: "cc-mom", name: "Cinema City Mom Park", chain: "Cinema City", kind: "multiplex", district: "XII.", addr: "", lat: 47.4938, lng: 19.0231, halls: 8, tech: ["3D", "Atmos"], buffet: "Popcorn 1 790–3 290 Ft", disc: { dow: 2, pct: 20, label: "Kedd" }, base: P(3390, 2690, 2690, 2390, 0) },
-  { id: "etele", name: "ETELE Cinema", chain: "", kind: "multiplex", district: "XI.", addr: "Etele Plaza", lat: 47.4637, lng: 19.0238, halls: 6, tech: ["3D", "Atmos", "VIP"], buffet: "Popcorn 1 590–2 990 Ft", disc: { dow: 1, pct: 25, label: "Hétfő" }, base: P(2990, 2490, 2490, 2190, 4490) },
-  { id: "gobuda", name: "GOBUDA Mozi", chain: "", kind: "multiplex", district: "XI.", addr: "", lat: 47.4780, lng: 19.0340, halls: 5, tech: ["3D", "Atmos"], buffet: "Popcorn 1 490–2 790 Ft", disc: { dow: 3, pct: 20, label: "Szerda" }, base: P(2890, 2390, 2390, 2090, 0) },
-  { id: "puskin", name: "Puskin Art Mozi", chain: "Art Mozi", kind: "art", district: "V.", addr: "Kossuth Lajos u. 18.", lat: 47.4950, lng: 19.0580, halls: 3, tech: ["Atmos"], buffet: "Kávé 790 Ft, bor 1 190 Ft", disc: { dow: 1, pct: 20, label: "Hétfő" }, base: P(2790, 2190, 2190, 1990, 0) },
-  { id: "muvesz", name: "Művész Art Mozi", chain: "Art Mozi", kind: "art", district: "VI.", addr: "Teréz krt. 30.", lat: 47.5057, lng: 19.0635, halls: 3, tech: ["35mm"], buffet: "Kávé 790 Ft, sör 990 Ft", disc: { dow: 1, pct: 20, label: "Hétfő" }, base: P(2690, 2090, 2090, 1890, 0) },
-  { id: "toldi", name: "Toldi Art Mozi", chain: "Art Mozi", kind: "art", district: "V.", addr: "Bajcsy-Zsilinszky út 36–38.", lat: 47.5002, lng: 19.0505, halls: 2, tech: ["35mm"], buffet: "Kávé 790 Ft", disc: { dow: 1, pct: 20, label: "Hétfő" }, base: P(2690, 2090, 2090, 1890, 0) },
-  { id: "taban", name: "Tabán Art Mozi", chain: "Art Mozi", kind: "art", district: "I.", addr: "Apród u. 1–3.", lat: 47.4912, lng: 19.0396, halls: 1, tech: [], buffet: "Kávé 790 Ft", disc: { dow: 1, pct: 20, label: "Hétfő" }, base: P(2590, 1990, 1990, 1790, 0) },
-  { id: "kino", name: "Kino Cafe Mozi", chain: "Art Mozi", kind: "art", district: "VII.", addr: "", lat: 47.4995, lng: 19.0638, halls: 1, tech: [], buffet: "Kávé 790 Ft, bor 1 190 Ft", disc: { dow: 1, pct: 20, label: "Hétfő" }, base: P(2590, 1990, 1990, 1790, 0) },
-  { id: "urania", name: "Uránia Nemzeti Filmszínház", chain: "", kind: "art", district: "VIII.", addr: "Rákóczi út 21.", lat: 47.4975, lng: 19.0617, halls: 2, tech: ["35mm", "Atmos"], buffet: "Kávé 890 Ft, bor 1 290 Ft", disc: { dow: 3, pct: 15, label: "Szerda" }, base: P(2890, 2290, 2290, 1990, 0) },
-  { id: "bem", name: "Bem Mozi", chain: "", kind: "art", district: "II.", addr: "Margit krt. 5/b.", lat: 47.5090, lng: 19.0310, halls: 2, tech: ["35mm"], buffet: "Kávé 790 Ft", disc: { dow: 1, pct: 20, label: "Hétfő" }, base: P(2590, 1990, 1990, 1790, 0) },
-  { id: "cirko", name: "Cirko-Gejzír Mozi", chain: "", kind: "art", district: "XIII.", addr: "", lat: 47.5180, lng: 19.0680, halls: 1, tech: [], buffet: "Sör 890 Ft", disc: { dow: 1, pct: 20, label: "Hétfő" }, base: P(2490, 1890, 1890, 1690, 0) },
-];
-const CIN = Object.fromEntries(CINEMAS.map(c => [c.id, c]));
-const MULTI = ["cc-arena", "cc-westend", "cc-allee", "cc-mom", "etele", "gobuda"];
-const ART = ["puskin", "muvesz", "toldi", "taban", "kino", "urania", "bem", "cirko"];
+let DATA = null, LOAD_ERR = false;
+let CINEMAS = [], CIN = {}, SHOWS = [], FILMS = [], FILM = {};
 
-const FILMS = [
-  { id: "dune3", title: { hu: "Dűne: Harmadik rész", en: "Dune: Part Three" }, year: 2026, run: 165, g: { hu: "Sci-fi", en: "Sci-fi" }, hue: 28, rel: 18, ov: { hu: "Az Arrakis-saga lezárása.", en: "The Arrakis saga reaches its end." } },
-  { id: "neon", title: { hu: "Neon Meridián", en: "Neon Meridian" }, year: 2026, run: 138, g: { hu: "Sci-fi / akció", en: "Sci-fi / action" }, hue: 265, rel: -9, ov: { hu: "Egy kurír, egy elveszett adatkulcs és egy város, amely sosem alszik.", en: "A courier, a lost data key and a city that never sleeps." } },
-  { id: "szezon", title: { hu: "Az utolsó szezon", en: "The Last Season" }, year: 2026, run: 112, g: { hu: "Dráma", en: "Drama" }, hue: 150, rel: -16, ov: { hu: "Magyar vidéki futballcsapat utolsó bajnoki éve.", en: "The final league year of a small-town Hungarian football club." } },
-  { id: "kobold", title: { hu: "Tengeri Kobold", en: "Sea Imp" }, year: 2026, run: 92, g: { hu: "Animáció / családi", en: "Animation / family" }, hue: 195, rel: -23, ov: { hu: "Egy kobold, egy világítótorony, egy nagy nyár.", en: "An imp, a lighthouse and one big summer." } },
-  { id: "melyviz", title: { hu: "Mélyvíz", en: "Deep Current" }, year: 2026, run: 104, g: { hu: "Thriller", en: "Thriller" }, hue: 215, rel: -30, ov: { hu: "Búvárok, egy elsüllyedt teherhajó és sok kérdés.", en: "Divers, a sunken freighter and too many questions." } },
-  { id: "bladerunner", title: { hu: "Szárnyas fejvadász: Final Cut", en: "Blade Runner: The Final Cut" }, year: 1982, run: 117, g: { hu: "Klasszikus sci-fi", en: "Classic sci-fi" }, hue: 12, rel: -9999, ov: { hu: "Ridley Scott végleges változata.", en: "Ridley Scott’s definitive version." } },
-  { id: "casablanca", title: { hu: "Casablanca", en: "Casablanca" }, year: 1942, run: 102, g: { hu: "Klasszikus dráma", en: "Classic drama" }, hue: 45, rel: -9999, ov: { hu: "35 mm-es kópia, felirattal.", en: "35 mm print with subtitles." } },
-  { id: "jegvirag", title: { hu: "Jégvirág: Téli mese", en: "Frostbloom: A Winter Tale" }, year: 2027, run: 98, g: { hu: "Animáció / családi", en: "Animation / family" }, hue: 185, rel: 42, ov: { hu: "Téli családi kaland.", en: "A winter family adventure." } },
-  { id: "kekhold", title: { hu: "Kékhold", en: "Blue Moon Fields" }, year: 2026, run: 126, g: { hu: "Művészfilm", en: "Arthouse" }, hue: 230, rel: -14, ov: { hu: "Cannes-i díjnyertes lassú road movie.", en: "A slow road movie from the festival circuit." } },
-  { id: "rex3", title: { hu: "Rakéta Rex 3", en: "Rocket Rex 3" }, year: 2026, run: 101, g: { hu: "Családi / kaland", en: "Family / adventure" }, hue: 8, rel: -20, ov: { hu: "A rakétakutya újra bevetésen.", en: "The rocket dog is back on duty." } },
-];
-const FILM = Object.fromEntries(FILMS.map(f => [f.id, f]));
+const fold = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ő/g, "o").replace(/ű/g, "u").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
 
-// Generator specs: which cinemas, format/lang combos, day window (offsets from today)
-const SPECS = {
-  dune3: { cin: ["cc-arena", "cc-westend", "cc-allee", "etele"], days: [18, 24], combos: [[["IMAX"], "OV"], [["2D"], "DUB"], [["Atmos"], "OV"], [["3D"], "DUB"]], per: 3 },
-  neon: { cin: ["cc-arena", "cc-westend", "cc-mom", "cc-allee", "etele", "gobuda"], days: [0, 9], combos: [[["2D"], "DUB"], [["IMAX"], "OV"], [["Atmos"], "OV"], [["ScreenX"], "DUB"], [["VIP"], "OV"], [["2D"], "OV"]], per: 2 },
-  szezon: { cin: [...MULTI, "puskin", "toldi", "urania", "bem", "kino"], days: [0, 13], combos: [[["2D"], "HU"]], per: 2 },
-  kobold: { cin: ["cc-arena", "cc-westend", "cc-allee", "cc-mom", "etele"], days: [0, 13], combos: [[["2D"], "DUB"], [["3D"], "DUB"], [["4DX"], "DUB"]], per: 3 },
-  melyviz: { cin: ["cc-arena", "cc-allee", "gobuda", "etele"], days: [0, 2], combos: [[["2D"], "OV"], [["2D"], "DUB"]], per: 1 },
-  casablanca: { cin: ["bem", "urania"], days: [0, 3], combos: [[["35mm"], "OV"]], per: 1 },
-  kekhold: { cin: ["puskin", "muvesz", "toldi", "kino"], days: [0, 13], combos: [[["2D"], "OV"], [["2D"], "SUB-EN"]], per: 1 },
-  rex3: { cin: ["cc-arena", "cc-westend", "cc-allee", "cc-mom", "etele", "gobuda"], days: [0, 13], combos: [[["2D"], "DUB"], [["3D"], "DUB"], [["ScreenX"], "DUB"], [["4DX"], "DUB"]], per: 2 },
-};
-const SLOTS_M = ["10:30", "12:45", "15:00", "17:15", "19:30", "21:45"];
-const SLOTS_A = ["14:00", "16:00", "18:15", "20:30"];
-const SURCHARGE = { "3D": 500, IMAX: 900, "4DX": 1800, ScreenX: 700, Atmos: 400, "35mm": 0, "2D": 0, VIP: 0 };
-const GLASSES = 390;
-
-function mulberry(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
-const D0 = new Date(); D0.setHours(0, 0, 0, 0);
-const dayStart = off => D0.getTime() + off * 864e5;
-const priceAdj = { v: {} };   // cinema -> delta on base prices (mutated by events)
-
-let SHOWS = [];
-function genShows(filmId, spec, extra = {}) {
-  const rnd = mulberry([...filmId].reduce((a, c) => a + c.charCodeAt(0) * 31, 7));
-  const out = [];
-  for (const cid of spec.cin) {
-    const c = CIN[cid]; const slots = c.kind === "art" ? SLOTS_A : SLOTS_M;
-    for (let d = spec.days[0]; d <= spec.days[1]; d++) {
-      const pool = [...slots].sort(() => rnd() - .5).slice(0, Math.min(slots.length, spec.per + (rnd() < .3 ? 1 : 0)));
-      for (const hm of pool) {
-        const [h, m] = hm.split(":").map(Number);
-        let combo = spec.combos[Math.floor(rnd() * spec.combos.length)];
-        if (spec.combos.length > 1 && (combo[0].includes("IMAX") && !c.tech.includes("IMAX") || combo[0].includes("ScreenX") && !c.tech.includes("ScreenX") || combo[0].includes("4DX") && !c.tech.includes("4DX") || combo[0].includes("VIP") && !c.tech.includes("VIP"))) combo = spec.combos.find(x => !["IMAX", "ScreenX", "4DX", "VIP"].includes(x[0][0])) || spec.combos[0];
-        if (combo[0].includes("35mm") && !c.tech.includes("35mm")) combo = [["2D"], combo[1]];
-        out.push({ id: `${filmId}-${cid}-${d}-${hm}`, film: filmId, cin: cid, start: dayStart(d) + (h * 60 + m) * 6e4, fmt: combo[0], lang: combo[1], hall: String(1 + Math.floor(rnd() * c.halls)), sold: rnd() < .08, ...extra });
-      }
-    }
+function ingest(d) {
+  DATA = d;
+  CINEMAS = Object.entries(d.cinemas).map(([id, c]) => ({ id, ...c, ...(META[id] || { kind: "art", district: null, addr: null }) }));
+  CIN = Object.fromEntries(CINEMAS.map(c => [c.id, c]));
+  SHOWS = d.showtimes.map(s => ({ ...s, start: Date.parse(s.startsAt), fmt: s.formats || [] })).filter(s => CIN[s.cinemaId]);
+  const groups = new Map();
+  for (const s of SHOWS) {
+    const k = fold(s.title) || s.id;
+    if (!groups.has(k)) groups.set(k, { id: k, names: new Map(), shows: [] });
+    const g = groups.get(k); g.shows.push(s); g.names.set(s.title, (g.names.get(s.title) || 0) + 1);
   }
-  return out;
+  FILMS = [...groups.values()].map(g => {
+    const title = [...g.names.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
+    g.shows.forEach(s => { s.film = g.id; });
+    return { id: g.id, title, hue: [...g.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 360, 7) };
+  });
+  FILM = Object.fromEntries(FILMS.map(f => [f.id, f]));
 }
-function buildShows() { SHOWS = []; for (const [fid, spec] of Object.entries(SPECS)) SHOWS.push(...genShows(fid, spec)); }
 
-/* ============================== pricing ============================== */
-function ticketPrices(show) {
-  const c = CIN[show.cin], adj = priceAdj.v[c.id] || 0;
-  const dow = new Date(show.start).getDay();
-  const wk = c.kind === "multiplex" && (dow === 5 || dow === 6 || dow === 0) ? 200 : 0;
-  const sur = show.fmt.reduce((s, f) => s + (SURCHARGE[f] || 0), 0);
-  const disc = c.disc && c.disc.dow === dow ? c.disc : null;
-  const k = disc ? 1 - disc.pct / 100 : 1;
-  const r = n => Math.round(n * k / 10) * 10;
-  const isVip = show.fmt.includes("VIP") && c.base.vip;
-  const base = c.base;
-  const row = {
-    full: r(isVip ? base.vip + adj : base.full + adj + wk + sur),
-    student: r(base.student + adj + wk + sur), senior: r(base.senior + adj + sur), child: r(base.child + adj + sur),
-  };
-  row.glasses = show.fmt.includes("3D") ? GLASSES : 0;
-  return { row, disc, isVip };
-}
-const lowestPrice = s => { const p = ticketPrices(s).row; return Math.min(p.full, p.student, p.senior, p.child); };
-const fullPrice = s => ticketPrices(s).row.full;
+const dayStart = off => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + off); return d.getTime(); };
+const fullOf = s => (s.prices || []).find(p => p.type === "full") || null;
+const lowestOf = s => (s.prices && s.prices.length) ? Math.min(...s.prices.map(p => p.huf)) : null;
 
 /* ============================== state ============================== */
 const DEFAULT = () => ({
-  tab: "program", day: 0, sort: "time", loc: "deak", lang: "hu", theme: "auto",
-  F: { lang: [], fmt: [], type: [], part: [], district: "", maxkm: 0 },
-  watch: [], feed: [], opsLog: [], user: null, pro: false, clicks: [], simStep: 0, scraper: null, q: "", fstat: "all",
+  tab: "program", day: 0, sort: "time", lang: "hu", theme: "auto",
+  F: { lang: [], fmt: [], type: [], part: [], district: "" },
+  watch: [], user: null, pro: false, clicks: [], q: "",
 });
 let S = DEFAULT();
 function load() {
-  try { const r = localStorage.getItem("screenscout.v1"); if (r) { const o = JSON.parse(r); S = { ...DEFAULT(), ...o, F: { ...DEFAULT().F, ...(o.F || {}) } }; } } catch (e) { }
+  try { const r = localStorage.getItem("screenscout.v2"); if (r) { const o = JSON.parse(r); S = { ...DEFAULT(), ...o, F: { ...DEFAULT().F, ...(o.F || {}) } }; } } catch (e) { }
 }
-function save() { try { localStorage.setItem("screenscout.v1", JSON.stringify(S)); } catch (e) { } }
+function save() { try { localStorage.setItem("screenscout.v2", JSON.stringify(S)); } catch (e) { } }
 const t = (k, v) => { let s = (I18N[S.lang] && I18N[S.lang][k]) ?? I18N.hu[k] ?? k; if (v) for (const [a, b] of Object.entries(v)) s = s.replace(`{${a}}`, b); return s; };
-const L = o => o[S.lang] || o.hu;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const huf = n => new Intl.NumberFormat("hu-HU").format(n) + " Ft";
-const loc = () => S.gps || LOCS[S.loc] || LOCS.deak;
 const locale = () => S.lang === "hu" ? "hu-HU" : "en-GB";
-const hhmm = ms => new Date(ms).toLocaleTimeString(locale(), { hour: "2-digit", minute: "2-digit", hour12: false });
-const fdate = ms => new Date(ms).toLocaleDateString(locale(), { month: "short", day: "numeric", weekday: "short" });
-function km(c) { const p = loc(), R = 6371, r = x => x * Math.PI / 180, dl = r(c.lat - p.lat), dn = r(c.lng - p.lng); const a = Math.sin(dl / 2) ** 2 + Math.cos(r(p.lat)) * Math.cos(r(c.lat)) * Math.sin(dn / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(a)); }
-const kmS = c => t("distanceKm", { n: km(c).toFixed(1).replace(".", S.lang === "hu" ? "," : ".") });
+const hhmm = ms => new Date(ms).toLocaleTimeString(locale(), { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Europe/Budapest" });
+const fdate = ms => new Date(ms).toLocaleDateString(locale(), { month: "short", day: "numeric", weekday: "short", timeZone: "Europe/Budapest" });
+const fstamp = iso => iso ? new Date(iso).toLocaleString(locale(), { dateStyle: "medium", timeStyle: "short", timeZone: "Europe/Budapest" }) : "–";
+const NOW = () => Date.now();
+const hasData = c => c.status === "ok";
 
 /* ============================== film status ============================== */
-const NOW = () => Date.now();
-function filmStatus(fid) {
-  const f = FILM[fid], now = NOW(), wk = now + 7 * 864e5;
-  const sh = SHOWS.filter(s => s.film === fid && s.start >= now).sort((a, b) => a.start - b.start);
-  const week = sh.filter(s => s.start < wk);
-  const spec = SPECS[fid], ending = spec && spec.days[1] <= 3 && spec.days[0] <= 0;
-  let key;
-  if (week.length) key = ending || (week.length <= 4) ? "last" : "now";
-  else if (sh.length) key = "presale";
-  else if (f.rel > 0) key = "soon";
-  else key = "none";
-  return { key, week: week.length, first: sh[0], rel: f.rel > 0 ? dayStart(f.rel) : null };
-}
-const BADGE = { now: "b-now", last: "b-last", presale: "b-presale", soon: "b-soon", none: "b-none" };
-const badgeHtml = st => `<span class="badge ${BADGE[st.key]}">${st.key === "now" ? `${t("st_now")} · ${t("thisWeek", { n: st.week })}` : st.key === "last" ? `${t("st_last")} · ${st.week}` : t("st_" + st.key)}</span>`;
+function filmShows(fid) { return SHOWS.filter(s => s.film === fid && s.start >= NOW()).sort((a, b) => a.start - b.start); }
+function filmCount(fid) { return filmShows(fid).length; }
 
 /* ============================== icons ============================== */
 const ICON = {
@@ -380,27 +312,26 @@ const ICON = {
   films: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/>',
   cinemas: '<path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
   watchlist: '<path d="M6 3h12v18l-6-4-6 4z"/>', profile: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>',
-  bell: '<path d="M6 16v-5a6 6 0 0112 0v5l2 2H4z"/><path d="M10 21h4"/>', search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
-  filter: '<path d="M3 5h18M6 12h12M10 19h4"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>', pin: '<path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+  filter: '<path d="M3 5h18M6 12h12M10 19h4"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
 };
 const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
-const posterBg = f => `background:linear-gradient(160deg,hsl(${f.hue} 55% 38%),hsl(${(f.hue + 40) % 360} 60% 18%))`;
-const posterHtml = f => `<div class="poster" style="${posterBg(f)}" aria-hidden="true">${esc(L(f.title).replace(/[^\p{L}\p{N} ]/gu, "").split(" ").slice(0, 2).map(w => w[0]).join(""))}</div>`;
+const posterHtml = f => `<div class="poster" style="background:linear-gradient(160deg,hsl(${f.hue} 55% 38%),hsl(${(f.hue + 40) % 360} 60% 18%))" aria-hidden="true">${esc(f.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map(w => w[0]).join(""))}</div>`;
 
 /* ============================== filters ============================== */
-const FMTS = ["2D", "3D", "IMAX", "Atmos", "ScreenX", "4DX", "VIP", "35mm"];
+const BASE_FMTS = ["2D", "3D", "IMAX", "Atmos", "ScreenX", "4DX", "VIP", "35mm"];
+const fmts = () => [...new Set([...BASE_FMTS.filter(f => SHOWS.some(s => s.fmt.includes(f))), ...SHOWS.flatMap(s => s.fmt)])];
 const LANGS = ["OV", "DUB", "SUB-EN", "HU"];
 const PARTS = [["morning", 0, 12], ["afternoon", 12, 17], ["evening", 17, 21], ["late", 21, 30]];
-const langKey = l => ({ OV: "ov_s", DUB: "dub_s", "SUB-EN": "sub_s", HU: "hu_s" })[l];
-const DISTRICTS = [...new Set(CINEMAS.map(c => c.district))].sort((a, b) => a.length - b.length || a.localeCompare(b));
-function fCount() { const F = S.F; return F.lang.length + F.fmt.length + F.type.length + F.part.length + (F.district ? 1 : 0) + (F.maxkm ? 1 : 0); }
+const districts = () => [...new Set(CINEMAS.filter(hasData).map(c => c.district).filter(Boolean))].sort((a, b) => a.length - b.length || a.localeCompare(b));
+function fCount() { const F = S.F; return F.lang.length + F.fmt.length + F.type.length + F.part.length + (F.district ? 1 : 0); }
 function passes(s) {
-  const F = S.F, c = CIN[s.cin], h = new Date(s.start).getHours() + new Date(s.start).getMinutes() / 60;
+  const F = S.F, c = CIN[s.cinemaId];
+  const d = new Date(s.start), h = Number(d.toLocaleString("en-GB", { hour: "2-digit", hour12: false, timeZone: "Europe/Budapest" })) % 24 + Number(d.toLocaleString("en-GB", { minute: "2-digit", timeZone: "Europe/Budapest" })) / 60;
   if (F.lang.length && !F.lang.includes(s.lang)) return false;
   if (F.fmt.length && !F.fmt.some(f => s.fmt.includes(f))) return false;
   if (F.type.length && !F.type.includes(c.kind)) return false;
   if (F.district && c.district !== F.district) return false;
-  if (F.maxkm && km(c) > F.maxkm) return false;
   if (F.part.length && !F.part.some(p => { const r = PARTS.find(x => x[0] === p); return h >= r[1] && h < r[2]; })) return false;
   return true;
 }
@@ -408,15 +339,16 @@ const tog = (arr, v) => arr.includes(v) ? arr.filter(x => x !== v) : [...arr, v]
 
 /* ============================== views ============================== */
 function renderHeader() {
-  const unread = S.feed.filter(n => !n.read).length;
-  document.getElementById("hdr").innerHTML = `
-    <div class="brand">ScreenScout <small>Budapest</small></div>
-    <button class="iconbtn" data-act="pickloc" aria-label="${t("location")}">${ic("pin")}<span class="loc">${esc(S.gps ? "GPS" : t(LOCS[S.loc].k))}</span></button>
-    <button class="iconbtn" data-act="feed" aria-label="${t("feed")}">${ic("bell")}${unread ? `<span class="dot">${unread}</span>` : ""}</button>`;
+  document.getElementById("hdr").innerHTML = `<div class="brand">ScreenScout <small>Budapest</small></div>`;
   document.getElementById("tabs").innerHTML = ["program", "films", "cinemas", "watchlist", "profile"].map(k =>
     `<button data-act="tab" data-v="${k}" ${S.tab === k ? 'aria-current="page"' : ""}>${ic(k)}<span>${t(k)}</span></button>`).join("");
 }
-
+function coverageBanner() {
+  if (!DATA) return "";
+  const all = CINEMAS.length, ok = CINEMAS.filter(hasData).length;
+  const age = NOW() - Date.parse(DATA.generatedAt);
+  return `<p class="note banner">${t("coverage", { ok, all })}${age > 36 * 36e5 ? `<br><b class="err">${t("stale", { d: fstamp(DATA.generatedAt) })}</b>` : ""}</p>`;
+}
 function dayStrip() {
   let h = "";
   for (let i = 0; i < 7; i++) {
@@ -428,85 +360,79 @@ function dayStrip() {
 function quickChips() {
   const F = S.F, q = (grp, v, label) => `<button class="chip" data-act="qf" data-g="${grp}" data-v="${v}" aria-pressed="${F[grp].includes(v)}">${label}</button>`;
   return `<div class="chips"><button class="chip ${fCount() ? "solid" : ""}" data-act="filters">${ic("filter")}${t("filters")}${fCount() ? ` · ${fCount()}` : ""}</button>
-    ${q("lang", "OV", t("ov_s"))}${q("lang", "DUB", t("dub_s"))}${q("fmt", "IMAX", "IMAX")}${q("fmt", "3D", "3D")}${q("type", "art", t("art"))}${q("part", "evening", t("evening"))}</div>`;
+    ${q("lang", "OV", t("ov_s"))}${q("lang", "DUB", t("dub_s"))}${q("fmt", "3D", "3D")}${q("type", "art", t("art"))}${q("part", "evening", t("evening"))}</div>`;
 }
-
 function viewProgram() {
+  if (LOAD_ERR) return `<p class="demo err">${t("loadFail")}</p>`;
+  if (!DATA) return `<div class="empty">…</div>`;
   const now = NOW();
   const dayShows = SHOWS.filter(s => s.start >= now && s.start >= dayStart(S.day) && s.start < dayStart(S.day + 1) && passes(s));
   const byFilm = new Map();
-  for (const s of dayShows) { if (!byFilm.has(s.film)) byFilm.set(s.film, new Map()); const m = byFilm.get(s.film); if (!m.has(s.cin)) m.set(s.cin, []); m.get(s.cin).push(s); }
-  const key = (arr) => S.sort === "time" ? Math.min(...arr.map(s => s.start)) : S.sort === "dist" ? Math.min(...arr.map(s => km(CIN[s.cin]))) : Math.min(...arr.map(lowestPrice));
+  for (const s of dayShows) { if (!byFilm.has(s.film)) byFilm.set(s.film, new Map()); const m = byFilm.get(s.film); if (!m.has(s.cinemaId)) m.set(s.cinemaId, []); m.get(s.cinemaId).push(s); }
+  const priceKey = arr => { const v = arr.map(lowestOf).filter(x => x != null); return v.length ? Math.min(...v) : Infinity; };
   const films = [...byFilm.entries()].map(([fid, m]) => {
     const cins = [...m.entries()].map(([cid, arr]) => [cid, arr.sort((a, b) => a.start - b.start)]);
-    cins.sort((a, b) => S.sort === "dist" ? km(CIN[a[0]]) - km(CIN[b[0]]) : S.sort === "price" ? Math.min(...a[1].map(lowestPrice)) - Math.min(...b[1].map(lowestPrice)) : a[1][0].start - b[1][0].start);
-    return { fid, cins, k: key([...m.values()].flat()) };
+    cins.sort((a, b) => S.sort === "price" ? priceKey(a[1]) - priceKey(b[1]) : a[1][0].start - b[1][0].start);
+    const all = [...m.values()].flat();
+    return { fid, cins, k: S.sort === "price" ? priceKey(all) : Math.min(...all.map(s => s.start)) };
   }).sort((a, b) => a.k - b.k);
   const seg = `<div class="sortrow"><span>${dayShows.length} ${S.lang === "hu" ? "vetítés" : "screenings"} · ${films.length} ${S.lang === "hu" ? "film" : "films"}</span>
-    <div class="seg" role="group" aria-label="${t("sort")}">${["time", "dist", "price"].map(k => `<button data-act="sort" data-v="${k}" aria-pressed="${S.sort === k}">${t("s_" + k)}</button>`).join("")}</div></div>`;
+    <div class="seg" role="group" aria-label="${t("sort")}">${["time", "price"].map(k => `<button data-act="sort" data-v="${k}" aria-pressed="${S.sort === k}">${t("s_" + k)}</button>`).join("")}</div></div>`;
   let body = films.map(({ fid, cins }) => {
-    const f = FILM[fid], st = filmStatus(fid);
-    return `<article class="card"><button class="filmhead" data-act="film" data-v="${fid}">${posterHtml(f)}<div class="t"><h3>${esc(L(f.title))}</h3><div class="meta">${f.year} · ${f.run} ${S.lang === "hu" ? "perc" : "min"} · ${esc(L(f.g))}</div>${badgeHtml(st)}</div></button>
-      ${cins.map(([cid, arr]) => `<div class="cin"><div class="cinhead"><button data-act="cinema" data-v="${cid}">${esc(CIN[cid].name)}</button><span>${kmS(CIN[cid])} · ${CIN[cid].district}</span></div>
+    const f = FILM[fid];
+    return `<article class="card"><button class="filmhead" data-act="film" data-v="${esc(fid)}">${posterHtml(f)}<div class="t"><h3>${esc(f.title)}</h3><div class="meta">${t("showsNext", { n: filmCount(fid) })}</div></div></button>
+      ${cins.map(([cid, arr]) => `<div class="cin"><div class="cinhead"><button data-act="cinema" data-v="${cid}">${esc(CIN[cid].name)}</button><span>${CIN[cid].district || ""}</span></div>
         <div class="times">${arr.map(showChip).join("")}</div></div>`).join("")}</article>`;
   }).join("");
   if (!films.length) body = `<div class="empty">${t("noShows")}<br><br>${fCount() ? `<button class="btn ghost sm" data-act="clearf">${t("clearFilters")}</button>` : ""}</div>`;
-  return dayStrip() + quickChips() + seg + body + `<p class="demo">${t("sampleData")}</p>`;
+  return coverageBanner() + dayStrip() + quickChips() + seg + body + `<p class="note">${t("matchNote")}</p>`;
 }
+function showTags(s) { return [...s.fmt.filter(f => f !== "2D"), s.lang === "HU" || !s.lang ? "" : s.lang === "DUB" ? "HUN" : s.lang].filter(Boolean).join(" · ") || (s.fmt.includes("2D") ? "2D" : ""); }
 function showChip(s) {
-  const tags = [...s.fmt.filter(f => f !== "2D"), s.lang === "HU" ? "" : s.lang === "DUB" ? "HUN" : s.lang].filter(Boolean).join(" · ") || "2D";
-  return `<button class="st ${s.sold ? "sold" : ""}" data-act="show" data-v="${s.id}"><b>${hhmm(s.start)}</b><small>${tags}</small><span class="p">${s.sold ? t("soldOut") : huf(fullPrice(s))}</span></button>`;
+  const f = fullOf(s);
+  return `<button class="st" data-act="show" data-v="${esc(s.id)}"><b>${hhmm(s.start)}</b><small>${esc(showTags(s)) || "&nbsp;"}</small><span class="p">${f ? huf(f.huf) : `<span class="nodata">${t("noData")}</span>`}</span></button>`;
 }
-
 function viewFilms() {
-  const q = S.q.trim().toLowerCase();
-  const items = FILMS.map(f => ({ f, st: filmStatus(f.id) })).filter(({ f, st }) => (!q || L(f.title).toLowerCase().includes(q) || f.title.en.toLowerCase().includes(q) || f.title.hu.toLowerCase().includes(q)) && (S.fstat === "all" || (S.fstat === "showing" ? ["now", "last"].includes(st.key) : S.fstat === "upcoming" ? ["presale", "soon"].includes(st.key) : st.key === "none")));
-  const order = { now: 0, last: 1, presale: 2, soon: 3, none: 4 };
-  items.sort((a, b) => order[a.st.key] - order[b.st.key] || L(a.f.title).localeCompare(L(b.f.title)));
+  if (LOAD_ERR) return `<p class="demo err">${t("loadFail")}</p>`;
+  const q = fold(S.q);
+  const items = FILMS.map(f => ({ f, n: filmCount(f.id) })).filter(({ f, n }) => n > 0 && (!q || fold(f.title).includes(q)));
+  items.sort((a, b) => b.n - a.n || a.f.title.localeCompare(b.f.title));
   return `<div class="searchbox">${ic("search")}<input id="q" type="search" placeholder="${t("searchPh")}" value="${esc(S.q)}" autocomplete="off"></div>
-    <div class="chips">${[["all", "filmsAll"], ["showing", "showing"], ["upcoming", "upcoming"], ["past", "past"]].map(([k, l]) => `<button class="chip" data-act="fstat" data-v="${k}" aria-pressed="${S.fstat === k}">${t(l)}</button>`).join("")}</div>
-    ${items.map(({ f, st }) => `<article class="card"><button class="filmhead" data-act="film" data-v="${f.id}">${posterHtml(f)}<div class="t"><h3>${esc(L(f.title))}</h3><div class="meta">${f.year} · ${esc(L(f.g))}</div>${badgeHtml(st)}</div></button></article>`).join("") || `<div class="empty">${t("noShows")}</div>`}
-    <p class="demo">${t("sampleData")}</p>`;
+    ${items.map(({ f, n }) => `<article class="card"><button class="filmhead" data-act="film" data-v="${esc(f.id)}">${posterHtml(f)}<div class="t"><h3>${esc(f.title)}</h3><span class="badge b-now">${t("showing")} · ${t("nShows", { n })}</span></div></button></article>`).join("") || `<div class="empty">${t("noShows")}</div>`}
+    <p class="note">${t("matchNote")}</p>`;
 }
-
+function statusPill(c) {
+  return c.status === "ok" ? `<span class="pill">${t("nShows", { n: c.count })}</span>` : `<span class="pill err">${t(c.status === "disabled" ? "disabled" : "errRun")}</span>`;
+}
 function viewCinemas() {
-  const list = [...CINEMAS].sort((a, b) => km(a) - km(b));
-  const grp = (kind) => `<div class="h2">${t(kind)}</div><div class="card" style="padding:4px 14px">${list.filter(c => c.kind === kind).map(c => `<button class="listitem" data-act="cinema" data-v="${c.id}"><div class="grow"><b>${esc(c.name)}</b><div class="meta">${c.district} ${S.lang === "hu" ? "kerület" : "district"} · ${c.halls} ${t("halls").toLowerCase()} · ${huf(c.base.full + (priceAdj.v[c.id] || 0))}</div></div><span class="pill">${kmS(c)}</span></button>`).join("")}</div>`;
-  return grp("multiplex") + grp("art") + `<p class="demo">${t("sampleData")}</p>`;
+  if (LOAD_ERR) return `<p class="demo err">${t("loadFail")}</p>`;
+  const grp = kind => `<div class="h2">${t(kind)}</div><div class="card" style="padding:4px 14px">${CINEMAS.filter(c => c.kind === kind).map(c => `<button class="listitem" data-act="cinema" data-v="${c.id}"><div class="grow"><b>${esc(c.name)}</b><div class="meta">${c.district ? c.district + (S.lang === "hu" ? " kerület" : " district") : t("noData")}</div></div>${statusPill(c)}</button>`).join("")}</div>`;
+  return coverageBanner() + grp("multiplex") + grp("art");
 }
-
 function viewWatch() {
-  const items = S.watch.map(w => ({ w, f: FILM[w.film], st: filmStatus(w.film) }));
+  const items = S.watch.map(id => FILM[id]).filter(Boolean);
   const cap = S.pro ? "∞" : `${S.watch.length}/${FREE_LIMIT}`;
   return `<div class="row" style="padding-block:12px"><h2 class="grow" style="font-size:22px">${t("watchlist")}</h2><span class="pill ${S.pro ? "pro" : ""}">${S.pro ? "Pro" : t("free")} · ${cap}</span></div>
-    ${items.map(({ w, f, st }) => `<article class="card"><button class="filmhead" data-act="film" data-v="${f.id}">${posterHtml(f)}<div class="t"><h3>${esc(L(f.title))}</h3>${badgeHtml(st)}<div class="meta" style="margin-top:6px">${ruleSummary(w)}</div></div></button></article>`).join("") || `<div class="empty">${t("watchEmpty")}</div>`}
-    ${S.user ? "" : `<p class="demo">${t("guestNote")}</p>`}
-    <div class="h2">${t("feed")}</div>${feedHtml()}`;
+    ${items.map(f => `<article class="card"><button class="filmhead" data-act="film" data-v="${esc(f.id)}">${posterHtml(f)}<div class="t"><h3>${esc(f.title)}</h3><div class="meta">${filmCount(f.id) ? t("showsNext", { n: filmCount(f.id) }) : t("noShowsFilm")}</div></div></button></article>`).join("") || `<div class="empty">${t("watchEmpty")}</div>`}
+    <p class="note">${t("notifNote")}</p>${S.user ? "" : `<p class="note">${t("guestNote")}</p>`}`;
 }
-function ruleSummary(w) { const r = w.rules, on = []; if (r.presale) on.push(t("r_presale")); if (r.rerun) on.push(t("r_rerun")); if (r.last) on.push(t("r_last").split(" (")[0]); if (r.fmt) on.push(t("r_fmt")); if (r.price) on.push(t("r_price")); return on.length ? on.join(" · ") : t("noWatchRule"); }
-function feedHtml() {
-  return S.feed.length ? `<div class="card" style="padding:4px 14px">${S.feed.map(n => `<div class="listitem" style="align-items:flex-start"><div class="grow"><b>${esc(n.title)}</b><div class="meta">${esc(n.body)}</div></div><span class="pill">${new Date(n.t).toLocaleTimeString(locale(), { hour: "2-digit", minute: "2-digit" })}</span></div>`).join("")}</div>` : `<div class="empty">${t("feedEmpty")}</div>`;
-}
-
 function viewProfile() {
-  const sw = (id, label, on, disabled) => `<button class="switch" role="switch" aria-checked="${on}" ${disabled ? 'aria-disabled="true"' : ""} data-act="${id}"><span>${label}</span><i class="tg"></i></button>`;
-  const total = S.clicks.length;
+  const sw = (id, label, on) => `<button class="switch" role="switch" aria-checked="${on}" data-act="${id}"><span>${label}</span><i class="tg"></i></button>`;
   return `<h2 style="font-size:22px;padding-block:12px">${t("profile")}</h2>
     <div class="card"><b>${S.user ? t("signedIn", { m: esc(S.user) }) : t("guest")}</b>
       ${S.user ? `<div style="margin-top:10px"><button class="btn ghost sm" data-act="signout">${t("signOut")}</button></div>` : `<p class="note">${t("guestNote")}</p><div style="display:grid;gap:8px"><button class="btn ghost" data-act="signin" data-v="Apple">${t("apple")}</button><button class="btn ghost" data-act="signin" data-v="Google">${t("google")}</button><button class="btn ghost" data-act="signin" data-v="e-mail">${t("email")}</button></div>`}</div>
     <div class="card"><div class="row"><div class="grow"><b>${t("proTitle")}</b><div class="note">${t("proBody")}</div></div></div>${sw("pro", t("proToggle"), S.pro)}</div>
     <div class="card"><b>${t("language")}</b><div class="seg" style="margin-top:8px" role="group"><button data-act="lang" data-v="hu" aria-pressed="${S.lang === "hu"}">Magyar</button><button data-act="lang" data-v="en" aria-pressed="${S.lang === "en"}">English</button></div>
       <div style="height:12px"></div><b>${t("theme")}</b><div class="seg" style="margin-top:8px" role="group">${["auto", "dark", "light"].map(k => `<button data-act="theme" data-v="${k}" aria-pressed="${S.theme === k}">${k}</button>`).join("")}</div></div>
-    <div class="card"><b>${t("ops")}</b><p class="note">${t("sampleData")}</p>
-      <div class="h2" style="margin-top:8px">${t("scraper")}</div>${scraperRows()}
-      <div class="h2">${t("clicks")}: ${total}</div>${S.clicks.slice(-3).reverse().map(c => `<div class="ops"><span>${esc(c.cinema)}</span><span>${esc(c.time)}</span></div>`).join("") || `<div class="note">–</div>`}
-      <div class="h2">Push log</div>${S.opsLog.slice(0, 6).map(o => `<div class="ops"><span>${esc(o.text)}</span><span class="${o.ok ? "ok" : ""}">${esc(o.tag)}</span></div>`).join("") || `<div class="note">–</div>`}
-      <div style="display:grid;gap:8px;margin-top:12px">${S.simStep < SIM.length ? `<button class="btn" data-act="sim">${t("simulate")} (${S.simStep + 1}/${SIM.length})</button>` : `<div class="note">${t("simDone")}</div>`}<button class="btn ghost sm" data-act="resetdemo">${t("reset")}</button></div></div>`;
+    <div class="card"><b>${t("ops")}</b>${DATA ? `<p class="note">${t("lastChange")}: ${fstamp(DATA.generatedAt)}</p>` : ""}${scraperRows()}
+      <div class="h2">${t("clicks")}: ${S.clicks.length}</div>${S.clicks.slice(-3).reverse().map(c => `<div class="ops"><span>${esc(c.cinema)}</span><span>${esc(c.time)}</span></div>`).join("") || `<div class="note">–</div>`}</div>`;
 }
 function scraperRows() {
-  const bad = S.scraper || [];
-  const rows = ["cc-arena", "cc-westend", "etele", "puskin", "urania", "kino"].map(id => { const e = bad.includes(id); return `<div class="ops"><span>${esc(CIN[id].name)}</span><span class="${e ? "err" : "ok"}">${e ? t("structChanged") : t("okRun")}</span></div>`; });
-  return rows.join("");
+  if (!DATA) return "";
+  return CINEMAS.map(c => {
+    const cls = c.status === "ok" ? "ok" : "err", label = c.status === "ok" ? t("okRun") + " · " + c.count : c.status === "structure_changed" ? t("structChanged") : c.status === "disabled" ? t("disabled") : t("errRun");
+    return `<div class="ops"><span>${esc(c.name)}</span><span class="${cls}">${label}</span></div>`;
+  }).join("");
 }
 
 /* ============================== sheets ============================== */
@@ -517,155 +443,86 @@ function renderSheet() {
   const sh = document.getElementById("sheet"), sc = document.getElementById("scrim");
   if (!stack.length) { sh.hidden = true; sc.hidden = true; return; }
   const top = stack[stack.length - 1];
-  const v = { show: sheetShow, film: sheetFilm, cinema: sheetCinema, filters: sheetFilters, loc: sheetLoc, feed: sheetFeed, paywall: sheetPaywall, rules: sheetRules }[top.kind](top.id);
+  const v = { show: sheetShow, film: sheetFilm, cinema: sheetCinema, filters: sheetFilters, paywall: sheetPaywall }[top.kind](top.id);
   const prevScroll = sh.querySelector(".body") ? sh.querySelector(".body").scrollTop : 0;
   sh.innerHTML = `<div class="grab"></div><div class="pad sh"><div class="row">${stack.length > 1 ? `<button class="iconbtn" data-act="sheetback" aria-label="${t("back")}">‹</button>` : ""}<h2 style="font-size:20px">${v.title}</h2></div><button class="iconbtn" data-act="sheetclose" aria-label="${t("close")}">${ic("x")}</button></div><div class="body pad">${v.html}</div>`;
   sh.hidden = false; sc.hidden = false;
   if (top.keep) sh.querySelector(".body").scrollTop = prevScroll;
 }
-
-function utmUrl(s) {
-  const c = CIN[s.cin], dom = c.id.replace(/[^a-z0-9]/g, "");
-  return `https://tickets.${dom}.example/film/${s.film}/show/${s.id}?utm_source=screenscout&utm_medium=app&utm_campaign=showtime&utm_content=${s.cin}&ref=ss-partner`;
+const safeUrl = u => /^https:\/\//.test(u || "") ? u : null;
+function priceTable(s) {
+  if (!s.prices || !s.prices.length) return `<p class="note">${t("priceNone")}</p>`;
+  const fee = [...new Set(s.prices.map(p => p.feeHuf).filter(Boolean))].map(huf).join(" / ");
+  return `<table class="pr">${s.prices.map(p => `<tr><td>${esc(p.type === "full" ? t("t_full") : p.type === "reduced" ? t("t_reduced") : p.label)}${p.validFrom ? ` <span class="note">(${t("priceFrom", { d: p.validFrom })})</span>` : ""}</td><td>${huf(p.huf)}</td></tr>`).join("")}</table>${fee ? `<p class="note">${t("priceNote", { fee })}</p>` : ""}`;
 }
 function sheetShow(id) {
-  const s = SHOWS.find(x => x.id === id), f = FILM[s.film], c = CIN[s.cin], { row, disc, isVip } = ticketPrices(s);
-  const tag = [...s.fmt, t(s.lang)].join(" · ");
-  const rows = [["t_full", row.full], ["t_student", row.student], ["t_senior", row.senior], ["t_child", row.child]].map(([k, v]) => `<tr><td>${t(k)}</td><td>${huf(v)}</td></tr>`).join("") + (row.glasses ? `<tr><td>${t("t_glasses")}</td><td>+${huf(row.glasses)}</td></tr>` : "") + (c.base.vip && !isVip ? `<tr><td>${t("t_vip")}</td><td>${huf(c.base.vip + (priceAdj.v[c.id] || 0))}</td></tr>` : "");
+  const s = SHOWS.find(x => x.id === id), c = CIN[s.cinemaId], url = safeUrl(s.bookingUrl);
+  const tag = [...s.fmt, s.lang ? t(s.lang) : t("unknownLang")].join(" · ");
   return {
-    title: esc(L(f.title)), html: `<div class="meta">${fdate(s.start)} · <b style="color:var(--fg)">${hhmm(s.start)}</b> · ${esc(c.name)} · ${t("hall")} ${s.hall}</div><div class="meta">${esc(tag)}</div>
-    ${s.sold ? `<span class="badge b-last">${t("soldOut")}</span>` : ""}
-    <div class="h2">${t("prices")}</div><table class="pr">${rows}</table>${disc ? `<p class="note">${t("discountApplied", { l: disc.label + " −" + disc.pct + "%" })}</p>` : ""}
-    <div class="h2">Deep link</div><div class="url" id="url">${esc(utmUrl(s))}</div>
-    <div style="display:grid;gap:8px;margin-top:12px"><button class="btn full" data-act="buy" data-v="${s.id}">${t("buy")}</button><button class="btn ghost" data-act="copyurl" data-v="${s.id}">${t("copyUrl")}</button></div>
-    <p class="demo">${t("sampleData")}</p>`,
+    title: esc(s.title), html: `<div class="meta">${fdate(s.start)} · <b style="color:var(--fg)">${hhmm(s.start)}</b> · ${esc(c.name)} · ${s.hall ? (/terem/i.test(s.hall) ? esc(s.hall) : `${t("hall")}: ${esc(s.hall)}`) : t("unknownHall")}</div><div class="meta">${esc(tag)}</div>
+    ${s.title !== s.rawTitle ? `<div class="meta">${esc(s.rawTitle)}</div>` : ""}
+    <div class="h2">${t("prices")}</div>${priceTable(s)}
+    ${url ? `<div class="h2">Link</div><div class="url" id="url">${esc(url)}</div>
+    <div style="display:grid;gap:8px;margin-top:12px"><button class="btn full" data-act="buy" data-v="${esc(s.id)}">${t("buy")}</button><button class="btn ghost" data-act="copyurl" data-v="${esc(s.id)}">${t("copyUrl")}</button></div>` : ""}`,
   };
 }
 function sheetFilm(id) {
-  const f = FILM[id], st = filmStatus(id), w = S.watch.find(x => x.film === id), now = NOW();
-  const next = SHOWS.filter(s => s.film === id && s.start >= now).sort((a, b) => a.start - b.start).slice(0, 8);
-  const info = st.key === "presale" && st.first ? `<p class="note">${t("firstShow", { d: fdate(st.first.start) })}</p>` : st.key === "soon" ? `<p class="note">${t("releases", { d: fdate(st.rel) })}</p>` : "";
+  const f = FILM[id], w = S.watch.includes(id), next = filmShows(id).slice(0, 12);
   return {
-    title: esc(L(f.title)), html: `<div class="filmhead">${posterHtml(f)}<div class="t"><div class="meta">${f.year} · ${f.run} ${S.lang === "hu" ? "perc" : "min"} · ${esc(L(f.g))}</div>${badgeHtml(st)}</div></div>
-    <p>${esc(L(f.ov))}</p>${info}
-    <div class="row" style="margin-block:12px"><button class="btn grow" data-act="togwatch" data-v="${id}">${w ? t("watching") + " ✓" : t("addWatch")}</button>${w ? `<button class="btn ghost" data-act="rules" data-v="${id}">${t("rules")}</button>` : ""}</div>
-    <div class="h2">${t("nextShows")}</div>${next.length ? `<div class="times">${next.map(s => `<button class="st ${s.sold ? "sold" : ""}" data-act="show" data-v="${s.id}"><b>${hhmm(s.start)}</b><small>${fdate(s.start)}</small><small>${esc(CIN[s.cin].name.replace("Cinema City ", "CC "))}</small><span class="p">${huf(fullPrice(s))}</span></button>`).join("")}</div>` : `<p class="note">–</p>`}`,
+    title: esc(f.title), html: `<div class="filmhead">${posterHtml(f)}<div class="t"><div class="meta">${t("showsNext", { n: filmCount(id) })}</div></div></div>
+    <div class="row" style="margin-block:12px"><button class="btn grow" data-act="togwatch" data-v="${esc(id)}">${w ? t("watching") + " ✓" : t("addWatch")}</button></div>
+    <div class="h2">${t("nextShows")}</div>${next.length ? `<div class="times">${next.map(s => { const f2 = fullOf(s); return `<button class="st" data-act="show" data-v="${esc(s.id)}"><b>${hhmm(s.start)}</b><small>${fdate(s.start)}</small><small>${esc(CIN[s.cinemaId].name)}</small><span class="p">${f2 ? huf(f2.huf) : `<span class="nodata">${t("noData")}</span>`}</span></button>`; }).join("")}</div>` : `<p class="note">${t("noShowsFilm")}</p>`}`,
   };
 }
-function sheetRules(id) {
-  const w = S.watch.find(x => x.film === id), r = w.rules;
-  const sw = (k, pro) => { const dis = pro && !S.pro; return `<button class="switch" role="switch" aria-checked="${!!r[k] && !dis}" ${dis ? 'aria-disabled="true"' : ""} data-act="rule" data-v="${id}|${k}"><span>${t("r_" + k)} ${pro ? `<span class="pill pro">${t("pro")}</span>` : ""}</span><i class="tg"></i></button>`; };
-  return { title: esc(L(FILM[id].title)), html: `<div class="h2">${t("rules")}</div>${sw("presale")}${sw("rerun")}${sw("last")}${sw("fmt", true)}${sw("price", true)}${S.pro ? "" : `<p class="note" style="margin-top:10px">${t("proOnly")}: ${t("proBody")}</p>`}` };
-}
 function sheetCinema(id) {
-  const c = CIN[id], adj = priceAdj.v[id] || 0, p = c.base;
-  const hist = Array.from({ length: 12 }, (_, i) => p.full + adj - (i < 8 ? 200 : 0) - (adj ? (i < 11 ? 0 : 0) : 0));
-  const mn = Math.min(...hist) - 100, mx = Math.max(...hist) + 100;
-  const pts = hist.map((v, i) => `${(i / 11 * 300 + 6).toFixed(1)},${(52 - (v - mn) / (mx - mn) * 46).toFixed(1)}`).join(" ");
-  const dn = c.disc ? `${c.disc.label}: −${c.disc.pct}%` : "–";
-  const now = NOW(), today = SHOWS.filter(s => s.cin === id && s.start >= now && s.start < dayStart(S.day + 1) + (S.day === 0 ? 0 : 0) && s.start >= dayStart(S.day)).sort((a, b) => a.start - b.start).slice(0, 12);
+  const c = CIN[id], site = safeUrl(c.website);
+  const day = SHOWS.filter(s => s.cinemaId === id && s.start >= NOW() && s.start >= dayStart(S.day) && s.start < dayStart(S.day + 1)).sort((a, b) => a.start - b.start);
+  const row = (k, v) => `<tr><td>${k}</td><td>${v}</td></tr>`;
+  const nd = `<span class="nodata">${t("noData")}</span>`;
+  const status = c.status === "ok" ? t("okRun") : c.status === "structure_changed" ? t("structChanged") : c.status === "disabled" ? t("disabled") : t("errRun");
   return {
-    title: esc(c.name), html: `<div class="meta">${c.district} · ${kmS(c)} · ${t(c.kind)}</div>
-    <table class="pr" style="margin-top:8px"><tr><td>${t("address")}</td><td>${esc(c.addr ? c.addr + ", Budapest" : "Budapest " + c.district)}</td></tr><tr><td>${t("halls")}</td><td>${c.halls}</td></tr><tr><td>${t("tech")}</td><td>${c.tech.join(", ") || "2D"}</td></tr><tr><td>${t("discountDays")}</td><td>${dn}</td></tr></table>
-    <p class="note">${t("concession")}: ${esc(c.buffet)}</p>
-    <div class="h2">${t("prices")}</div><table class="pr"><tr><td>${t("t_full")}</td><td>${huf(p.full + adj)}</td></tr><tr><td>${t("t_student")}</td><td>${huf(p.student + adj)}</td></tr><tr><td>${t("t_senior")}</td><td>${huf(p.senior + adj)}</td></tr><tr><td>${t("t_child")}</td><td>${huf(p.child + adj)}</td></tr>${p.vip ? `<tr><td>${t("t_vip")}</td><td>${huf(p.vip + adj)}</td></tr>` : ""}${c.tech.includes("3D") ? `<tr><td>${t("t_glasses")}</td><td>+${huf(GLASSES)}</td></tr>` : ""}</table>
-    <div class="h2">${t("priceTrend")}</div><svg class="spark" viewBox="0 0 312 58" role="img" aria-label="${t("priceTrend")}"><polyline points="${pts}" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="${pts.split(" ").pop().split(",")[0]}" cy="${pts.split(" ").pop().split(",")[1]}" r="3.5" fill="var(--accent)"/></svg>
-    <div class="h2">${t("showtimes")} · ${S.day === 0 ? t("today") : fdate(dayStart(S.day))}</div><div class="times">${today.map(s => `<button class="st" data-act="show" data-v="${s.id}"><b>${hhmm(s.start)}</b><small>${esc(L(FILM[s.film].title))}</small><small>${[...s.fmt, s.lang].join(" · ")}</small></button>`).join("") || `<span class="note">${t("noShows")}</span>`}</div>
-    <p class="demo">${t("sampleData")}</p>`,
+    title: esc(c.name), html: `<div class="meta">${c.district || ""} ${t(c.kind)}</div>
+    <table class="pr" style="margin-top:8px">${row(t("address"), c.addr ? esc(c.addr + (c.addr.includes("Budapest") ? "" : ", Budapest")) : nd)}${row(t("website"), site ? `<a href="${esc(site)}" target="_blank" rel="noopener noreferrer">${esc(site.replace("https://", ""))}</a>` : nd)}${row(t("ops"), `<span class="${c.status === "ok" ? "ok" : "err"}">${status}</span>`)}${row(t("lastOk"), fstamp(c.lastSuccessAt))}</table>
+    ${c.status === "ok" ? "" : `<p class="note err">${t("cinemaNoData")}${c.reason ? ` ${t("reason")}: ${esc(c.reason)}` : ""}${c.error ? ` ${esc(c.error)}` : ""}</p>`}
+    <div class="h2">${t("prices")}</div><p class="note">${t("priceNoneCinema")}</p>
+    <div class="h2">${t("showtimes")} · ${S.day === 0 ? t("today") : fdate(dayStart(S.day))}</div><div class="times">${day.slice(0, 40).map(s => `<button class="st" data-act="show" data-v="${esc(s.id)}"><b>${hhmm(s.start)}</b><small>${esc(s.title)}</small><small>${esc(showTags(s))}</small></button>`).join("") || `<span class="note">${t("noShows")}</span>`}</div>`,
   };
 }
 function sheetFilters() {
-  const F = S.F, grp = (g, items, label) => `<div class="h2">${label}</div><div class="chips" style="flex-wrap:wrap;overflow:visible">${items.map(([v, l]) => `<button class="chip" data-act="qf" data-g="${g}" data-v="${v}" aria-pressed="${F[g].includes(v)}">${l}</button>`).join("")}</div>`;
+  const F = S.F, grp = (g, items, label) => `<div class="h2">${label}</div><div class="chips" style="flex-wrap:wrap;overflow:visible">${items.map(([v, l]) => `<button class="chip" data-act="qf" data-g="${g}" data-v="${esc(v)}" aria-pressed="${F[g].includes(v)}">${l}</button>`).join("")}</div>`;
   return {
-    title: t("filters"), html: grp("lang", LANGS.map(l => [l, t(l)]), t("lang")) + grp("fmt", FMTS.map(f => [f, f]), t("format")) + grp("type", ["multiplex", "art"].map(k => [k, t(k)]), t("type")) + grp("part", PARTS.map(p => [p[0], t(p[0])]), t("daypart")) +
-      `<div class="h2">${t("district")}</div><select id="fd" class="chip" style="height:40px;width:100%"><option value="">${t("all")}</option>${DISTRICTS.map(d => `<option ${F.district === d ? "selected" : ""}>${d}</option>`).join("")}</select>
-    <div class="h2">${t("maxkm")}</div><div class="chips" style="flex-wrap:wrap;overflow:visible">${[0, 2, 5, 10].map(n => `<button class="chip" data-act="maxkm" data-v="${n}" aria-pressed="${F.maxkm === n}">${n ? n + " km" : t("any")}</button>`).join("")}</div>
+    title: t("filters"), html: grp("lang", LANGS.map(l => [l, t(l)]), t("lang")) + grp("fmt", fmts().map(f => [f, f]), t("format")) + grp("type", ["multiplex", "art"].map(k => [k, t(k)]), t("type")) + grp("part", PARTS.map(p => [p[0], t(p[0])]), t("daypart")) +
+      `<div class="h2">${t("district")}</div><select id="fd" class="chip" style="height:40px;width:100%"><option value="">${t("all")}</option>${districts().map(d => `<option ${F.district === d ? "selected" : ""}>${d}</option>`).join("")}</select>
     <div class="row" style="margin-top:18px"><button class="btn ghost grow" data-act="clearf">${t("clearFilters")}</button><button class="btn grow" data-act="sheetclose">${t("close")}</button></div>`,
   };
 }
-function sheetLoc() {
-  return { title: t("location"), html: `<div class="card" style="padding:4px 14px">${Object.entries(LOCS).map(([k, v]) => `<button class="listitem" data-act="setloc" data-v="${k}"><span class="grow">${t(v.k)}</span>${!S.gps && S.loc === k ? '<span class="pill pro">✓</span>' : ""}</button>`).join("")}</div><button class="btn ghost full" data-act="gps">${t("gps")}</button><p class="note" id="gpsnote"></p>` };
-}
-function sheetFeed() { S.feed.forEach(n => n.read = true); save(); renderHeader(); return { title: t("feed"), html: feedHtml() }; }
 function sheetPaywall() { return { title: t("proTitle"), html: `<p>${t("watchLimit", { n: FREE_LIMIT })}</p><p class="note">${t("proBody")}</p><button class="btn full" data-act="gopro">${t("upgrade")}</button>` }; }
 
-/* ============================== scraper simulation ============================== */
-const SIM = [
-  { type: "presale", film: "jegvirag", cin: "Cinema City", icon: "ev_presale",
-    apply() { const sh = genShows("jegvirag", { cin: ["cc-arena", "cc-westend", "cc-allee"], days: [42, 44], combos: [[["2D"], "DUB"], [["3D"], "DUB"]], per: 2 }); SHOWS.push(...sh); },
-    text: () => ({ hu: "Megjelentek az első vetítések (Cinema City, jan. közepétől).", en: "First screenings are listed (Cinema City, from mid-January)." }) },
-  { type: "rerun", film: "bladerunner", icon: "ev_rerun",
-    apply() { SHOWS.push(...genShows("bladerunner", { cin: ["urania", "toldi"], days: [3, 5], combos: [[["35mm"], "OV"]], per: 1 })); },
-    text: () => ({ hu: "35 mm-es újravetítés az Urániában és a Toldiban (OV, felirattal).", en: "35 mm re-release at Uránia and Toldi (OV with subtitles)." }) },
-  { type: "last", film: "kobold", icon: "ev_last",
-    apply() { SHOWS = SHOWS.filter(s => !(s.film === "kobold" && s.start >= dayStart(3))); SPECS.kobold.days[1] = 2; },
-    text: () => ({ hu: "A heti vetítésszám 14-ről 3-ra esett, kifutóban.", en: "Weekly screenings dropped from 14 to 3. Leaving soon." }) },
-  { type: "fmt", film: "neon", icon: "ev_fmt", pro: true,
-    apply() { SHOWS.push(...genShows("neon", { cin: ["cc-arena"], days: [2, 3], combos: [[["IMAX"], "OV"]], per: 1 }).map(s => ({ ...s, id: s.id + "-x" }))); },
-    text: () => ({ hu: "Új IMAX OV vetítések a Cinema City Arénában.", en: "New IMAX OV screenings at Cinema City Arena." }) },
-  { type: "price", film: "neon", icon: "ev_price", pro: true,
-    apply() { priceAdj.v["cc-arena"] = -300; priceAdj.v["cc-westend"] = -300; },
-    text: () => ({ hu: "Cinema City: a teljes árú jegy 300 Ft-tal olcsóbb lett.", en: "Cinema City: full-price tickets are 300 Ft cheaper." }) },
-  { type: "alert", icon: "alert", apply() { S.scraper = ["kino"]; }, text: () => ({ hu: "Kino Cafe: az oldalstruktúra megváltozott, a scraper leállt.", en: "Kino Cafe: page structure changed, scraper stopped." }) },
-];
-function simulate() {
-  const ev = SIM[S.simStep]; if (!ev) return;
-  ev.apply(); S.simStep++;
-  const txt = ev.text(), msg = L(txt), f = ev.film ? FILM[ev.film] : null;
-  const w = f ? S.watch.find(x => x.film === ev.film) : null;
-  let tag, ok = false;
-  if (ev.type === "alert") { tag = t("alert"); ok = true; }
-  else if (!w) tag = t("ev_notWatched");
-  else {
-    const r = w.rules, ruleOn = ev.type === "presale" ? r.presale : ev.type === "rerun" ? r.rerun : ev.type === "last" ? r.last : ev.type === "fmt" ? r.fmt : r.price;
-    if (ev.pro && !S.pro) tag = t("ev_proBlocked");
-    else if (!ruleOn) tag = t("noWatchRule");
-    else { ok = true; tag = t("sentTo") + (S.pro && ev.pro ? "" : S.pro ? " (⚡)" : ""); }
-  }
-  S.opsLog.unshift({ text: (f ? L(f.title) + ": " : "") + t(ev.icon), tag, ok });
-  if (ok && f) { const n = { t: Date.now(), title: `${t(ev.icon)}: ${L(f.title)}`, body: msg, read: false }; S.feed.unshift(n); toast(n.title, n.body); }
-  else toast(t(ev.icon) + (f ? `: ${L(f.title)}` : ""), `${msg} · ${tag}`);
-  save(); render();
-}
-function toast(a, b) { const el = document.createElement("div"); el.className = "toast"; el.innerHTML = `<b>${esc(a)}</b><span>${esc(b || "")}</span>`; document.getElementById("toasts").appendChild(el); setTimeout(() => el.remove(), 4200); }
-
 /* ============================== actions ============================== */
-function addWatch(id) {
-  if (!S.pro && S.watch.length >= FREE_LIMIT) { openSheet("paywall"); return false; }
-  S.watch.push({ film: id, rules: { presale: true, rerun: true, last: true, fmt: false, price: false } }); return true;
-}
+function toast(a, b) { const el = document.createElement("div"); el.className = "toast"; el.innerHTML = `<b>${esc(a)}</b><span>${esc(b || "")}</span>`; document.getElementById("toasts").appendChild(el); setTimeout(() => el.remove(), 4200); }
 const A = {
   tab(v) { S.tab = v; try { history.replaceState(null, "", "#" + v); } catch (e) { } },
-  day(v) { S.day = +v; }, sort(v) { S.sort = v; }, fstat(v) { S.fstat = v; },
+  day(v) { S.day = +v; }, sort(v) { S.sort = v; },
   qf(v, el) { const g = el.dataset.g; S.F[g] = tog(S.F[g], v); },
-  maxkm(v) { S.F.maxkm = +v; }, clearf() { S.F = DEFAULT().F; },
-  filters() { openSheet("filters"); }, pickloc() { openSheet("loc"); }, feed() { openSheet("feed"); },
-  film(v) { openSheet("film", v); }, cinema(v) { openSheet("cinema", v); }, show(v) { openSheet("show", v); }, rules(v) { openSheet("rules", v); },
+  clearf() { S.F = DEFAULT().F; },
+  filters() { openSheet("filters"); },
+  film(v) { openSheet("film", v); }, cinema(v) { openSheet("cinema", v); }, show(v) { openSheet("show", v); },
   sheetclose() { closeSheet(true); }, sheetback() { closeSheet(); },
-  setloc(v) { S.loc = v; S.gps = null; closeSheet(true); },
-  gps() {
-    const note = document.getElementById("gpsnote");
-    if (!navigator.geolocation) { note.textContent = "GPS n/a"; return; }
-    navigator.geolocation.getCurrentPosition(p => { S.gps = { lat: p.coords.latitude, lng: p.coords.longitude }; save(); closeSheet(true); render(); }, () => { note.textContent = S.lang === "hu" ? "A GPS nem érhető el ebben a nézetben. Válassz helyszínt a listából." : "GPS is unavailable here. Pick a place from the list."; }, { timeout: 4000 });
-  },
-  togwatch(v) { const i = S.watch.findIndex(x => x.film === v); if (i >= 0) S.watch.splice(i, 1); else if (!addWatch(v)) return; },
-  rule(v) { const [id, k] = v.split("|"), w = S.watch.find(x => x.film === id); if ((k === "fmt" || k === "price") && !S.pro) { openSheet("paywall"); return; } w.rules[k] = !w.rules[k]; },
+  togwatch(v) { if (S.watch.includes(v)) S.watch = S.watch.filter(x => x !== v); else { if (!S.pro && S.watch.length >= FREE_LIMIT) { openSheet("paywall"); return; } S.watch.push(v); } },
   gopro() { S.pro = true; closeSheet(true); toast("Pro", S.lang === "hu" ? "Pro aktiválva (demó)." : "Pro activated (demo)."); },
-  pro() { S.pro = !S.pro; if (!S.pro) S.watch.forEach(w => { w.rules.fmt = false; w.rules.price = false; }); },
+  pro() { S.pro = !S.pro; },
   signin(v) { S.user = v + " ID"; }, signout() { S.user = null; },
   lang(v) { S.lang = v; }, theme(v) { S.theme = v; applyTheme(); },
-  sim() { simulate(); }, resetdemo() { const keep = { lang: S.lang, theme: S.theme }; localStorage.removeItem("screenscout.v1"); location.reload(); },
-  buy(v) { const s = SHOWS.find(x => x.id === v); S.clicks.push({ cinema: CIN[s.cin].name, time: hhmm(Date.now()), url: utmUrl(s) }); toast(t("buy"), utmUrl(s)); },
-  copyurl(v) { const s = SHOWS.find(x => x.id === v), u = utmUrl(s); try { navigator.clipboard.writeText(u).then(() => toast(t("copyUrl"), "OK"), () => selectUrl()); } catch (e) { selectUrl(); } },
+  buy(v) { const s = SHOWS.find(x => x.id === v), u = safeUrl(s.bookingUrl); if (!u) return; S.clicks.push({ cinema: CIN[s.cinemaId].name, time: hhmm(Date.now()), url: u }); window.open(u, "_blank", "noopener,noreferrer"); },
+  copyurl(v) { const s = SHOWS.find(x => x.id === v), u = safeUrl(s.bookingUrl); if (!u) return; try { navigator.clipboard.writeText(u).then(() => toast(t("copyUrl"), "OK"), () => selectUrl()); } catch (e) { selectUrl(); } },
 };
 function selectUrl() { const el = document.getElementById("url"); if (!el) return; const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
 function applyTheme() { const r = document.documentElement; if (S.theme === "auto") r.removeAttribute("data-theme"); else r.setAttribute("data-theme", S.theme); }
 
 document.addEventListener("click", e => {
   const el = e.target.closest("[data-act]"); if (!el) { if (e.target.id === "scrim") { closeSheet(true); } return; }
-  if (el.getAttribute("aria-disabled") === "true" && el.dataset.act !== "rule") return;
   const fn = A[el.dataset.act]; if (!fn) return;
-  const keep = ["rule", "qf", "maxkm", "clearf", "togwatch"].includes(el.dataset.act) && stack.length; if (keep) stack[stack.length - 1].keep = true;
+  const keep = ["qf", "clearf", "togwatch"].includes(el.dataset.act) && stack.length; if (keep) stack[stack.length - 1].keep = true;
   fn(el.dataset.v, el); save(); render();
 });
 document.addEventListener("input", e => { if (e.target.id === "q") { S.q = e.target.value; const pos = e.target.selectionStart; render(); const q = document.getElementById("q"); q.focus(); q.setSelectionRange(pos, pos); } });
@@ -679,16 +536,20 @@ function render() {
   renderSheet();
   document.documentElement.lang = S.lang;
 }
-function init() {
-  load(); buildShows();
-  // replay persisted sim steps so data matches the saved state
-  const done = S.simStep; S.simStep = 0; const feed = S.feed, ops = S.opsLog, sc = S.scraper;
-  for (let i = 0; i < done; i++) SIM[i].apply(); S.simStep = done; S.feed = feed; S.opsLog = ops; S.scraper = sc;
+async function init() {
+  load();
   const h = location.hash.slice(1); if (["program", "films", "cinemas", "watchlist", "profile"].includes(h)) S.tab = h;
   applyTheme(); render();
+  try {
+    const r = await fetch("data/showtimes.json", { cache: "no-cache" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    ingest(await r.json());
+  } catch (e) { LOAD_ERR = true; }
+  S.watch = S.watch.filter(id => FILM[id]); // drop ids from a previous data set
+  render();
 }
 window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (["program", "films", "cinemas", "watchlist", "profile"].includes(h)) { S.tab = h; render(); } });
-window.__ss = { get S() { return S; }, SHOWS: () => SHOWS, filmStatus, FILMS, CINEMAS };
+window.__ss = { get S() { return S; }, SHOWS: () => SHOWS, FILMS: () => FILMS, CINEMAS: () => CINEMAS, get DATA() { return DATA; } };
 init();
 </script>
 </body>

@@ -18,7 +18,7 @@ const FORMAT_RULES = [
 const LANG_RULES = [
   ['SUB-EN', /\b(eng(lish)?\s*sub(s|titles?)?|angol\s*felirat(tal)?)\b/i],
   ['DUB', /\b(szink(ron(izált)?)?|magyarul|magyar\s*hang|hun(garian)?\s*dub(bed)?)(?![a-záéíóöőúüű])\.?/i],
-  ['OV', /\b(ov|eredeti\s*nyelv(en)?|feliratos|felirattal|orig(inal)?\s*version|vo(st)?)\b/i],
+  ['OV', /\s*[-–]\s*original\s+language(\s+with\s+hungarian\s+subtitles)?|\b(ov|eredeti\s*nyelv(en)?|feliratos|felirattal|orig(inal)?\s*version|vo(st)?)\b/i],
 ];
 
 const NOISE = /[\[\(]\s*[\]\)]/g;

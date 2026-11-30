@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" class="hu">
+    <head>
+        <title>Műsoron | Uránia Nemzeti Filmszínház</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+        <script type="text/javascript">
+            BASEURL = 'https://urania-nf.hu/';
+        </script>
+        <link rel="stylesheet" href="/css/base/base.css" type="text/css" media="screen" />
+        <link rel="stylesheet" href="/css/base/index_frontend.css" type="text/css" media="screen" />
+        <!--link href='http://fonts.googleapis.com/css?family=PT+Sans+Narrow:400,700&subset=latin-ext,latin' rel='stylesheet' type='text/css'-->
+
+        <link href='https://fonts.googleapis.com/css?family=Open+Sans+Condensed:700,300&subset=latin,latin-ext' rel='stylesheet' type='text/css' />
+        <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,700,700italic&subset=latin,latin-ext' rel='stylesheet' type='text/css' />
+                <link rel="stylesheet" href="/css/base/betuk_3.css" type="text/css" media="screen" />
+        <link rel="stylesheet" href="/css/module/nivo-slider.css" type="text/css" media="screen" />
+        <link rel="stylesheet" href="/css/module/officinasansitctot-book.css" type="text/css" />
+        <script src="/js/plugin/jquery-1.9.1.min.js" type="text/javascript"></script>
+        <script src="/js/plugin/jquery-ui-1.10.0.custom.min.js" type="text/javascript" ></script>
+        <script src="/js/base/modernizr.js" type="text/javascript"></script>
+        <script src="/js/plugin/jquery.nivo.slider.pack.js" type="text/javascript"></script>
+        <script src="/js/base/basic.js" type="text/javascript"></script>
+        <script src='/js/plugin/clearbox.js?1' type='text/javascript'></script>
+        <link href='https://vjs.zencdn.net/c/video-js.css' rel='stylesheet'>
+                <script src='https://vjs.zencdn.net/c/video.js'></script>
+                <script>
+                    $(document).ready(function () {
+                        videoid = 1;
+                        $('video').each(function(i, val) {
+                                $(this).attr('id', 'video_' + videoid);
+                                _V_('video_' + videoid, {}, function(){
+                                  // Player (this) is initialized and ready.
+                                  console.log('video_' + videoid + ' initialized');
+                                  videoid++;
+                                });            
+                        });
+                    });
+                </script><link rel='stylesheet' href='/css/module/module.musor.css' type='text/css' media='screen' />
+                <script>
+                    function get_napi_musor(date, div) {
+                        
+                        var data={
+                            module: 'Musor',
+                            c: 'napiMusor',
+                            date: date
+                        };
+                        res = sendTask(data, function () {}, true);
+                        $('#'+div).html(res);
+                    
+                    }
+                </script><script>
+                    function get_havi_naptar(date, div) {
+                        
+                        var data={
+                            module: 'Esemenyek',
+                            c: 'show_naptar_havi',
+                            date: date
+                        };
+                        res = sendTask(data, function () {}, true);
+                        $('#'+div).html(res);
+                    
+                    }
+                </script>		  <link rel="stylesheet" type="text/css" media="screen" href="/js/plugin/DataTables-1.9.1/css/jquery.dataTables_themeroller.css" />
+		  <link rel="stylesheet" type="text/css" media="screen" href="/js/plugin/DataTables-1.9.1/extras/ColVis/css/ColVis.css" />
+		  <link rel="stylesheet" type="text/css" media="screen" href="https://urania-nf.hu//css/module/module.tagek.css" />
+		  <script type="text/javascript" src="/js/plugin/DataTables-1.9.1/jquery.dataTables.js"></script>
+		  <script type="text/javascript" src="/js/plugin/DataTables-1.9.1/extras/ColVis/js/ColVis.js"></script>
+		  <script type="text/javascript" src="https://urania-nf.hu//js/module/module.tagek.js"></script>
+        <script type="text/javascript">
+		    $(document).ready(function(){
+		    	/*Az odlal tetejére*/
+		    	$("#scroll-top").click(function(e){
+					e.preventDefault();
+					 $("html, body").animate(
+					 	{scrollTop:0},
+					 	'slow'
+					 	/*'easeOutCirc'*/
+					 );
+				});
+		        $("ul#menu li").hover(function() {
+		            if ($(this).find('.submenu').length > 0) {
+                        $('body').toggleClass("body_subm");
+                    }
+		        });
+                if ($('.submenu_selected').length > 0) {
+                    $('body').addClass("body_subm_fix");
+                }
+                /* Main page */
+               
+               
+               /* Keresés trigger klikkje */
+               $( "#kereses_trigger" ).click(function() {
+               		if ($('form.kereses_mob').hasClass('close')){
+               			/*Nyitás*/
+               			$('form.kereses_mob').toggleClass('open close');
+               			$('#kereses_mob').fadeToggle('slow', function() {
+	  							$('#kereses_mob').focus();
+               			});
+               		}
+               		else if ($('form.kereses_mob').hasClass('open')){
+               			/*Zárás*/
+               			$('#kereses_mob').fadeToggle('slow', function() {
+               				$('form.kereses_mob').toggleClass('open close');
+               			});
+  					}
+				});
+				/*Menüre vonatkozó JS*/
+				if ($(document).width() > 900 ) {
+					$('#menu').addClass('norm_menu').removeClass('mob_menu');
+					$('body').removeClass('mobile');
+					CB_AllowedToRun='on';
+               	}
+               	else {
+               		$('#menu').addClass('mob_menu').removeClass('norm_menu');
+               		$('body').addClass('mobile');
+               		CB_AllowedToRun='off';
+               	}
+               	$(window).resize(function() {
+               		if ($(document).width() > 900 ) {
+               			$('#menu').addClass('norm_menu').removeClass('mob_menu');
+               			$('body').removeClass('mobile');
+               			CB_AllowedToRun='on';
+               		}
+               		else {
+               			$('#menu').addClass('mob_menu').removeClass('norm_menu');
+               			$('body').addClass('mobile');
+               			CB_AllowedToRun='off';
+               		}
+               });
+               /*Almenü trigger*/
+				var subtrig= "<span class='submenu_trigger'>»</span>";
+				$(subtrig).appendTo( $( "ul.submenu" ).parent().children('a') );
+
+               /* Aktív menüpontok detektálása */
+              	if ($('#menu .submenu_selected').length>0) {
+              		$('#menu .submenu_selected').addClass('submenu_curr');
+					$('#menu').addClass('has_sub');
+				}
+				else{
+					$('#menu').addClass('no_sub');
+				}
+
+				if ($('#menu a.aktiv').length>0) {
+					$('#menu a.aktiv').parent('li').addClass('aktiv');
+				}
+				/*Menü nyit-csuk*/
+				$( "#menutrigger" ).click(function() {
+					$( "#menutrigger" ).toggleClass('open');
+					$('#menu').slideToggle('slow', function() {});
+				});
+				/*Almenü nyit-csuk*/
+				$( "span.submenu_trigger" ).click(function(e) {
+					e.preventDefault();
+					e.stopPropagation();
+					$('#menu').removeClass('no_sub').addClass('has_sub');
+					$('#menu .submenu_curr').removeClass('submenu_curr');
+					$('#menu .aktiv').removeClass('aktiv');
+					$(this).parent().addClass('aktiv');
+					$(this).parent().parent().addClass('aktiv');
+					$(this).parent().next().addClass('submenu_curr');
+				});
+				/*Vissza gomb*/
+				$( "li.back" ).click(function() {
+					$('#menu .aktiv').removeClass('aktiv');
+					$('#menu').removeClass('has_sub').addClass('no_sub');
+					$('#menu .submenu_curr').removeClass('submenu_curr');
+				});
+				if ( $( "#menu a.aktiv").attr("href") == '/tarsmuveszetek' ){
+					 $('body').addClass("tars_muv");
+				}
+                /*Napi műsor áthelyezése a főoldalon */
+				if ($(".mainpage .napi_musor_box").length >0) {
+					/*Onload*/
+					if ($(document).width() < 900 ) {
+                				$("#jobb_panel .napi_musor_box").prependTo('#index-03 .mob_box.top');
+                	}
+					/*Resize*/
+					$(window).resize(function() {
+               			if ($(document).width() < 900 ) {
+							$("#jobb_panel .napi_musor_box").prependTo('#index-03 .mob_box.top');
+                		}
+                		else{
+                			$("#index-03 .mob_box.top .napi_musor_box").prependTo('#jobb_panel');
+                		}
+                	});
+               }
+              /*Alkategóriák áthelyezése */
+             if ($('.right_bar_top_menu').length >0) {
+             	/*Onload*/
+					if ($(document).width() < 900 ) {
+                				$("#jobb_panel .right_bar_top_menu").prependTo('#index-03 .mob_box.top');
+                	}
+					/*Resize*/
+					$(window).resize(function() {
+               			if ($(document).width() < 900 ) {
+                				$("#jobb_panel .right_bar_top_menu").prependTo('#index-03 .mob_box.top');
+                		}
+                		else {
+                			$(".mob_box.top .right_bar_top_menu").prependTo('#jobb_panel');
+                		}
+                	});
+             }
+
+             /* Premierek nyit-csuk */
+				$( ".premierek_box .musor_cim" ).click(function() {
+					$(this).next().slideToggle('slow');
+				});
+             /* Események nyit-csuk */
+             $( ".esemeny_lista .musor_cim" ).click(function() {
+				$(this).next().slideToggle('slow');
+			});
+			/* Hírlevél nyit-csuk */
+             $( "#hirlevel .musor_cim" ).click(function() {
+				$(this).next().slideToggle('slow');
+			});
+			/* Naptár nyit-csuk */
+             $( ".mobile_calend h2.month" ).click(function() {
+				$(this).next().slideToggle('slow');
+			});
+		        $(document).on({
+                    mouseenter: function () {
+                        console.log('enter');
+                        $(this).children(".eventlist").show();
+                    },
+                    mouseleave: function () {
+                        console.log('leave');
+                        $(this).children(".eventlist").hide();
+                    }
+                }, '.has_event, .has_eventinvalid');
+                //$('.film_separator_w, .film_separator_h').last().hide();
+	        });
+        </script>
+        <link rel="stylesheet" type="text/css" href="/cookies/cookieconsent.min.css" />
+  <script src="/cookies/cookieconsent.min.js"></script>
+ <script>
+        window.addEventListener("load", function(){
+            window.cookieconsent.initialise({
+                "palette": {
+                    "popup": {
+                        "background": "#ea972b",
+                        "text": "#ffffff"
+                    },
+                    "button": {
+                        "background": "#424242",
+                        "text": "#ffffff"
+                    }
+                },
+                "position": "bottom-left",
+                "content": {
+                    "message": "Annak érdekében, hogy a legjobb felhasználói élményt tudjuk nyújtani, az oldalunk sütiket (cookie-at) használ.",
+                    "dismiss": "Rendben",
+                    "link": "adatvédelmi nyilatkozat",
+                    "href": "/adatvedelmi-tajekoztato"
+                }
+            })});
+    </script>
+    </head>
+<body >
+<!-- Alias: musoron--><!--div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "http://connect.facebook.net/hu_HU/all.js#xfbml=1";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script-->
+<div id="fb-root"></div>
+<script>
+window.fbAsyncInit = function() {
+  FB.init({
+    appId: '154065824717534',
+    xfbml: true,
+    version: 'v26.0'
+  });
+};
+(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "https://connect.facebook.net/hu_HU/sdk.js";
+  js.async = true;
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));
+</script>
+
+
+<div id="Table_01">
+	<div align="center" id='centerer'>
+		<div class="panel fejlec">
+				<div id="index-01" class="box">
+				<form class="kereses_mob close" onsubmit="location.href='/hu/search?subalias='+encodeURIComponent($('#kereses_mob').val()); return false;">
+	                    <input id="kereses_mob" name='search' placeholder="Kereső" />
+	                    <span id='kereses_trigger'></span>
+	            </form>
+				<div id="logo">
+					<a href="https://urania-nf.hu/">
+						<img alt="" src="https://urania-nf.hu/_core/images/logo_hu.png" />
+					</a>
+				</div>
+				<div class="onright">
+					<div class="small_menu">
+					                    <a class='fejlec_link onleft' href='/sajto' id="sajto">SAJTÓ</a>
+                    <a class='fejlec_link' href='/rendezvenyhelyszin' id="rendezveny">RENDEZVÉNYSZERVEZÉS</a>
+                    <a class='fejlec_link onright' href='/kapcsolat' id="kapcsolat">KAPCSOLAT</a>
+				                <div class="clebo"></div>
+                </div>
+					<form class="kereses" onsubmit="location.href='/hu/search?subalias='+encodeURIComponent($('#kereses').val()); return false;">
+	                    <input id="kereses" name='search' placeholder="Kereső">
+	                </form>
+	                <div class="mobil fb-like" data-href="https://www.facebook.com/UraniaBudapest" data-width="120" data-layout="button_count" data-action="like" data-show-faces="false" data-share="false"></div>
+					<div id="nyelvvalto">
+						<span>
+	                    <a  class='curr hun' ><span class="desk">HU</span></a>
+	                   <span class="desk">/</span>
+	                    <a  class='act en' href='/en/now_showing' ><span class="desk">EN</span></a>
+	                    </span>
+	                </div>
+	                <div class="clebo"></div>
+                </div>
+                <div id="cim">
+					<span>
+						<a href="/map.php" rel="clearbox[width=650,height=450]">1088 Budapest, Rákóczi út 21.</a>
+						<a href="tel:+3614863400">tel.: (06 1) 486-3400</a>
+					</span>
+				</div>
+				<div id="header-buttons" class="mobile">
+					<a href="tel:+3614863400" class="call-us mobile">
+						<span class="text">
+	                    	                    			Hívjon minket
+                    		                   		</span>
+                   		<span class="hover">
+                   			+36 1 486-3400
+                   		</span>
+	                </a>
+	                <a target="_blank" href="https://www.google.hu/maps/place/R%C3%A1k%C3%B3czi+%C3%BAt+21/@47.495274,19.065078,17z/data=!3m1!4b1!4m2!3m1!1s0x4741dc5d3ede55ed:0x49fdca854b26a9ef" class="find-us mobile">
+	                	<span class="text">
+	                                        		Térkép
+                    	                   		</span>
+                   		<span class="hover">
+                   			1088 Budapest, Rákóczi út 21.
+                   		</span>
+                   	</a>
+				</div>
+                <form name="jegyform" method="post" target="_blank" action="https://ticket.urania-nf.hu/index.php">
+                    <input type="hidden" value="c" name="order" />
+                    <input type='hidden' name="kb" value='' />
+                </form>
+				</div>
+			</div>
+			<div class="panel menu">
+				<div id="index-02" class="box">
+					<div id="menutrigger">
+						<span class="before"></span>
+						<span class="text">
+							                    			Menü
+                    								</span>
+						<span class="after"></span>
+					</div>
+				<ul id="menu">
+					<li class='back'><span>«
+						                    			Vissza a főmenühöz
+                    		                   		</span>
+					</li>
+				    <li><a class='aktiv' href='/film'>Filmek</a><ul class='submenu submenu_selected'><li><a class='aktiv' href='/musoron'>Műsoron</a></li><li><a  href='/hamarosan'>Hamarosan</a></li><li><a  href='/filmklubok'>Filmklubok</a></li><li><a  href='/iskolaknak'>Iskoláknak</a></li><li><a  href='/fesztivalok'>Fesztiválok</a></li></ul></li><li><a  href='/tarsmuveszetek'>Társművészetek</a><ul class='submenu'><li><a  href='/opera'>Opera</a></li><li><a  href='/szinhaz'>Színház</a></li><li><a  href='/balett'>Balett</a></li><li><a  href='/kiallitas'>Kiállítás</a></li><li><a  href='/koncert'>Koncert</a></li><li><a  href='/archivum'>Korábbi előadások</a></li></ul></li><li><a  href='/urania'>Az Urániáról</a><ul class='submenu'><li><a  href='/kuldetes'>Küldetés</a></li><li><a  href='/tortenet'>Történet</a></li><li><a  href='/rolunk-irtak'>Rólunk írták</a></li><li><a  href='/epulet'>Épület</a></li><li><a  href='/galeria'>Galéria</a></li><li><a  href='/munkatarsak'>Munkatársak</a></li></ul></li><li><a  href='/latogatoknak'>Látogatóknak</a><ul class='submenu'><li><a  href='/elerhetoseg'>Elérhetőség</a></li><li><a  href='/kavehaz'>Kávéház</a></li><li><a  href='/hazirend'>Házirend</a></li><li><a  href='/gyik'>GYIK</a></li></ul></li><li><a  href='/naptar'>Eseménynaptár</a></li><li><a  href='/jegyek'>Jegyek</a></li><li><a  href='/vetitett-kepes-eloadasok'>Vetített képes előadások</a></li><li><a  href='/dokumentumok'>Dokumentumtár</a></li>                    <li class="mob_menu">
+                                        	<a href='/sajto'>SAJTÓ</a>
+                                       	</li>
+                   	<li class="mob_menu">
+                                        	<a href='/rendezvenyhelyszin'>RENDEZVÉNYSZERVEZÉS</a>
+                                       	</li>
+                   	<li class="mob_menu">
+                                        	<a href='/kapcsolat'>KAPCSOLAT</a>
+                                       	</li>
+				</ul>
+				</div>
+			</div>
+
+            <div class="panel tart">
+            	<div id="index-03" class="box">
+            		<div class="mob_box top"></div>
+	                <div id="tartalom">
+	                    <!-- slide 002 --><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/-a-fekete-golyo-premier-elotti-vetites' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261112170157_rjfrk6hxkw6.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3> A fekete golyó - Premier előtti vetítés</h3><span class='besorolas'> (16)</span><div class='rovid'>Három korszak, három sors a történelem viharában. Az év Oscar-esélyes spanyol filmje.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/a-legmaganyosabb-ember-a-varosban' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261030141657_87qn96bkmpa.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>A legmagányosabb ember a városban</h3><span class='besorolas'> (12)</span><div class='rovid'>Al Cook blueszenész egy bontásra ítélt bécsi bérház utolsó lakójaként él, régi emlékek, és lemezek között.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/a-pokol-elovilaga' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261030143313_krqtrxu0h6j.jpg")' class='film_kep'>
+                    <span class='film_cimke'><div class='film_cimke cimke_premier'></div></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>A pokol élővilága</h3><span class='besorolas'> (16)</span><div class='rovid'>Egy vacsora, egy hatalmas család, és egy játszma, ahol senki sem ártatlan.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/a-velazquez-rejtely' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20260717110910_xhavc2awcj0.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>A Velázquez-rejtély</h3><span class='besorolas'> (12)</span><div class='rovid'>Lépj be Velázquez festményeinek világába, ahol minden ecsetvonás egy újabb rejtélyt rejt.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/analog-szerelem' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261030144123_0myrc3k1g89.jpg")' class='film_kep'>
+                    <span class='film_cimke'><div class='film_cimke cimke_premier'></div></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Analóg szerelem</h3><span class='besorolas'> (12)</span><div class='rovid'>1985 nyara: első szerelem, nagy álmok és a felnőtté válás kacskaringós útja.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/apafold-premier-elotti-vetites' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261005150831_pewkesam95u.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Apaföld - Premier előtti vetítés</h3><span class='besorolas'> (16)</span><div class='rovid'>Pawel Pawlikowski fekete-fehér történelmi trilógiájának záró része premier előtt. </div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/argentin-tortenetek' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20260717103341_7rj75he8y9b.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Argentin történetek</h3><span class='besorolas'> (16)</span><div class='rovid'>Az Argentin történetek 16 rövid epizódban mutat görbe tükröt a modern társadalomnak.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/az-erdo-zeneje' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261002172133_2m408yraspe.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Az erdő zenéje</h3><span class='besorolas'> (12)</span><div class='rovid'>Lenyűgöző filmes utazás a természet szeretetéről, amely generációkat köt össze.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/az-orokseg' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20260916182339_heub63e8pj7.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Az örökség</h3><span class='besorolas'> (16)</span><div class='rovid'>Egy hosszú éjszaka, amely során egy család régóta őrzött titkai lassan felszínre kerülnek.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/az-uj-dolgok-hangja-premier-elotti-vetites' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261120170513_g5pzvhvu6nx.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Az új dolgok hangja - Premier előtti vetítés</h3><span class='besorolas'> (16)</span><div class='rovid'>Paolo Genovese legújabb filmje! | 12.04.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/az-utolso-new-york-i-zsebtolvaj' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261019094553_sjw1xqve7nf.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Az utolsó New York-i zsebtolvaj</h3><span class='besorolas'> (16)</span><div class='rovid'>Egy öreg zsebtolvaj utolsó nagy dobása – de ezúttal ő kerül célkeresztbe.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/celluloid-nights-by-cinema-niche-in-bruges' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261112141835_9qt6gxptuh1.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Celluloid Nights by Cinema Niche: In Bruges</h3><span class='besorolas'> (18)</span><div class='rovid'>Martin McDonagh filmje  35 mm-es kópiáról. | 12.17.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/de-gaulle-az-ellenallas-hajnala' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20260919145919_mbue2n9364a.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>De Gaulle – Az ellenállás hajnala</h3><span class='besorolas'> (16)</span><div class='rovid'>Egy ember kitartása és a remény megváltoztatja a történelmet.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/dune-harmadik-resz' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261118135826_cg7cb1f2tar.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Dűne - Harmadik rész</h3><span class='besorolas'> (16)</span><div class='rovid'>Húsz év, egy galaktikus birodalom, számtalan titok és egy elkerülhetetlen végzet – Paul Atreides visszatér!</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/dune-harmadik-resz-premier-elotti-vetites' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261119125556_mx47ngk6hn2.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Dűne - Harmadik rész | Premier előtti vetítés</h3><span class='besorolas'> (16)</span><div class='rovid'>A Dűne-trilógia nagyszabású fináléja!</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/egy-szobalany-naploja' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261120161135_v91bgzjm8jb.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Egy szobalány naplója</h3><span class='besorolas'> (16)</span><div class='rovid'>Radu Jude legújabb filmjében ismét a társadalmi egyenlőtlenségeket ostorozza.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/ertelem-es-erzelem' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20260919134812_nczswq92axq.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Értelem és érzelem</h3><span class='besorolas'> (12)</span><div class='rovid'>Jane Austen klasszikusa új köntösben: szerelem, testvéri összetartás és romantikus kalandok várnak.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/exhibition-on-screen-turner-constable' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261124135514_95vhsb4z5vn.jpg")' class='film_kep'>
+                    <span class='film_cimke'><div class='film_cimke cimke_csak_urania_hu'></div></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Exhibition on Screen: Turner & Constable</h3><span class='besorolas'> (12)</span><div class='rovid'>Két kiemelkedő brit művész, két eltérő látásmód! </div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/fjord-premier-elotti-vetites' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261127160714_1jczf0ey3ku.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Fjord - Premier előtti vetítés</h3><span class='besorolas'> (16)</span><div class='rovid'>Cristian Mungiu Arany Pálma-díjas új filmje premier előtt! | 12.26.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/heysel-85' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261118155014_efcr6erbrku.jpg")' class='film_kep'>
+                    <span class='film_cimke'><div class='film_cimke cimke_premier'></div></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Heysel 85</h3><span class='besorolas'> (16)</span><div class='rovid'>A Heysel 85 az 1985-ös brüsszeli stadiontragédia és a 39 áldozat megrázó történetét idézi fel.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/hogyan-tudnek-elni-nelkuled-2-' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261026112240_6np4qn6qp9f.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Hogyan tudnék élni nélküled? 2.</h3><span class='besorolas'> (12)</span><div class='rovid'>Szerelem, titkok és zene – egy esküvő, ahol bármi megtörténhet!</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-a-kozjo' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261127110643_xxhgxq82843.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: A közjó</h3><span class='besorolas'></span><div class='rovid'>Egy különös utazás a dél-olasz hegyekben, Rocco Papaleo színész-rendezővel. </div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-a-teniszedzo' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261127110007_znyhwh4an76.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: A teniszedző</h3><span class='besorolas'></span><div class='rovid'>Egy különc edző és egy tehetséges fiú közös útja, Pierfrancesco Favino főszerepléésvel. </div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-az-uj-dolgok-hangja' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261125171629_ywewq923wwg.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Az új dolgok hangja</h3><span class='besorolas'> (16)</span><div class='rovid'>Három házaspár, hat sors és egy váratlan találkozás, amely mindent megváltoztat. </div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-franco-battiato-a-hosszu-utazas' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261127113916_hjs1m6u7c8w.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Franco Battiato. A hosszú utazás</h3><span class='besorolas'></span><div class='rovid'>Betekintés egy olasz zenei legenda életébe.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-ilyen-az-elet' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261127114900_1xhzf5s382b.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Ilyen az élet</h3><span class='besorolas'></span><div class='rovid'>A hagyomány és a fejlődés csap össze Szardínia gyönyörű partvidékén.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-meg-egyet-az-utra' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261119151729_ya8jb790a44.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Még egyet az útra</h3><span class='besorolas'> (16)</span><div class='rovid'>Francesco Sossai filmje tisztelgés Olaszország és az olasz filmművészet nagyjai előtt.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-neruda-postasa' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261125173556_t2yu3z1ezzj.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Neruda postása</h3><span class='besorolas'></span><div class='rovid'>Egy különleges barátság, egy mindent elsöprő szerelem és a költészet varázsa. </div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-oromben-es-banatban' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261127113214_hueqfhehwr3.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Örömben és bánatban</h3><span class='besorolas'></span><div class='rovid'>Ferzan Özpetek új filmje premier előtt látható a sorozatban.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-rovid-kis-romanc' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261119153438_nfcs38gk9jk.jpg")' class='film_kep'>
+                    <span class='film_cimke'><div class='film_cimke cimke_csak_urania_hu'></div></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Rövid kis románc</h3><span class='besorolas'></span><div class='rovid'>Egy váratlan románc, amely négy ember életét és kapcsolatát örökre megváltoztatja.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-szemet-szemert' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261127104636_k3qzc4xkzuu.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Szemet szemért</h3><span class='besorolas'></span><div class='rovid'>Vittorio De Sica szellemes társadalomkritikája, Alberto Sordi felejthetetlen alakításával.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-szemkozti-ablak' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261119161752_604txpmka56.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Szemközti ablak</h3><span class='besorolas'> (16)</span><div class='rovid'>Egy váratlan találkozás, egy kibontakozó szerelem és a múlt titkai, amelyek mindent megváltoztatnak.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-szepek-szepe' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261125171846_tch6whvasch.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Szépek szépe</h3><span class='besorolas'></span><div class='rovid'>120 éve született Luchino Viscontira emlékezünk! </div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-testverek' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261127111653_a63nm7sayau.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Testvérek</h3><span class='besorolas'></span><div class='rovid'>Valós történet ihlette film két testvér szívmelengető útjáról – egymás felé.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/italiai-utazas-2026-27/italiai-utazas-toresvonalak' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261125172305_xx6nhg2q04q.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Itáliai utazás: Törésvonalak</h3><span class='besorolas'></span><div class='rovid'>Vendégek: Stefano Chiantini (rendező) és Barbora Bobulova, Adriano Giannini (főszereplők) </div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/karacsonyra-megjovok-premier-elotti-vetites' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261123102624_fk51um6tn7w.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Karácsonyra megjövök - Premier előtti vetítés</h3><span class='besorolas'> (12)</span><div class='rovid'>Herendi Gábor legújabb filmje premier előtt! | 12.02</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/meg-egyet-az-utra' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261029141123_hguvtsq7mp7.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Még egyet az útra</h3><span class='besorolas'> (16)</span><div class='rovid'>Francesco Sossai filmje tisztelgés Olaszország és az olasz filmművészet nagyjai előtt.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/mommy-blue' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20260919140032_n4zasheh99t.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Mommy Blue</h3><span class='besorolas'> (12)</span><div class='rovid'>Hol húzódik a határ a szeretetből vállalt gondoskodás és az önfeláldozás között? </div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/moulin' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261029134929_gj0x15ckt3u.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Moulin</h3><span class='besorolas'> (16)</span><div class='rovid'>Egy szoba, két végletes akarat, életre-halálra szóló párharc – Nemes László legújabb filmje! </div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/parhuzamos-tortenetek' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20260924095449_huytr2qye84.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Párhuzamos történetek</h3><span class='besorolas'> (16)</span><div class='rovid'>Asghar Farhadi világsztárokat felvonultató új filmje. </div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/primetime-vadaszido' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261116111927_xxb4838chsx.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Primetime – Vadászidő</h3><span class='besorolas'> (18)</span><div class='rovid'>Rejtett kamerák, sokkoló leleplezések, megdöbbentő igazságok!</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/sacre-coeur-a-szent-sziv-csodalatos-hatalma' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20260519165710_1una2f6s5nb.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>SACRÉ COEUR - A Szent Szív csodálatos hatalma</h3><span class='besorolas'> (12)</span><div class='rovid'>A Szent Szív tiszteletéről készült dokumentumfilm.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/spanyol-filmhet-2026/spanyol-filmhet-2026-a-fekete-golyo-' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261029151838_m0v8t28bphm.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Spanyol Filmhét 2026: A fekete golyó </h3><span class='besorolas'> (16)</span><div class='rovid'>Filmheti ráadás november 23-án a Cannes-ban a legjobb rendezés díját elnyert alkotásból </div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/tancstudio-tokio' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261029132820_kuxb6v1shyb.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Táncstúdió, Tokió</h3><span class='besorolas'> (16)</span><div class='rovid'>Szenvedélyes dramedy a tánc szépségéről, gyászról, vágyakról és szerelemről.</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/tony-egy-sef-szuletese' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20260916170134_383u93uhpbn.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Tony – Egy séf születése</h3><span class='besorolas'> (16)</span><div class='rovid'>Anthony Bourdain története, ahogy egy nyár örökre megváltoztatta az életét.</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/vadlo-kilenc' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261029134135_btfnx5k6n39.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Vadló Kilenc</h3><span class='besorolas'> (16)</span><div class='rovid'>Két CIA-ügynök, két lázadó diáklány – a paradicsomi sziget a titkok és árulás poklává válik!</div></div>
+                </a><div class='film_separator_h'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/wicker-a-vesszobol-font-ferj-premier-elotti-vetites' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261126120507_bk1hkgpnzhx.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Wicker - A vesszőből font férj - Premier előtti vetítés</h3><span class='besorolas'> (16)</span><div class='rovid'>Mi történik, ha egy halászasszony vesszőből font férjet rendel magának?</div></div>
+                </a><div class='film_separator_w'></div><!-- show_musor_list -->
+            <a vet='vetítés volt itt' href='/film/wildwood-a-tiltott-vadon' class='film_panel'>
+                    <div style='background:url("/images/musor/mid/pic_20261022164956_3zmuy1ucq3v.jpg")' class='film_kep'>
+                    <span class='film_cimke'></span>
+                    </div>
+                    <div class='film_leiras'>
+                    <h3>Wildwood - A tiltott Vadon</h3><span class='besorolas'> (16)</span><div class='rovid'>Fedezd fel a varázslatos Wildwood világát, ahol egy kislány kalandja megváltoztathatja a világ jövőjét!</div></div>
+                </a><div class='film_separator_h'></div><div class='clebo'></div>	                </div>
+
+	                <div id="jobb_panel">
+	                    	                    
+            	<div class='napi_musor_box'>
+            	<div class='musor_top' id='napi_musor_742'>
+                <div class='musor_cim'>
+                    <a class='cim_lapozo_j' onclick='get_napi_musor(1796118846, "napi_musor_742")' >&#187;</a><span class='text' onclick='$(this).parent().next().slideToggle("slow")'>Nov. 30. &ndash; Hétfő</span><a class='cim_lapozo_b' style='color: #808080'  >&#171;</a>
+                </div>
+                <div class='musor_tartalom napi_musor_tartalom'>
+                        <a target='_blank' href='https://urania.jegy.hu//program/ertelem-es-erzelem-199362/1540437' class='jegygomb desk'>Jegyvásárlás</a><a class='jegy_mob_call' href='tel:+3614863400' >Jegyrendelés</a><span class='datum_terem'>14:30&nbsp;&nbsp;&nbsp;&nbsp; Díszterem
+                        </span>
+                        <br />
+                        <a href='/film/ertelem-es-erzelem'><h2>Értelem és érzelem&nbsp;(12) </h2></a><div class='sep'></div>
+                        <a target='_blank' href='https://urania.jegy.hu//program/az-utolso-new-york-i-zsebtolvaj-198829/1540475' class='jegygomb desk'>Jegyvásárlás</a><a class='jegy_mob_call' href='tel:+3614863400' >Jegyrendelés</a><span class='datum_terem'>15:00&nbsp;&nbsp;&nbsp;&nbsp; Fábri terem
+                        </span>
+                        <br />
+                        <a href='/film/az-utolso-new-york-i-zsebtolvaj'><h2>Az utolsó New York-i zsebtolvaj&nbsp;(16) </h2></a><div class='sep'></div>
+                        <a target='_blank' href='https://urania.jegy.hu//program/tancstudio-tokio-199790/1540572' class='jegygomb desk'>Jegyvásárlás</a><a class='jegy_mob_call' href='tel:+3614863400' >Jegyrendelés</a><span class='datum_terem'>15:00&nbsp;&nbsp;&nbsp;&nbsp; Törőcsik Mari terem
+                        </span>
+                        <br />
+                        <a href='/film/tancstudio-tokio'><h2>Táncstúdió, Tokió&nbsp;(16) </h2></a><div class='sep'></div>
+                        <a target='_blank' href='https://urania.jegy.hu//program/argentin-tortenetek-195229/1540526' class='jegygomb desk'>Jegyvásárlás</a><a class='jegy_mob_call' href='tel:+3614863400' >Jegyrendelés</a><span class='datum_terem'>15:30&nbsp;&nbsp;&nbsp;&nbsp; Csortos terem
+                        </span>
+                        <br />
+                        <a href='/film/argentin-tortenetek'><h2>Argentin történetek&nbsp;(16) </h2></a><div class='sep'></div>
+                        <a target='_blank' href='https://urania.jegy.hu//program/hogyan-tudnek-elni-nelkuled-2--199980/1540459' class='jegygomb desk'>Jegyvásárlás</a><a class='jegy_mob_call' href='tel:+3614863400' >Jegyrendelés</a><span class='datum_terem'>17:00&nbsp;&nbsp;&nbsp;&nbsp; Fábri terem
+                        </span>
+                        <br />
+                        <a href='/film/hogyan-tudnek-elni-nelkuled-2-'><h2>Hogyan tudnék élni nélküled? 2.&nbsp;(12) </h2></a><div class='sep'></div>
+                        <a target='_blank' href='https://urania.jegy.hu//program/mommy-blue-199370/1540573' class='jegygomb desk'>Jegyvásárlás</a><a class='jegy_mob_call' href='tel:+3614863400' >Jegyrendelés</a><span class='datum_terem'>17:30&nbsp;&nbsp;&nbsp;&nbsp; Törőcsik Mari terem
+                        </span>
+                        <br />
+                        <a href='/film/mommy-blue'><h2>Mommy Blue&nbsp;(12) </h2></a><div class='sep'></div>
+                        <a target='_blank' href='https://urania.jegy.hu//program/az-orokseg-198836/1540523' class='jegygomb desk'>Jegyvásárlás</a><a class='jegy_mob_call' href='tel:+3614863400' >Jegyrendelés</a><span class='datum_terem'>17:30&nbsp;&nbsp;&nbsp;&nbsp; Csortos terem
+                        </span>
+                        <br />
+                        <a href='/film/az-orokseg'><h2>Az örökség&nbsp;(16) </h2></a><div class='sep'></div>
+                        <a target='_blank' href='https://urania.jegy.hu//program/a-pokol-elovilaga-200404/1540478' class='jegygomb desk'>Jegyvásárlás</a><a class='jegy_mob_call' href='tel:+3614863400' >Jegyrendelés</a><span class='datum_terem'>19:30&nbsp;&nbsp;&nbsp;&nbsp; Fábri terem
+                        </span>
+                        <br />
+                        <a href='/film/a-pokol-elovilaga'><h2>A pokol élővilága&nbsp;(16) </h2></a><div class='sep'></div>
+                        <a target='_blank' href='https://urania.jegy.hu//program/analog-szerelem-200401/1540507' class='jegygomb desk'>Jegyvásárlás</a><a class='jegy_mob_call' href='tel:+3614863400' >Jegyrendelés</a><span class='datum_terem'>19:30&nbsp;&nbsp;&nbsp;&nbsp; Csortos terem
+                        </span>
+                        <br />
+                        <a href='/film/analog-szerelem'><h2>Analóg szerelem&nbsp;(12) </h2></a><div class='sep'></div>
+                        <a target='_blank' href='https://urania.jegy.hu//program/a-legmaganyosabb-ember-a-varosban-200105/1540555' class='jegygomb desk'>Jegyvásárlás</a><a class='jegy_mob_call' href='tel:+3614863400' >Jegyrendelés</a><span class='datum_terem'>19:30&nbsp;&nbsp;&nbsp;&nbsp; Törőcsik Mari terem
+                        </span>
+                        <br />
+                        <a href='/film/a-legmaganyosabb-ember-a-varosban'><h2>A legmagányosabb ember a városban&nbsp;(12) </h2></a></div></div>
+            </div>
+            <div style="margin: 17px 0; background: white; border-radius: 3px; border: 1px solid #dddfe2; overflow: hidden; font-family: Helvetica, Arial, sans-serif;">
+                <a href="https://www.facebook.com/uraniabudapest" target="_blank" rel="noopener" style="display: block; height: 150px; overflow: hidden;">
+                    <img src="https://urania-nf.hu/images/musor/big/pic_20261124135514_95vhsb4z5vn.jpg" style="width: 100%; height: 150px; object-fit: cover; display: block;" />
+                </a>
+                <div style="padding: 10px 12px 12px 12px; position: relative;">
+                    <a href="https://www.facebook.com/uraniabudapest" target="_blank" rel="noopener" style="display: block; margin-top: -35px; position: relative; z-index: 2;">
+                        <img src="https://graph.facebook.com/uraniabudapest/picture?type=square&width=100" style="width: 50px; height: 50px; border-radius: 50%; border: 3px solid white; background: white;" />
+                    </a>
+                    <div style="margin-top: 5px;">
+                        <a href="https://www.facebook.com/uraniabudapest" target="_blank" rel="noopener" style="font-weight: bold; color: #141823; text-decoration: none; font-size: 14px; line-height: 1.3;">Uránia Nemzeti Filmszínház</a>
+                        <div style="color: #606770; font-size: 12px; padding: 2px 0 6px 0;">43 ezer követő</div>
+                    </div>
+                    <style>.fb-follow-btn{display:inline-flex;align-items:center;gap:3px;cursor:pointer;text-decoration:none;white-space:nowrap;border:1px solid #ccd0d5;border-radius:2px;background:#f5f6f7;color:#4b4f56;font-family:Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;line-height:22px;padding:0 8px;-webkit-font-smoothing:antialiased;box-sizing:content-box}.fb-follow-btn:hover{background:#ebedf0}</style><a href="https://www.facebook.com/uraniabudapest" target="_blank" rel="noopener" class="fb-follow-btn"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMCAYAAABWdVznAAAB0ElEQVR4nCXNO2/TUBiA4fd8PsdJ7DYhbYBeJFRxK0JFpeIikOjABGwIFiQEYmQrCxt/ABZmmNiRmMrABAstMDCxsLUgmkLTi1I7do7tcxj6/IFHPXmz6r+tfGe3m3GsM0Oy3acZ1TCSU5QJ+9kuGIUPQ+7dvYG68vilz9MSyRvUiZCiwtucQA2IY431OU6EtCgYayr01tY2UW0Eo4VymNMINFLztFsx5xfOcmRyiqyo+PDpI8nOb/TkxBTp/hBvHaExRHVNKJpz8zPcvnOdRgT9AbxbXiYeidFZbtFBgASCxmOLPl5Sjp+8xGgLlpaes7UzoN5qURYpWpwgXggCwfmS2TMnMKrP2HgdW1ouXJzn18Y+a90uRV6gxQsHHKiSublTLF6bRdFD6ZL7D27yrwdPn70A79HKHwy+cogIn1dW+PrlPQ8f3eLo5DSvX71lZ89D4DFo9KhpkiQplII3wvraBkr2WFvfZHziOKs/fqJ1C+89Y3GE9P5sItZhlKHKHMppxGnwIV4ZhkVFEBqqYsjf7gZ6utMhGwyprMXoGs5ZIAQfIk6IA4+2KSooaB9uI4tXT9OMMoqsy6GRCk1CQI7GYryl01CopEe7JixeXuA/sF3FsDxZQgkAAAAASUVORK5CYII=" width="12" height="12" style="display:block" alt="" />Oldal követése</a>
+                </div>
+            </div><p><a href="https://urania-nf.us14.list-manage.com/subscribe?u=e2f6c5257e708e23ce42f2e5b&id=580788b6e2&fbclid=IwAR1Z1ATrZOriSuEXihOeTNBAmckw2hdGX8_jY-wDmT4PFrXoZzO8CxoQ-oc" target="_blank"><img src="/_core/js/tiny_mce/plugins/filemanager/files/hirlevel/hirlevel_feliratkozas_uj.jpg" border="0" alt="Hírlevél feliratkozás" width="290" height="41" /></a></p>
+<p><a href="/esemenyek/2986/2026/10/03/metropolitan-opera-live-in-hd-kozvetitesek-2026-27"><img src="/_core/js/tiny_mce/plugins/filemanager/files/Met_2026-27_borito_-_290x.jpg" border="0" alt="Met 2026-27" title="Met 2026-27" width="290" height="163" /></a></p>
+<p><a href="/esemenyek/2992/2026/11/08/a-londoni-royal-ballet-eloadasai-mozivasznon-2026-27"><img src="/_core/js/tiny_mce/plugins/filemanager/files/ROB_2026_27_borito_290x163.jpg" border="0" alt="Royal Ballet 2026-27" title="Royal Ballet 2026-27" width="290" height="163" /></a></p>
+<p><a href="/esemenyek/3023/2026/09/01/national-theatre-live-2026"><img src="/_core/js/tiny_mce/plugins/filemanager/files/2026-os_NT_Live_boritokep_290x.jpg" border="0" alt="NT Live 2026" title="NT Live 2026" width="290" height="161" /></a></p>
+<p><a href="/esemenyek/2705/2024/05/05/celluloid-nights-by-cinema-niche"><img src="/_core/js/tiny_mce/plugins/filemanager/files/Celluloid_Nights_borito.jpg_-_290x.jpg" border="0" title="Celluloid Nights" width="290" height="161" /></a></p>
+<p><a href="http://urania-nf.hu/esemenyek/2239/2023/02/18/az-exhibition-on-screen-sorozat-vetitesei-az-uraniaban-2023"><img src="/_core/js/tiny_mce/plugins/filemanager/files/Exhibition_on_SCREEN_2023_-290x.jpg" border="0" alt="Exhibition On Screen - 2023" title="Exhibition On Screen - 2023" width="290" height="161" /></a></p>
+<p><a href="/esemenyek/2627/2024/12/02/italiai-utazas-2024-25"><img src="/_core/js/tiny_mce/plugins/filemanager/files/Urania_iskolaknak_290x.png" border="0" title="Iskolai vetítések banner" width="290" height="161" /></a></p>
+<p><a href="http://urania-nf.hu/hu/bejegyzesek/---az-ismeretlen-urania--------megjelent-a-nemzeti-filmszinhaz-gazdagon-illusztralt-monografiaja" target="_blank"><img src="/_core/js/tiny_mce/plugins/filemanager/files/banner/AzIsmeretlenUrania_290.jpg" border="0" alt="Az Ismeretlen Uránia - kötet" width="290" height="330" /></a></p>
+<p><a href="http://urania-nf.hu/kavehaz"><img src="/_core/js/tiny_mce/plugins/filemanager/files/Kavehaz_borito_290x.jpg" border="0" alt="kávéház banner 290x" width="290" height="161" /></a></p>
+<p><a href="https://klotzmiklos.eu/urania/"><img src="/_core/js/tiny_mce/plugins/filemanager/files/banner/Korbenezek_290.jpg" border="0" width="290" height="162" /></a></p>
+<p><a href="/vendegkonyv/index.html" target="_blank"><img src="/_core/js/tiny_mce/plugins/filemanager/files/banner/aranykonyv_290.jpg" border="0" alt="Uránia Aranykönyv" width="290" height="162" /></a></p>
+<p><img src="/_core/js/tiny_mce/plugins/filemanager/files/banner/mediatamogatonk_290.jpg" border="0" width="290" height="38" /></p>
+<p><a href="https://kultura.hu/" target="_blank"><img src="/_core/js/tiny_mce/plugins/filemanager/files/banner/kultura_hu_v_290.jpg" border="0" width="290" height="80" /></a></p> 
+            	<div class='premierek_box'>
+            	<div class='musor_top'>
+                <div class='musor_cim'>Premierek</div>
+                <div class='musor_tartalom'><a href='/film/karacsonyra-megjovok' title='2026-12-03'><h2>Karácsonyra megjövök (12)</h2></a> <div class='sep'></div><a href='/film/karacsonyra-megjovok-premier-elotti-vetites' title='2026-12-03'><h2>Karácsonyra megjövök - Premier előtti vetítés (12)</h2></a> <div class='sep'></div><a href='/film/behemoth-' title='2026-12-03'><h2>Behemoth! (16)</h2></a> <div class='sep'></div><a href='/film/a-hokiralyno' title='2026-12-03'><h2>A Hókirálynő (6)</h2></a> <div class='sep'></div><a href='/film/alattunk-dobog' title='2026-12-03'><h2>Alattunk dobog (16)</h2></a> <div class='sep'></div><a href='/film/a-pokol-elovilaga' title='2026-11-26'><h2>A pokol élővilága (16)</h2></a> <div class='sep'></div><a href='/film/analog-szerelem' title='2026-11-26'><h2>Analóg szerelem (12)</h2></a> <div class='sep'></div><a href='/film/heysel-85' title='2026-11-26'><h2>Heysel 85 (16)</h2></a> <div class='sep'></div><a href='/film/andy-warhol-az-amerikai-alom' title='2026-11-26'><h2>Andy Warhol, az amerikai álom (12)</h2></a> </div></div>
+            </div>
+                            <div class='esemeny_lista'>
+            <div class='musor_cim'>Események</div>
+            <div class='eventlist_tartalom'><div class='row'>
+                    <div class='cim_datum'>
+                    <a href='/esemenyek/3104/2026/12/02/karacsonyra-megjovok-premier-elotti-vetites'>Karácsonyra megjövök - Premier előtti vetítés</a><br />2026.12.02 16:30 - 18:00</div>
+                    
+                    
+                    <div class='clebo'></div>
+                    </div><div class='sep'></div><div class='row'>
+                    <div class='cim_datum'>
+                    <a href='/esemenyek/3092/2026/12/02/europai-moziejszaka-2026-tanc-a-sivatagban'>Európai Moziéjszaka 2026 - Tánc a sivatagban</a><br />2026.12.02 19:00 - 21:30</div>
+                    
+                    
+                    <div class='clebo'></div>
+                    </div><div class='sep'></div><div class='row'>
+                    <div class='cim_datum'>
+                    <a href='/esemenyek/3105/2026/12/02/karacsonyra-megjovok-premier-elotti-vetites'>Karácsonyra megjövök - Premier előtti vetítés</a><br />2026.12.02 19:30 - 21:00</div>
+                    
+                    
+                    <div class='clebo'></div>
+                    </div><div class='sep'></div><div class='row'>
+                    <div class='cim_datum'>
+                    <a href='/esemenyek/3097/2026/12/04/az-uj-dolgok-hangja-premier-elotti-vetites'>Az új dolgok hangja - Premier előtti vetítés</a><br />2026.12.04 19:00 - 21:00</div>
+                    
+                    
+                    <div class='clebo'></div>
+                    </div><div class='sep'></div><div class='row'>
+                    <div class='cim_datum'>
+                    <a href='/esemenyek/3004/2026/12/05/met-2026-27-camille-saint-sa-ns-samson-es-delila'>MET 2026/27 - Camille Saint-Saëns: Sámson és Delila</a><br />2026.12.05 18:00 - 21:30</div>
+                    
+                    
+                    <div class='clebo'></div>
+                    </div><div class='sep'></div><div class='row'>
+                    <div class='cim_datum'>
+                    <a href='/esemenyek/3107/2026/12/06/a-fekete-golyo-premier-elotti-vetites'>A fekete golyó - Premier előtti vetítés</a><br />2026.12.06 18:00 - 21:00</div>
+                    
+                    
+                    <div class='clebo'></div>
+                    </div><div class='sep'></div><div class='row'>
+                    <div class='cim_datum'>
+                    <a href='/esemenyek/3102/2026/12/07/italiai-utazas-rovid-kis-romanc'>Itáliai utazás: Rövid kis románc</a><br />2026.12.07 18:30 - 20:30</div>
+                    
+                    
+                    <div class='clebo'></div>
+                    </div><div class='sep'></div><div class='row'>
+                    <div class='cim_datum'>
+                    <a href='/esemenyek/3108/2026/12/11/wicker-a-vesszobol-font-ferj-premier-elotti-vetites'>Wicker - A vesszőből font férj - Premier előtti vetítés</a><br />2026.12.11 19:00 - 21:00</div>
+                    
+                    
+                    <div class='clebo'></div>
+                    </div><div class='sep'></div><div class='row'>
+                    <div class='cim_datum'>
+                    <a href='/esemenyek/3109/2026/12/13/exhibition-on-screen-turner-constable'>Exhibition on Screen: Turner & Constable</a><br />2026.12.13 11:00 - 12:35</div>
+                    
+                    
+                    <div class='clebo'></div>
+                    </div><div class='sep'></div><div class='row'>
+                    <div class='cim_datum'>
+                    <a href='/esemenyek/3005/2026/12/13/met-2026-27-camille-saint-sa-ns-samson-es-delila'>MET 2026/27 - Camille Saint-Saëns: Sámson és Delila</a><br />2026.12.13 17:00 - 20:30</div>
+                    
+                    
+                    <div class='clebo'></div>
+                    </div><div class='clebo'></div>
+            </div></div>
+                             
+            	<div class='premierek_box'>
+            	<div class='musor_top'>
+                <div class='musor_cim'>Közelgő premierek</div>
+                <div class='musor_tartalom'><a href='/film/a-nyomorultak' title='2026-12-24'><h2>A nyomorultak (16)</h2></a> <div class='sep'></div><a href='/film/csaladi-kviz' title='2026-12-24'><h2>Családi kvíz</h2></a> <div class='sep'></div><a href='/film/dune-harmadik-resz' title='2026-12-17'><h2>Dűne - Harmadik rész (16)</h2></a> <div class='sep'></div><a href='/film/harom-nap-szeptemberben' title='2026-12-17'><h2>Három nap szeptemberben (16)</h2></a> <div class='sep'></div><a href='/film/a-mikulas-muhelye' title='2026-12-17'><h2>A Mikulás műhelye</h2></a> <div class='sep'></div><a href='/film/a-szabadsag-ara' title='2026-12-10'><h2>A szabadság ára (16)</h2></a> <div class='sep'></div><a href='/film/szep-uj-szerelem' title='2026-12-10'><h2>Szép új szerelem (18)</h2></a> </div></div>
+            </div>	                    <a href="tel:+3614863400" class="call-us mobile">
+	                    	<span class="text">
+	                    	                    			Hívjon minket
+                    		                   			</span>
+                   			<span class="hover">
+                   			+36 1 486-3400
+                   		</span>
+	                    </a>
+	                    <a href="/" id="home" class="mobile">
+	                    	                    			Főoldal
+                    			                    </a>
+	                    <a href="#" id="scroll-top" class="mobile">
+	                    	                    			Az oldal tetejére
+                    			                    </a>
+					</div>
+					<div class="clebo"></div>
+				</div>
+			</div>
+          	<div class="panel lablec left">
+				<div id="index-05" class="box">
+						<div class="facebook_bottom">
+							<div class="fb-like-box" data-href="https://www.facebook.com/UraniaBudapest" data-colorscheme="light" data-show-faces="false" data-header="false" data-stream="false" data-show-border="false"></div>
+						</div>
+						<a class="gmap" href="/map.php" rel="clearbox[width=650,height=450]" style="background-image: url('/images/lablec_map_hu.png');">
+							<img alt="" src="/images/lablec_map_hu.png"/>
+						</a>
+						<div id="szoveg_2"><p>Pénztárnyitás: az első vetítés kezdete előtt fél órával. <br />Pénztárzárás: az utolsó előadás kezdetét követően 15 perccel.<br />A kávézó a mozi nyitvatartási idejében tart nyitva.<br />© Uránia Nemzeti Filmszínház<br />Az <a href="http://www.artmoziegyesulet.hu/" target="_blank"><strong>Art-Mozi Egyesület</strong></a> tagmozija</p>
+<!-- Meta Pixel Code -->
+<script type="text/javascript">// <![CDATA[
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '298473384337756');
+fbq('track', 'PageView');
+// ]]></script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=298473384337756&ev=PageView&noscript=1" /></noscript><!-- End Meta Pixel Code --></div>
+						<div id="szoveg_1"><p>1088 Budapest, Rákóczi út 21.<br /><br /><a href="/elerhetoseg">megközelítés</a><br /><a href="/jegyek">jegyinformáció</a><br /><a href="/kapcsolat" target="_blank">írjon nekünk!</a><br /><a href="/kozerdeku-adatok">közérdekű adatok</a><br /><a href="http://urania-nf.hu/sajto" target="_blank">sajtó</a><a href="/sajto"><br /></a><a href="/_core/js/tiny_mce/plugins/filemanager/files/ceges/adatvedelmi_tajekoztato_honlapra_2019-10.pdf" target="_blank">Adatvédelmi tájékoztató</a></p>
+<script type="text/javascript">// <![CDATA[
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-10059679-2', 'urania-nf.hu');
+  ga('send', 'pageview');
+// ]]></script></div>
+						<div id="tamogatok"></div>
+				</div>
+			</div>
+	</div>
+</div>
+</body>
+</html>

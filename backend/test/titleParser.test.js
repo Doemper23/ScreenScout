@@ -50,3 +50,10 @@ test('resolveFilm picks the right Dune part from both languages', () => {
 test('resolveFilm returns null below threshold (manual review queue)', () => {
   assert.equal(resolveFilm('Teljesen ismeretlen film', TMDB).match, null);
 });
+
+test('"- Original language with Hungarian subtitles" suffix (Cinema MOM) is stripped and means OV', () => {
+  assert.deepEqual(parseTitle('Dune: Part Three - Original language with Hungarian subtitles'), {
+    title: 'Dune: Part Three', lang: 'OV', formats: [],
+  });
+  assert.equal(parseTitle('Hexe - A varázslat birodalma').title, 'Hexe - A varázslat birodalma');
+});
