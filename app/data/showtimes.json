@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T10:05:44.678Z",
+ "generatedAt": "2026-11-30T10:51:34.164Z",
  "timezone": "Europe/Budapest",
  "cinemas": {
   "cc-arena": {
    "name": "Cinema City Arena",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -16,7 +16,7 @@
   "cc-westend": {
    "name": "Cinema City WestEnd",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -26,7 +26,7 @@
   "cc-allee": {
    "name": "Cinema City Allee",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -36,31 +36,31 @@
   "mom": {
    "name": "Cinema MOM (MOM Park)",
    "website": "https://cinemamom.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
-   "lastSuccessAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
+   "lastSuccessAt": "2026-11-30T10:51:34.164Z",
    "status": "ok",
    "count": 31
   },
   "etele": {
    "name": "ETELE Cinema",
    "website": "https://etelecinema.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
-   "lastSuccessAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
+   "lastSuccessAt": "2026-11-30T10:51:34.164Z",
    "status": "ok",
-   "count": 351
+   "count": 348
   },
   "gobuda": {
    "name": "GOBUDA Mozi",
    "website": "https://gobudamozi.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
-   "lastSuccessAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
+   "lastSuccessAt": "2026-11-30T10:51:34.164Z",
    "status": "ok",
    "count": 56
   },
   "puskin": {
    "name": "Puskin Art Mozi",
    "website": "https://puskinmozi.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -70,7 +70,7 @@
   "muvesz": {
    "name": "Művész Art Mozi",
    "website": "https://muveszmozi.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -80,7 +80,7 @@
   "toldi": {
    "name": "Toldi Art Mozi",
    "website": "https://toldimozi.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -90,7 +90,7 @@
   "taban": {
    "name": "Tabán Art Mozi",
    "website": "https://tabanartmozi.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -100,7 +100,7 @@
   "kino": {
    "name": "Kino Cafe Mozi",
    "website": "https://kinocafemozi.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -110,15 +110,15 @@
   "urania": {
    "name": "Uránia Nemzeti Filmszínház",
    "website": "https://urania-nf.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
-   "lastSuccessAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
+   "lastSuccessAt": "2026-11-30T10:51:34.164Z",
    "status": "ok",
    "count": 46
   },
   "bem": {
    "name": "Bem Mozi",
    "website": null,
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "no_source",
@@ -128,73 +128,13 @@
   "cirko": {
    "name": "Cirko-Gejzír Mozi",
    "website": "https://www.cirkogejzir.hu",
-   "lastRunAt": "2026-11-30T10:05:44.678Z",
-   "lastSuccessAt": "2026-11-30T10:05:44.678Z",
+   "lastRunAt": "2026-11-30T10:51:34.164Z",
+   "lastSuccessAt": "2026-11-30T10:51:34.164Z",
    "status": "ok",
    "count": 31
   }
  },
  "showtimes": [
-  {
-   "id": "etele:97b46dd7-f1b4-4db1-ade4-f6876603c596",
-   "cinemaId": "etele",
-   "rawTitle": "Kalapos Macska",
-   "title": "Kalapos Macska",
-   "startsAt": "2026-11-30T11:15:00+01:00",
-   "hall": "8. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/97b46dd7-f1b4-4db1-ade4-f6876603c596",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   }
-  },
-  {
-   "id": "etele:0898ea70-1b2e-4aae-aab6-49e50c83136a",
-   "cinemaId": "etele",
-   "rawTitle": "Az éhezők viadala: Az aratás hajnala",
-   "title": "Az éhezők viadala: Az aratás hajnala",
-   "startsAt": "2026-11-30T11:30:00+01:00",
-   "hall": "4. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/0898ea70-1b2e-4aae-aab6-49e50c83136a",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   }
-  },
-  {
-   "id": "etele:6a443731-ceb9-42f0-b9fb-4217da9756a4",
-   "cinemaId": "etele",
-   "rawTitle": "Rámájana – Legenda születik",
-   "title": "Rámájana – Legenda születik",
-   "startsAt": "2026-11-30T11:30:00+01:00",
-   "hall": "6. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/6a443731-ceb9-42f0-b9fb-4217da9756a4",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   }
-  },
   {
    "id": "etele:8ecfc560-05a9-460a-893e-a92dc6551a6f",
    "cinemaId": "etele",
@@ -10870,7 +10810,7 @@
    "cinemaId": "cirko",
    "rawTitle": "Családi kvíz | PREMIER",
    "title": "Családi kvíz | PREMIER",
-   "startsAt": "2026-12-24T18:00:00+01:00",
+   "startsAt": "2026-12-24T18:15:00+01:00",
    "hall": null,
    "lang": "OV",
    "formats": [],
