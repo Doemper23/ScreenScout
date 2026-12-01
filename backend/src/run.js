@@ -2,6 +2,7 @@
 
 import { CINEMAS } from './scrapers/registry.js';
 import { StructureChangedError, dedupe } from './scrapers/core.js';
+import { discoverCinemaPrice, priceForShow } from './scrapers/prices.js';
 
 /**
  * @param {object} o { fetchText, now, previous, detailCache, cinemas }
@@ -21,8 +22,11 @@ export async function runAll({ fetchText, now = new Date(), previous = null, det
     }
     try {
       const list = dedupe(await c.adapter.scrape({ fetchText, now, detailCache }));
+      const pr = await discoverCinemaPrice(c.id, { fetchText, now });
+      status[c.id] = { ...base, status: 'ok', count: list.length, lastSuccessAt: runAt, priceStatus: pr.status, ...(pr.price ? { price: pr.price } : {}), ...(pr.error ? { priceError: pr.error.slice(0, 300) } : {}) };
+      for (const s of list) { const p = priceForShow(s, status[c.id]); s.price = p; }
       showtimes.push(...list);
-      status[c.id] = { ...base, status: 'ok', count: list.length, lastSuccessAt: runAt };
+      log(`${c.id}: price ${pr.status}${pr.price ? ' ' + pr.price.huf + ' Ft' : ''}`);
       log(`${c.id}: ok (${list.length})`);
     } catch (e) {
       const sc = e instanceof StructureChangedError;

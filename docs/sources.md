@@ -75,9 +75,25 @@ Azonos a Cinema MOM leírásával (cím: Bécsi út 154., 1032; a JSON-LD-ben sz
 
 Nem találtam hivatalos weboldalt; a keresési találatok csak Facebook-eseményoldalra utalnak. Közösségi oldalt nem scrapelek. Ha van hivatalos weboldal vagy feed, írd meg.
 
+## Jegyárak: automatikus keresés (teljes árú jegy)
+
+A scraper minden futáskor újra beolvassa a mozik árlap- és GYIK-oldalát (`backend/src/scrapers/prices.js`), nem fix számokat tárol. Szabály: mindig a **teljes árú** jegy ára; ha az oldal nem nevez meg „teljes árú” jegyet, de egyetlen rendes árat igen (pl. „Alapár”, „normál mozijegy”), az szerepel (`rule: "only"`, az app jelzi). Ha nincs találat, nincs ár; becslés soha. Ha két oldal eltér, az árlap-oldal értéke szerepel, az eltérés a `conflicts` mezőben és az appban is látszik. A jövőbeli, dátumhoz kötött árváltozás az `upcoming` mezőben van; érvénybe lépésekor automatikusan átvált.
+
+| Mozi | Oldalak | Eredmény (2026-12-01) |
+|---|---|---|
+| ETELE | GYIK (`api.etelecinema.hu/api/v1/faq`, „Mennyibe kerül egy mozijegy?”) | Teljes árú 3 500 Ft (2026.09.17-től), KIDS-terem 3 200 Ft, Premium 12 990 Ft. Kids Room terem → 3 200; 11–12. terem → Premium (a GYIK ezeket nevezi meg); a többi „Premium” székes terem (13, 16–19) ára nincs megadva → **nincs ár**. |
+| GOBUDA | `/jegyarak` + vetítésenként a rendelőoldal | Vetítésenként a rendelőoldal „Teljes árú jegy” ára (a 2026.12.10-től érvényes lista a megfelelő vetítésekre automatikusan). Online kényelmi díj külön van jelölve. |
+| Cinema MOM | `/jegyarak` + rendelőoldal | Ugyanígy. |
+| Uránia | `/jegyek`, `/gyik` | Teljes árú 3 100 Ft (`/jegyek`). **Ellentmondás:** a GYIK 2 800 Ft-ot ír („normál mozijegy”); az árlap-oldal szerepel, az eltérést az app jelzi. A Met Opera / NT Live / Royal Ballet / Exhibition on Screen vetítések külön árlistásak → nincs ár. |
+| Cirko-Gejzír | `/jegyinfo/` | „Alapár” 3 500 Ft (`only` szabály). Hétfő–kedd kedvezményes nap 2 500 Ft (ünnepnap/rendezvény kivételével): megjegyzésként szerepel, nem a főár. |
+
+Nem ár-adat, ezért nem használom: az ETELE akciós oldalai (Csütörtöki felező, Black Friday), az Uránia csoportos és sorozat-kedvezményei.
+Cinema City és a Budapest Film mozijai: nincs scraper, így ár sincs.
+
 ## Amit nem tudtam megerősíteni
 
 - Az ETELE `IV 2D`/`IV 3D` formátum jelentése.
 - Az ETELE foglalási deep link élő működése (a robots.txt miatt nem kértem le).
-- Az Uránia `/hazirend` tartalma, az ETELE hivatalos jegyárlistája.
+- Az Uránia `/hazirend` tartalma; hogy az ETELE többi „Premium” székes termének (13, 16–19) mi az ára.
+- Az Uránia teljes ára: `/jegyek` 3 100 Ft, GYIK 2 800 Ft; nem tudom, melyik frissebb.
 - Mozik koordinátái (távolság-rendezés ezért ki van véve az appból).

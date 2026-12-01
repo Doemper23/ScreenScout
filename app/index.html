@@ -193,6 +193,9 @@ const I18N = {
     priceNote: "A jegyár a mozi saját foglalási oldaláról származik. Online vásárláskor kényelmi díj ({fee}) is felszámítható.",
     priceNone: "Ennél a vetítésnél nincs ár-adat (a mozi forrása nem közöl árat).",
     priceNoneCinema: "Mozi-szintű árlistát nem töltünk be. Ár csak ott jelenik meg, ahol a mozi foglalási oldala vetítésenként közli (GOBUDA, Cinema MOM).",
+    priceBasisShow: "A mozi foglalási oldala ennél a vetítésnél közli.", priceBasisCinema: "A mozi árlapjáról / GYIK-jából ({src}); nem vetítésenként közölt ár.",
+    priceOnly: "A forrás csak ezt az egy árat nevezi meg.", priceConflict: "Eltérő adat egy másik oldalon: {v} ({src}). Az árlap adata szerepel.", priceUpcoming: "{v} {d}-től",
+    priceCinema: "Teljes árú jegy (mozi árlapja)", priceStatusNone: "A mozi oldalán nem találtunk teljes árú jegyárat.", priceChecked: "Forrás",
     priceFrom: "érvényes {d}-től", t_full: "Teljes árú", t_reduced: "Kedvezményes", unknownLang: "nyelv: nincs adat", unknownHall: "terem: nincs adat",
     matchNote: "A filmek összevonása egyelőre a tisztított cím alapján történik (TMDB még nincs bekötve), ezért ugyanaz a film különböző címváltozatokkal külön szerepelhet.",
     cinemasShown: "Mozik:", showing: "Műsoron",
@@ -227,6 +230,9 @@ const I18N = {
     priceNote: "The price comes from the cinema’s own booking page. Online purchase may add a service fee ({fee}).",
     priceNone: "No price data for this screening (the cinema’s source does not publish one).",
     priceNoneCinema: "No cinema-level price list is loaded. Prices appear only where the cinema’s booking page states them per screening (GOBUDA, Cinema MOM).",
+    priceBasisShow: "Stated by the cinema’s booking page for this screening.", priceBasisCinema: "From the cinema’s price list / FAQ ({src}); not stated per screening.",
+    priceOnly: "The source names only this one price.", priceConflict: "Another page states a different value: {v} ({src}). The price-list value is shown.", priceUpcoming: "{v} from {d}",
+    priceCinema: "Full-price ticket (cinema price list)", priceStatusNone: "No full-price ticket price found on the cinema’s site.", priceChecked: "Source",
     priceFrom: "valid from {d}", t_full: "Full price", t_reduced: "Reduced", unknownLang: "language: no data", unknownHall: "screen: no data",
     matchNote: "Films are merged by cleaned title for now (TMDB is not connected yet), so the same film under different title variants may appear separately.",
     cinemasShown: "Cinemas:", showing: "Now showing",
@@ -278,8 +284,8 @@ function ingest(d) {
 }
 
 const dayStart = off => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + off); return d.getTime(); };
-const fullOf = s => (s.prices || []).find(p => p.type === "full") || null;
-const lowestOf = s => (s.prices && s.prices.length) ? Math.min(...s.prices.map(p => p.huf)) : null;
+const fullOf = s => s.price || null;           // headline price: full-price ticket (or the only price the source states)
+const lowestOf = s => s.price ? s.price.huf : null;
 
 /* ============================== state ============================== */
 const DEFAULT = () => ({
@@ -451,9 +457,22 @@ function renderSheet() {
 }
 const safeUrl = u => /^https:\/\//.test(u || "") ? u : null;
 function priceTable(s) {
-  if (!s.prices || !s.prices.length) return `<p class="note">${t("priceNone")}</p>`;
+  if (!s.prices || !s.prices.length) return "";
   const fee = [...new Set(s.prices.map(p => p.feeHuf).filter(Boolean))].map(huf).join(" / ");
   return `<table class="pr">${s.prices.map(p => `<tr><td>${esc(p.type === "full" ? t("t_full") : p.type === "reduced" ? t("t_reduced") : p.label)}${p.validFrom ? ` <span class="note">(${t("priceFrom", { d: p.validFrom })})</span>` : ""}</td><td>${huf(p.huf)}</td></tr>`).join("")}</table>${fee ? `<p class="note">${t("priceNote", { fee })}</p>` : ""}`;
+}
+const host = u => { try { return new URL(u).host; } catch (e) { return ""; } };
+function headlinePrice(s) {
+  const p = s.price, c = CIN[s.cinemaId], cp = c && c.price;
+  if (!p) return `<p class="note">${t("priceNone")}</p>`;
+  const notes = [p.basis === "show" ? t("priceBasisShow") : t("priceBasisCinema", { src: cp ? host(cp.sourceUrl) : "" })];
+  if (p.note === "only" || (cp && cp.rule === "only" && p.basis === "cinema")) notes.push(t("priceOnly"));
+  else if (p.note) notes.push(p.note);
+  if (p.basis === "cinema" && cp) {
+    (cp.conflicts || []).forEach(x => notes.push(t("priceConflict", { v: huf(x.huf), src: host(x.sourceUrl) })));
+    (cp.upcoming || []).forEach(x => notes.push(t("priceUpcoming", { v: huf(x.huf), d: x.validFrom })));
+  }
+  return `<table class="pr"><tr><td><b>${esc(p.label)}</b></td><td>${huf(p.huf)}</td></tr></table><p class="note">${notes.map(esc).join(" ")}</p>`;
 }
 function sheetShow(id) {
   const s = SHOWS.find(x => x.id === id), c = CIN[s.cinemaId], url = safeUrl(s.bookingUrl);
@@ -461,7 +480,7 @@ function sheetShow(id) {
   return {
     title: esc(s.title), html: `<div class="meta">${fdate(s.start)} · <b style="color:var(--fg)">${hhmm(s.start)}</b> · ${esc(c.name)} · ${s.hall ? (/terem/i.test(s.hall) ? esc(s.hall) : `${t("hall")}: ${esc(s.hall)}`) : t("unknownHall")}</div><div class="meta">${esc(tag)}</div>
     ${s.title !== s.rawTitle ? `<div class="meta">${esc(s.rawTitle)}</div>` : ""}
-    <div class="h2">${t("prices")}</div>${priceTable(s)}
+    <div class="h2">${t("prices")}</div>${headlinePrice(s)}${priceTable(s)}
     ${url ? `<div class="h2">Link</div><div class="url" id="url">${esc(url)}</div>
     <div style="display:grid;gap:8px;margin-top:12px"><button class="btn full" data-act="buy" data-v="${esc(s.id)}">${t("buy")}</button><button class="btn ghost" data-act="copyurl" data-v="${esc(s.id)}">${t("copyUrl")}</button></div>` : ""}`,
   };
@@ -474,6 +493,16 @@ function sheetFilm(id) {
     <div class="h2">${t("nextShows")}</div>${next.length ? `<div class="times">${next.map(s => { const f2 = fullOf(s); return `<button class="st" data-act="show" data-v="${esc(s.id)}"><b>${hhmm(s.start)}</b><small>${fdate(s.start)}</small><small>${esc(CIN[s.cinemaId].name)}</small><span class="p">${f2 ? huf(f2.huf) : `<span class="nodata">${t("noData")}</span>`}</span></button>`; }).join("")}</div>` : `<p class="note">${t("noShowsFilm")}</p>`}`,
   };
 }
+function cinemaPrice(c) {
+  if (c.status !== "ok") return `<p class="note">${t("noData")}</p>`;
+  if (!c.price) return `<p class="note">${t("priceStatusNone")}</p>`;
+  const p = c.price, notes = [`${t("priceChecked")}: ${host(p.sourceUrl)}`];
+  if (p.rule === "only") notes.push(t("priceOnly"));
+  if (p.validFrom) notes.push(t("priceFrom", { d: p.validFrom }));
+  (p.conflicts || []).forEach(x => notes.push(t("priceConflict", { v: huf(x.huf), src: host(x.sourceUrl) })));
+  (p.upcoming || []).forEach(x => notes.push(t("priceUpcoming", { v: huf(x.huf), d: x.validFrom })));
+  return `<table class="pr"><tr><td><b>${esc(p.label)}</b></td><td>${huf(p.huf)}</td></tr></table><p class="note">${notes.map(esc).join(" · ")}</p>`;
+}
 function sheetCinema(id) {
   const c = CIN[id], site = safeUrl(c.website);
   const day = SHOWS.filter(s => s.cinemaId === id && s.start >= NOW() && s.start >= dayStart(S.day) && s.start < dayStart(S.day + 1)).sort((a, b) => a.start - b.start);
@@ -484,7 +513,7 @@ function sheetCinema(id) {
     title: esc(c.name), html: `<div class="meta">${c.district || ""} ${t(c.kind)}</div>
     <table class="pr" style="margin-top:8px">${row(t("address"), c.addr ? esc(c.addr + (c.addr.includes("Budapest") ? "" : ", Budapest")) : nd)}${row(t("website"), site ? `<a href="${esc(site)}" target="_blank" rel="noopener noreferrer">${esc(site.replace("https://", ""))}</a>` : nd)}${row(t("ops"), `<span class="${c.status === "ok" ? "ok" : "err"}">${status}</span>`)}${row(t("lastOk"), fstamp(c.lastSuccessAt))}</table>
     ${c.status === "ok" ? "" : `<p class="note err">${t("cinemaNoData")}${c.reason ? ` ${t("reason")}: ${esc(c.reason)}` : ""}${c.error ? ` ${esc(c.error)}` : ""}</p>`}
-    <div class="h2">${t("prices")}</div><p class="note">${t("priceNoneCinema")}</p>
+    <div class="h2">${t("prices")}</div>${cinemaPrice(c)}
     <div class="h2">${t("showtimes")} · ${S.day === 0 ? t("today") : fdate(dayStart(S.day))}</div><div class="times">${day.slice(0, 40).map(s => `<button class="st" data-act="show" data-v="${esc(s.id)}"><b>${hhmm(s.start)}</b><small>${esc(s.title)}</small><small>${esc(showTags(s))}</small></button>`).join("") || `<span class="note">${t("noShows")}</span>`}</div>`,
   };
 }

@@ -48,7 +48,7 @@ export function parse(json, { now = new Date() } = {}) {
             formats: formats(s.print_type ?? ''),
             // Route taken from the site's own router table (jegyvasarlas/:screening); not fetched (robots.txt disallows /jegyvasarlas/ for crawlers).
             bookingUrl: `https://etelecinema.hu/jegyvasarlas/${s.id}`,
-            extra: { printType: s.print_type ?? null, originalLanguage: s.language ?? null, subtitles: s.subtitles ?? null },
+            extra: { screenFeature: s.screen?.feature ?? null, printType: s.print_type ?? null, originalLanguage: s.language ?? null, subtitles: s.subtitles ?? null },
           }));
         }
       }

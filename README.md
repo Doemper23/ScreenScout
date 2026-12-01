@@ -21,7 +21,7 @@ Ez a repó a brief első, **tesztelhető szelete**:
 - A Mom Park mozi már nem Cinema City, hanem önálló Cinema MOM.
 
 ## Ami még nincs meg (szándékosan nem színlelem)
-- A fenti 9 mozi adata. Jegyár csak a GOBUDA és a Cinema MOM vetítéseinél van (a mozi saját rendelőoldaláról); máshol az app „nincs adat”-ot mutat.
+- A fenti 9 mozi adata. Jegyárat a scraper a mozik árlap-/GYIK-oldaláról keresi automatikusan (teljes árú jegy; részletek: `docs/sources.md`); ahol nincs találat, az app „nincs adat”-ot mutat.
 - Film-összepárosítás: egyelőre a tisztított cím alapján (TMDB-kulcs nincs), ezért a más nyelvű címvariánsok külön filmként jelennek meg. Műfaj, hossz, leírás, plakát nincs.
 - Távolság-rendezés (nincs ellenőrzött koordináta), push-értesítés, natív build, bejelentkezés, fizetés: az app ezeket nem valósítja meg; a Pro/belépés gombok „demó”-ként vannak jelölve.
 

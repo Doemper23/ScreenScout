@@ -229,3 +229,96 @@ test('runAll with the real adapters and fixture network', async () => {
     assert.ok(['OV', 'DUB', 'SUB-EN', 'HU', null].includes(s.lang));
   }
 });
+
+// ---------------------------------------------------------------- full-price discovery
+import { extractFullPrice, findValidFrom, parsePannoniaPriceTable, discoverCinemaPrice, priceForShow } from '../src/scrapers/prices.js';
+
+const priceRoutes = () => ({
+  'https://api.etelecinema.hu/api/v1/faq': file('etele-faq.json'),
+  'https://urania-nf.hu/jegyek': file('urania-jegyek.html'),
+  'https://urania-nf.hu/gyik': file('urania-gyik.html'),
+  'https://www.cirkogejzir.hu/jegyinfo/': new TextDecoder('iso-8859-2').decode(file('cirko-jegyinfo.html', null)),
+  'https://gobudamozi.hu/jegyarak': file('gobuda-jegyarak.html'),
+  'https://cinemamom.hu/jegyarak': file('mom-jegyarak.html'),
+});
+
+test('extractFullPrice: "teljes árú" first, then the single named ordinary price, else nothing', () => {
+  assert.deepEqual(extractFullPrice('2D és 3D Teljes árú mozijegy: 3.500 Ft 2D és 3D Kedvezményes árú mozijegy: 3.000 Ft'),
+    { huf: 3500, label: 'Teljes árú jegy', rule: 'full', validFrom: null });
+  assert.deepEqual(extractFullPrice('Jegyárak: Alapár: 3500 Ft. Kedvezményes nap hétfő és kedd: 2500 Ft.'),
+    { huf: 3500, label: 'Alapár', rule: 'only', validFrom: null });
+  assert.equal(extractFullPrice('A normál mozijegy 2800 Ft.').huf, 2800);
+  assert.equal(extractFullPrice('Kedvezményes jegy 2 500 Ft, diák 2 000 Ft'), null, 'no full/base price -> nothing is guessed');
+  assert.equal(findValidFrom('Bruttó fogyasztói árak 2026. szeptember 17-től: Teljes árú mozijegy: 3.500 Ft', 60), '2026-09-17');
+  assert.equal(findValidFrom('Teljes árú jegy 2026.12.10.-től', 5), '2026-12-10');
+});
+
+test('price discovery from real price / FAQ pages', async () => {
+  const fetchText = stub(priceRoutes());
+  const at = (id, now = NOW) => discoverCinemaPrice(id, { fetchText, now });
+
+  const e = (await at('etele')).price;
+  assert.equal(e.huf, 3500);
+  assert.equal(e.validFrom, '2026-09-17');
+  assert.equal(e.sourceKind, 'faq');
+  assert.deepEqual(e.extra, { kidsHuf: 3200, premiumHuf: 12990 });
+
+  const c = (await at('cirko')).price;
+  assert.deepEqual([c.huf, c.label, c.rule], [3500, 'Alapár', 'only']);
+
+  const u = (await at('urania')).price;
+  assert.equal(u.huf, 3100, 'the dedicated price page wins over the FAQ');
+  assert.deepEqual(u.conflicts.map((x) => x.huf), [2800], 'the FAQ disagrees; recorded, not hidden');
+
+  const g = (await at('gobuda')).price;
+  assert.equal(g.huf, 3380);
+  assert.deepEqual(g.upcoming, [{ huf: 3490, validFrom: '2026-12-10' }]);
+  assert.equal((await at('gobuda', new Date('2026-12-11T10:00:00+01:00'))).price.huf, 3490, 'newer list applies after its start date');
+  assert.equal((await at('mom')).price.huf, 3690);
+  assert.equal(parsePannoniaPriceTable(file('gobuda-jegyarak.html')).find((r) => r.label === 'Teljes árú jegy').huf, 3380);
+});
+
+test('price discovery: missing pages are reported, never estimated', async () => {
+  const r = await discoverCinemaPrice('etele', { fetchText: async () => { throw new Error('HTTP 500'); }, now: NOW });
+  assert.equal(r.status, 'error');
+  assert.equal(r.price, undefined);
+  const r2 = await discoverCinemaPrice('cirko', { fetchText: async () => '<html><body>nincs ár</body></html>', now: NOW });
+  assert.equal(r2.status, 'not_found');
+  assert.equal((await discoverCinemaPrice('bem', { fetchText: null, now: NOW })).status, 'not_found');
+});
+
+test('priceForShow: show-level price wins; ETELE rooms; Uránia special series; single-category rule', () => {
+  const cin = (id, price) => ({ price });
+  const eteleP = { huf: 3500, label: 'Teljes árú jegy', validFrom: '2026-09-17', extra: { kidsHuf: 3200, premiumHuf: 12990 } };
+  const sh = (o) => ({ cinemaId: 'etele', startsAt: '2026-12-01T10:00:00+01:00', rawTitle: 'X', hall: '3. Terem', extra: { screenFeature: 'Twin seat,Standard Seat' }, ...o });
+  assert.deepEqual(priceForShow(sh({}), cin('etele', eteleP)), { huf: 3500, label: 'Teljes árú jegy', basis: 'cinema' });
+  assert.equal(priceForShow(sh({ hall: '10. Terem', extra: { screenFeature: "Kid's Room" } }), cin('etele', eteleP)).huf, 3200);
+  assert.equal(priceForShow(sh({ hall: '12. Terem', extra: { screenFeature: 'Recliners,Premium Single Seat' } }), cin('etele', eteleP)).huf, 12990);
+  assert.equal(priceForShow(sh({ hall: '19. Terem', extra: { screenFeature: 'Recliners,Premium Single Seat' } }), cin('etele', eteleP)), null, 'premium-seat hall not named in the FAQ -> no price');
+  assert.equal(priceForShow(sh({ startsAt: '2026-08-01T10:00:00+02:00' }), cin('etele', eteleP)), null, 'price not yet valid at that date');
+  assert.equal(priceForShow({ cinemaId: 'urania', startsAt: '2026-12-02T19:00:00+01:00', rawTitle: 'Metropolitan Opera Live in HD: Tosca' }, cin('urania', { huf: 3100, label: 'Teljes árú jegy' })), null);
+  assert.equal(priceForShow({ cinemaId: 'urania', startsAt: '2026-12-02T19:00:00+01:00', rawTitle: 'Analóg szerelem' }, cin('urania', { huf: 3100, label: 'Teljes árú jegy' })).huf, 3100);
+  const cirko = priceForShow({ cinemaId: 'cirko', startsAt: '2026-12-02T19:00:00+01:00', rawTitle: 'Rose' }, cin('cirko', { huf: 3500, label: 'Alapár' }));
+  assert.equal(cirko.huf, 3500);
+  assert.match(cirko.note, /2500/);
+  // Pannónia: full price per show; a lone non-"teljes" category is used; several non-full categories -> nothing
+  const g = (prices) => ({ cinemaId: 'gobuda', startsAt: '2026-12-02T19:00:00+01:00', rawTitle: 'X', prices });
+  assert.equal(priceForShow(g([{ type: 'reduced', huf: 2850 }, { type: 'full', label: 'Teljes árú jegy', huf: 3380 }]), {}).huf, 3380);
+  assert.deepEqual(priceForShow(g([{ type: 'other', label: 'ROH előadás', huf: 3900 }]), {}), { huf: 3900, label: 'ROH előadás', basis: 'show', note: 'only' });
+  assert.equal(priceForShow(g([{ type: 'reduced', huf: 2850 }, { type: 'other', huf: 2000 }]), {}), null);
+});
+
+test('runAll attaches cinema-level full price to every showtime of that cinema', async () => {
+  const routes = priceRoutes();
+  const fetchText = async (url) => {
+    if (url in routes) return routes[url];
+    if (url === etele.SCREENINGS_URL) return file('etele-screenings.json');
+    throw new Error(`unexpected ${url}`);
+  };
+  const doc = await runAll({ fetchText, now: NOW, cinemas: CINEMAS.filter((c) => c.id === 'etele') });
+  assert.equal(doc.cinemas.etele.priceStatus, 'ok');
+  assert.equal(doc.cinemas.etele.price.huf, 3500);
+  const byHall = Object.fromEntries(doc.showtimes.map((s) => [s.hall, s.price]));
+  assert.deepEqual(byHall['1. Terem'], { huf: 3500, label: 'Teljes árú jegy', basis: 'cinema' });
+  assert.equal(byHall['19. Terem'], null, 'a premium-seat hall the FAQ does not price gets no price');
+});
