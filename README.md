@@ -30,6 +30,11 @@ Ez a repó a brief első, **tesztelhető szelete**:
 - Backend: **Node/TypeScript + PostgreSQL + Redis**, scraperek mozinként adapterként (Playwright a JS-renderelt oldalakhoz, HTTP+cheerio a többihez), ütemezés kedd/szerda sűrítve + napi többszöri inkrementális futás, `scrape_run.status = structure_changed` esetén riasztás.
 - Push: FCM (Android) + APNs (iOS), Expo Notifications vagy közvetlen; a szabálymotor a `watchlist_item.rules` alapján fut vetítés-diff után.
 
+## Élesítés
+- Élő cím: **https://screenscout.domapp.link** (a domapp.link indítólapjáról is elérhető).
+- Cloudflare Pages, `screenscout-live` projekt, GitHub-hoz kötve: az alapértelmezett ág (`claude/sweet-wright-g9em9a`) minden commitja automatikusan élesedik, kimeneti mappa: `app/`, nincs build-parancs. Így a scraper `showtimes.json`-commitjai is 1–2 percen belül kint vannak.
+- A `wrangler.jsonc` (Workers-változat) jelenleg nincs használatban; a Pages figyelmen kívül hagyja.
+
 ## Futtatás
 - App: a `app/` mappát szolgáld ki HTTP-n (pl. `cd app && python3 -m http.server`), mert a `data/showtimes.json`-t `fetch`-sel tölti be; fájlként megnyitva hibaüzenetet ad.
 - Tesztek: `cd backend && npm test` (hálózat nélkül, fixture-ökkel).
