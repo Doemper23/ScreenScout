@@ -34,6 +34,7 @@ Ez a repó a brief első, **tesztelhető szelete**:
 - Élő cím: **https://screenscout.domapp.link** (a domapp.link indítólapjáról is elérhető).
 - Cloudflare Pages, `screenscout-live` projekt, GitHub-hoz kötve: az alapértelmezett ág (`claude/sweet-wright-g9em9a`) minden commitja automatikusan élesedik, kimeneti mappa: `app/`, nincs build-parancs. Így a scraper `showtimes.json`-commitjai is 1–2 percen belül kint vannak.
 - A `wrangler.jsonc` (Workers-változat) jelenleg nincs használatban; a Pages figyelmen kívül hagyja.
+- **Jelszavas kapu:** `functions/_middleware.js` (közös a domapp.link appjaival; forrás: `Doemper23/domapp`, `gate/_middleware.js`). Csak jelszó; a Supabase `public.app_gates` táblájában (app kulcs: `screenscout`), a domapp.link admin menüjében állítható.
 
 ## Futtatás
 - App: a `app/` mappát szolgáld ki HTTP-n (pl. `cd app && python3 -m http.server`), mert a `data/showtimes.json`-t `fetch`-sel tölti be; fájlként megnyitva hibaüzenetet ad.
