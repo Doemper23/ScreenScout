@@ -1,324 +1,4 @@
 {
- "34474": {
-  "lang": "HU",
-  "hall": "4",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Magyar nyelvű"
- },
- "34475": {
-  "lang": "HU",
-  "hall": "4",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Magyar nyelvű"
- },
- "34498": {
-  "lang": "DUB",
-  "hall": "2",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34499": {
-  "lang": "DUB",
-  "hall": "2",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34500": {
-  "lang": "DUB",
-  "hall": "2",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34517": {
-  "lang": "DUB",
-  "hall": "3",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34518": {
-  "lang": "DUB",
-  "hall": "3",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34542": {
-  "lang": "DUB",
-  "hall": "6",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34543": {
-  "lang": "DUB",
-  "hall": "6",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34561": {
-  "lang": "DUB",
-  "hall": "5",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34572": {
-  "lang": "DUB",
-  "hall": "5",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34595": {
-  "lang": "HU",
-  "hall": "7",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Magyar nyelvű"
- },
- "34596": {
-  "lang": "HU",
-  "hall": "7",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Magyar nyelvű"
- },
- "34597": {
-  "lang": "HU",
-  "hall": "7",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Magyar nyelvű"
- },
- "34598": {
-  "lang": "HU",
-  "hall": "4",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Magyar nyelvű"
- },
- "34599": {
-  "lang": "HU",
-  "hall": "4",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Magyar nyelvű"
- },
  "34600": {
   "lang": "HU",
   "hall": "4",
@@ -639,6 +319,66 @@
   ],
   "langLine": "Magyar nyelvű"
  },
+ "34616": {
+  "lang": "HU",
+  "hall": "4",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Magyar nyelvű"
+ },
+ "34617": {
+  "lang": "HU",
+  "hall": "4",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Magyar nyelvű"
+ },
+ "34618": {
+  "lang": "HU",
+  "hall": "4",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Magyar nyelvű"
+ },
  "34619": {
   "lang": "HU",
   "hall": "4",
@@ -690,26 +430,6 @@
     "type": "other",
     "label": "Matiné",
     "huf": 2290,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Magyar nyelvű"
- },
- "34623": {
-  "lang": "HU",
-  "hall": "2",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
     "feeHuf": 140
    }
   ],
@@ -1055,6 +775,66 @@
   ],
   "langLine": "Magyar nyelvű"
  },
+ "34641": {
+  "lang": "HU",
+  "hall": "2",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Magyar nyelvű"
+ },
+ "34642": {
+  "lang": "HU",
+  "hall": "2",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Magyar nyelvű"
+ },
+ "34643": {
+  "lang": "HU",
+  "hall": "2",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Magyar nyelvű"
+ },
  "34644": {
   "lang": "HU",
   "hall": "2",
@@ -1228,26 +1008,6 @@
   "langLine": "Szinkronizált"
  },
  "34665": {
-  "lang": "DUB",
-  "hall": "3",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34666": {
   "lang": "DUB",
   "hall": "3",
   "formats": [],
@@ -1607,6 +1367,66 @@
   ],
   "langLine": "Szinkronizált"
  },
+ "34684": {
+  "lang": "DUB",
+  "hall": "3",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Szinkronizált"
+ },
+ "34685": {
+  "lang": "DUB",
+  "hall": "3",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Szinkronizált"
+ },
+ "34686": {
+  "lang": "DUB",
+  "hall": "3",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Szinkronizált"
+ },
  "34687": {
   "lang": "HU",
   "hall": "6",
@@ -1727,8 +1547,8 @@
   ],
   "langLine": "Magyar nyelvű"
  },
- "34694": {
-  "lang": "DUB",
+ "34693": {
+  "lang": "HU",
   "hall": "6",
   "formats": [],
   "prices": [
@@ -1745,27 +1565,7 @@
     "feeHuf": 140
    }
   ],
-  "langLine": "Szinkronizált"
- },
- "34695": {
-  "lang": "DUB",
-  "hall": "6",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
+  "langLine": "Magyar nyelvű"
  },
  "34696": {
   "lang": "DUB",
@@ -1967,6 +1767,46 @@
   ],
   "langLine": "Szinkronizált"
  },
+ "34706": {
+  "lang": "DUB",
+  "hall": "6",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Szinkronizált"
+ },
+ "34707": {
+  "lang": "DUB",
+  "hall": "6",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Szinkronizált"
+ },
  "34708": {
   "lang": "DUB",
   "hall": "6",
@@ -2018,46 +1858,6 @@
     "type": "other",
     "label": "Matiné",
     "huf": 2290,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34712": {
-  "lang": "DUB",
-  "hall": "5",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34713": {
-  "lang": "DUB",
-  "hall": "5",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
     "feeHuf": 140
    }
   ],
@@ -2383,6 +2183,66 @@
   ],
   "langLine": "Szinkronizált"
  },
+ "34730": {
+  "lang": "DUB",
+  "hall": "5",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Szinkronizált"
+ },
+ "34731": {
+  "lang": "DUB",
+  "hall": "5",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Szinkronizált"
+ },
+ "34732": {
+  "lang": "DUB",
+  "hall": "5",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Szinkronizált"
+ },
  "34733": {
   "lang": "DUB",
   "hall": "5",
@@ -2434,26 +2294,6 @@
     "type": "other",
     "label": "Matiné",
     "huf": 2290,
-    "feeHuf": 140
-   }
-  ],
-  "langLine": "Szinkronizált"
- },
- "34737": {
-  "lang": "DUB",
-  "hall": "7",
-  "formats": [],
-  "prices": [
-   {
-    "type": "reduced",
-    "label": "Kedvezményes jegy",
-    "huf": 2850,
-    "feeHuf": 140
-   },
-   {
-    "type": "full",
-    "label": "Teljes árú jegy",
-    "huf": 3380,
     "feeHuf": 140
    }
   ],
@@ -2660,6 +2500,46 @@
   "langLine": "Szinkronizált"
  },
  "34748": {
+  "lang": "DUB",
+  "hall": "7",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Szinkronizált"
+ },
+ "34749": {
+  "lang": "DUB",
+  "hall": "7",
+  "formats": [],
+  "prices": [
+   {
+    "type": "reduced",
+    "label": "Kedvezményes jegy",
+    "huf": 2850,
+    "feeHuf": 140
+   },
+   {
+    "type": "full",
+    "label": "Teljes árú jegy",
+    "huf": 3380,
+    "feeHuf": 140
+   }
+  ],
+  "langLine": "Szinkronizált"
+ },
+ "34750": {
   "lang": "DUB",
   "hall": "7",
   "formats": [],
