@@ -118,3 +118,23 @@ test('cachedDetail: fresh hit skips fetch, expired entry refetches, errors are n
   pruneCache(cache, used);
   assert.deepEqual(Object.keys(cache), ['u1']);
 });
+
+test('pannonia: a Hungarian film page with only a year has no original title', () => {
+  const html = file('mom-film-dune.html').replace('Dune: Part Three<br />2026', '2026');
+  const f = pannonia.parseFilmPage(html);
+  assert.equal(f.originalTitle, null);
+  assert.equal(f.year, 2026);
+});
+
+test('buildFilms never links films through a bare year or number used as alternative title', () => {
+  const shows = [show('mom', 'A pokol élővilága', { originalTitle: '2026' }), show('gobuda', 'Karácsonyra megjövök', { originalTitle: '2026' })];
+  assert.equal(Object.keys(buildFilms(shows)).length, 2);
+});
+
+test('buildFilms shows the Hungarian title even when the original-language listing has more screenings', () => {
+  const shows = [
+    show('mom', 'Wild Horse Nine', { originalTitle: 'Wild Horse Nine', year: 2026 }), show('mom', 'Wild Horse Nine'), show('mom', 'Wild Horse Nine'),
+    show('urania', 'Vadló Kilenc', { originalTitle: 'Wild Horse Nine', year: 2027 }),
+  ];
+  assert.equal(Object.values(buildFilms(shows))[0].title, 'Vadló Kilenc');
+});

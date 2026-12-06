@@ -75,10 +75,13 @@ nav.tabs button[aria-current="page"]::before { content: ""; position: absolute; 
 .filmhead { display: flex; gap: 12px; align-items: flex-start; width: 100%; text-align: left; }
 .poster { flex: none; width: 52px; height: 74px; border-radius: 8px; display: grid; place-items: center; font: 700 22px var(--font-display); color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.35); }
 img.poster { object-fit: cover; background: var(--surface2); }
-img.poster.big { width: 120px; height: auto; aspect-ratio: 2 / 3; }
-.filmtop { display: flex; gap: 12px; align-items: flex-start; }
-.filmtop .grow { min-width: 0; }
-.stillfig { margin: 0 0 4px; flex: none; width: 140px; }
+img.poster.big { width: 140px; height: auto; aspect-ratio: 2 / 3; }
+.filmtop { display: flex; flex-direction: column; gap: 10px; }
+.filmtop .grow { min-width: 0; width: 100%; }
+.stillfig { margin: 0; width: 100%; }
+.stillfig img { aspect-ratio: 16 / 9; object-fit: cover; }
+.src { font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 0 4px; margin-left: 4px; white-space: nowrap; font-weight: 400; }
+table.facts td:last-child { text-align: left; }
 .stillfig img { width: 100%; border-radius: 8px; display: block; }
 table.facts td:first-child { color: var(--muted); white-space: nowrap; padding-right: 8px; vertical-align: top; }
 .locbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-bottom: 12px; font-size: 13px; }
@@ -86,7 +89,7 @@ table.facts td:first-child { color: var(--muted); white-space: nowrap; padding-r
 .locbar form { gap: 6px; flex-wrap: wrap; }
 .locbar input { width: 96px; height: 34px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); padding: 0 10px; font-size: 16px; }
 .locbar .i { width: 16px; height: 16px; }
-@media (max-width: 380px) { .filmtop { flex-direction: column; } }
+
 .filmhead .t { min-width: 0; flex: 1; }
 .filmhead h3 { font-size: 17px; line-height: 1.2; }
 .meta { color: var(--muted); font-size: 12px; margin-top: 2px; }
@@ -549,6 +552,7 @@ function sheetShow(id) {
     <div style="display:grid;gap:8px;margin-top:12px"><button class="btn full" data-act="buy" data-v="${esc(s.id)}">${t("buy")}</button><button class="btn ghost" data-act="copyurl" data-v="${esc(s.id)}">${t("copyUrl")}</button></div>` : ""}`,
   };
 }
+const SHORT = { etele: "ETELE", mom: "MOM", gobuda: "GOBUDA", urania: "Uránia", cirko: "Cirko" };
 const AGE = { KN: "ageKN", "6": "age6", "12": "age12", "16": "age16", "18": "age18" };
 function factLine(f) {
   return [f.runtimeMin ? t("min", { n: f.runtimeMin }) : "", f.ageRating ? (f.ageRating === "KN" ? t("ageKNs") : f.ageRating + "+") : "", f.year || ""].filter(Boolean).join(" · ");
@@ -556,8 +560,8 @@ function factLine(f) {
 const langName = l => l ? t(l) : t("unknownLang");
 function filmFacts(f, shows) {
   const nd = `<span class="nodata">${t("noData")}</span>`, row = (k, v) => `<tr><td>${k}</td><td>${v}</td></tr>`;
-  const src = field => f.sources && f.sources[field] && CIN[f.sources[field]] ? ` <span class="note">(${esc(CIN[f.sources[field]].name)})</span>` : "";
-  const conf = field => (f.conflicts && f.conflicts[field] || []).map(x => `<div class="note">${t("factConflict", { v: esc(field === "runtimeMin" ? t("min", { n: x.value }) : x.value), c: esc(CIN[x.cinemaId] ? CIN[x.cinemaId].name : x.cinemaId) })}</div>`).join("");
+  const src = field => f.sources && f.sources[field] ? ` <span class="src">${esc(SHORT[f.sources[field]] || f.sources[field])}</span>` : "";
+  const conf = field => (f.conflicts && f.conflicts[field] || []).map(x => `<div class="note">${t("factConflict", { v: esc(field === "runtimeMin" ? t("min", { n: x.value }) : x.value), c: esc(SHORT[x.cinemaId] || x.cinemaId) })}</div>`).join("");
   const fmtSet = [...new Set(shows.flatMap(s => s.fmt))];
   const langSet = [...new Set(shows.map(s => s.lang))];
   return `<table class="pr facts">
@@ -575,8 +579,8 @@ function sheetFilm(id) {
   const byCin = new Map();
   for (const s of shows) { if (!byCin.has(s.cinemaId)) byCin.set(s.cinemaId, []); byCin.get(s.cinemaId).push(s); }
   const cins = [...byCin.entries()].sort((a, b) => LOC ? (distOf(a[0]) ?? Infinity) - (distOf(b[0]) ?? Infinity) || a[1][0].start - b[1][0].start : a[1][0].start - b[1][0].start);
-  const big = imgUrl(f.posterUrl) ? `<img class="poster big" src="${esc(f.posterUrl)}" alt="${esc(t("posterAlt", { t: f.title }))}" referrerpolicy="no-referrer">`
-    : imgUrl(f.stillUrl) ? `<figure class="stillfig"><img src="${esc(f.stillUrl)}" alt="${esc(t("stillAlt", { t: f.title }))}" referrerpolicy="no-referrer"><figcaption class="note">${t("stillNote")}</figcaption></figure>` : "";
+  const big = imgUrl(f.posterUrl) ? `<img class="poster big" src="${esc(f.posterUrl)}" alt="${esc(t("posterAlt", { t: f.title }))}" referrerpolicy="no-referrer" onerror="this.remove()">`
+    : imgUrl(f.stillUrl) ? `<figure class="stillfig"><img src="${esc(f.stillUrl)}" alt="${esc(t("stillAlt", { t: f.title }))}" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><figcaption class="note">${t("stillNote")}</figcaption></figure>` : "";
   const chip = s => { const p = fullOf(s); return `<button class="st" data-act="show" data-v="${esc(s.id)}"><b>${hhmm(s.start)}</b><small>${fdate(s.start)}</small><small>${esc(showTags(s) || langName(s.lang))}</small><span class="p">${p ? huf(p.huf) : `<span class="nodata">${t("noData")}</span>`}</span></button>`; };
   const srcCins = [...new Set(Object.values(f.sources || {}))].map(c => CIN[c] ? CIN[c].name : c);
   return {

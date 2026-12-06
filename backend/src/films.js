@@ -72,7 +72,8 @@ export function buildFilms(showtimes) {
     const f = s.film;
     if (!f) continue;
     if (f.imdbId) link(tKey(s), 'imdb:' + f.imdbId);
-    for (const alt of [f.originalTitle, f.titleEn]) if (alt && fold(alt)) link(tKey(s), 'o:' + fold(alt));
+    // a usable alternative title has letters and is not just a year or a number
+    for (const alt of [f.originalTitle, f.titleEn]) if (alt && /\p{L}{2}/u.test(alt) && fold(alt).length >= 3) link(tKey(s), 'o:' + fold(alt));
   }
 
   const groups = new Map();
@@ -84,10 +85,12 @@ export function buildFilms(showtimes) {
 
   const films = {};
   for (const shows of groups.values()) {
-    // display title: the Hungarian title with the most showtimes
+    // display title: the Hungarian title with the most showtimes (original/English titles only as fallback)
     const titleCount = new Map();
     for (const s of shows) titleCount.set(s.title, (titleCount.get(s.title) ?? 0) + 1);
-    const title = [...titleCount.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
+    // prefer a Hungarian title: one that is not the original/English title of the film
+    const alts = new Set(shows.flatMap((s) => [s.film?.originalTitle, s.film?.titleEn]).filter(Boolean).map(fold));
+    const title = [...titleCount.entries()].sort((a, b) => (alts.has(fold(a[0])) - alts.has(fold(b[0]))) || b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
     // id = folded title, the same key the app used before, so saved watchlists keep working
     let id = fold(title) || 'film';
     while (films[id]) id += '-x';

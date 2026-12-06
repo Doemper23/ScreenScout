@@ -1,0 +1,515 @@
+{
+ "https://www.cirkogejzir.hu/filmek/mindent-lathattok/1263/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "You Can See Everything",
+   "year": 2026,
+   "runtimeMin": 174,
+   "ageRating": "16",
+   "director": "Nathan Fielder és Lance Oppenheim",
+   "distributor": "Mozinet",
+   "imdbId": "tt45368240",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4481&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/egy-szobalany-naploja/1255/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "Le journal d'une femme de chambre / Diary of a Chambermaid",
+   "year": 2026,
+   "runtimeMin": 94,
+   "ageRating": "16",
+   "director": "Radu Jude",
+   "distributor": "Cirko Film",
+   "imdbId": "tt38785098",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4446&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/foldszint/1233/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "runtimeMin": 107,
+   "ageRating": "16",
+   "director": "Reisz Gábor",
+   "distributor": "Cirko Film",
+   "imdbId": "tt42685861",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4327&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/alattunk-dobog/1252/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "runtimeMin": 80,
+   "ageRating": "16",
+   "director": "Timár Sára",
+   "distributor": "Cirko Film",
+   "imdbId": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4431&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/rose/1239/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "Rose",
+   "year": 2026,
+   "runtimeMin": 94,
+   "ageRating": "16",
+   "director": "Markus Schleinzer",
+   "distributor": "Cirko Film",
+   "imdbId": "tt25399154",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4351&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/el-camino-talald-meg-az-utad/1230/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "Compostelle / Santiago: The Camino Therapy",
+   "year": 2026,
+   "runtimeMin": 113,
+   "ageRating": "12",
+   "director": "Yann Samuell",
+   "distributor": "Cirko Film",
+   "imdbId": "tt39814688",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4318&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/parhuzamos-tortenetek/1234/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "Histoires parallèles / Parallel Tales",
+   "year": 2026,
+   "runtimeMin": 139,
+   "ageRating": "16",
+   "director": "Asghar Farhadi",
+   "distributor": "Cirko Film",
+   "imdbId": "tt36646880",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4329&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/termeszetes-feny/1251/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2021,
+   "runtimeMin": 103,
+   "ageRating": "12",
+   "director": "Nagy Dénes",
+   "distributor": "Vertigo Média",
+   "imdbId": "tt11681056",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4424&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/fortuna-vendegei/1254/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2022,
+   "runtimeMin": 74,
+   "ageRating": null,
+   "director": "Kálmán Mátyás",
+   "distributor": null,
+   "imdbId": "tt4911762",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4443&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/a-hokiralyno/1260/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "Reisen mot nord / North",
+   "year": 2025,
+   "runtimeMin": 85,
+   "ageRating": "6",
+   "director": "Bente Lohne",
+   "distributor": "ADS Service Company",
+   "imdbId": "tt35485979",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4469&ext=png&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/az-erdo-zeneje/1259/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "Le chant des forêts / Whispers in the Woods",
+   "year": 2026,
+   "runtimeMin": 95,
+   "ageRating": "12",
+   "director": "Vincent Munier",
+   "distributor": "Mozinet",
+   "imdbId": "tt32368068",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4466&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/karacsonyi-allatmesek/1046/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "Le grand Noël des animaux",
+   "year": 2024,
+   "runtimeMin": 72,
+   "ageRating": "6",
+   "director": "Camille Alméres, Ceylan Beyoglu, Natalia Chernysheva",
+   "distributor": "ADS Service Company",
+   "imdbId": "tt33077003",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3540&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/szikrazo-csok/1242/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "La Vénus électrique / The Electric Kiss",
+   "year": 2026,
+   "runtimeMin": 110,
+   "ageRating": "16",
+   "director": "Pierre Salvadori",
+   "distributor": "Cirko Film",
+   "imdbId": "tt37163509",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4370&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/csaladi-kviz/1262/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "Camembert / Family Quiz",
+   "year": 2026,
+   "runtimeMin": 91,
+   "ageRating": "16",
+   "director": "Matthieu Rumani és Nicolas Slomka",
+   "distributor": "Cirko Film",
+   "imdbId": "tt39314834",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4477&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/vilma-es-a-ferfiak/1044/": {
+  "fetchedAt": "2026-12-06T18:16:29.789Z",
+  "data": {
+   "originalTitle": "Tre menn til Vilma",
+   "year": 2024,
+   "runtimeMin": 92,
+   "ageRating": "12",
+   "director": "Charlotte Blom",
+   "distributor": "Cirko Film",
+   "imdbId": "tt32766835",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3534&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://cinemamom.hu/film/karacsonyra-megjovok-1117": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "director": "Herendi Gábor",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 96,
+   "posterUrl": "https://cinemamom.hu/cache/images/1117/poster_540x800.jpg?1795430976",
+   "genres": [
+    "Családi",
+    "vígjáték"
+   ]
+  }
+ },
+ "https://cinemamom.hu/film/menyemre-utok-1114": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "Focker In-Law",
+   "year": 2026,
+   "director": "John Hamburg",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 105,
+   "posterUrl": "https://cinemamom.hu/cache/images/1114/poster_540x800.jpg?1795353736",
+   "genres": [
+    "Vígjáték"
+   ]
+  }
+ },
+ "https://cinemamom.hu/film/a-pokol-elovilaga-1116": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "director": "Hartung Attila",
+   "ageRating": "16",
+   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
+   "runtimeMin": 90,
+   "posterUrl": "https://cinemamom.hu/cache/images/1116/poster_540x800.jpg?1795352725",
+   "genres": [
+    "Thriller"
+   ]
+  }
+ },
+ "https://cinemamom.hu/film/hexe-a-varazslat-birodalma-1115": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "Hexed",
+   "year": 2026,
+   "director": "Fawn Veerasunthorn, Jason Hand",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 105,
+   "posterUrl": "https://cinemamom.hu/cache/images/1115/poster_540x800.jpg?1795352706",
+   "genres": [
+    "Animáció",
+    "kaland",
+    "vígjáték"
+   ]
+  }
+ },
+ "https://cinemamom.hu/film/wild-horse-nine-original-language-with-hungarian-subtitles-1106": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "Wild Horse Nine",
+   "year": 2026,
+   "director": "Martin McDonagh",
+   "ageRating": "16",
+   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
+   "runtimeMin": 116,
+   "posterUrl": "https://cinemamom.hu/cache/images/1106/poster_540x800.jpg?1793556490",
+   "genres": [
+    "Vígjáték",
+    "krimi"
+   ]
+  }
+ },
+ "https://cinemamom.hu/film/hogyan-tudnek-elni-nelkuled-2-1104": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "director": "Dyga Zsombor",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 100,
+   "posterUrl": "https://cinemamom.hu/cache/images/1104/poster_540x800.jpg?1793229958",
+   "genres": [
+    "Romantikus",
+    "vígjáték",
+    "zene"
+   ]
+  }
+ },
+ "https://cinemamom.hu/film/exhibition-leany-gyongy-fulbevaloval-es-mas-kincsek-hollandiabol-1064": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "Exhibition on Screen: Girl with a Pearl Earring",
+   "year": 2022,
+   "director": "Phil Grabsky",
+   "ageRating": "6",
+   "ageText": "Hat éven aluliak számára nem ajánlott",
+   "runtimeMin": 90,
+   "posterUrl": "https://cinemamom.hu/cache/images/1064/poster_540x800.jpg?1786890623",
+   "genres": []
+  }
+ },
+ "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "Dune: Part Three",
+   "year": 2026,
+   "director": "Denis Villeneuve",
+   "ageRating": "16",
+   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
+   "runtimeMin": 150,
+   "posterUrl": "https://cinemamom.hu/cache/images/1112/poster_540x800.jpg?1795046421",
+   "genres": [
+    "Akció",
+    "dráma",
+    "kaland",
+    "sci-fi"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/karacsonyra-megjovok-956": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "director": "Herendi Gábor",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 96,
+   "posterUrl": "https://gobudamozi.hu/cache/images/956/poster_540x800.jpg?1795431043",
+   "genres": [
+    "Családi",
+    "vígjáték"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/hogyan-tudnek-elni-nelkuled-2-923": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "director": "Dyga Zsombor",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 100,
+   "posterUrl": "https://gobudamozi.hu/cache/images/923/poster_540x800.jpg?1793229229",
+   "genres": [
+    "Romantikus",
+    "vígjáték",
+    "zene"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/verapo-2-957": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "Violent Night 2",
+   "year": 2026,
+   "director": "Tommy Wirkola",
+   "ageRating": "18",
+   "ageText": "Tizennyolc éven aluliak számára nem ajánlott",
+   "runtimeMin": 111,
+   "posterUrl": "https://gobudamozi.hu/cache/images/957/poster_540x800.jpg?1795953519",
+   "genres": [
+    "Akció",
+    "vígjáték"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/menyemre-utok-953": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "Focker In-Law",
+   "year": 2026,
+   "director": "John Hamburg",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 105,
+   "posterUrl": "https://gobudamozi.hu/cache/images/953/poster_540x800.jpg?1795355203",
+   "genres": [
+    "Vígjáték"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/hexe-a-varazslat-birodalma-954": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "Hexed",
+   "year": 2026,
+   "director": "Fawn Veerasunthorn, Jason Hand",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 105,
+   "posterUrl": "https://gobudamozi.hu/cache/images/954/poster_540x800.jpg?1795352713",
+   "genres": [
+    "Animáció",
+    "kaland",
+    "vígjáték"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/az-ehezok-viadala-az-aratas-hajnala-924": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+   "year": 2026,
+   "director": "Francis Lawrence",
+   "ageRating": "16",
+   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
+   "runtimeMin": 150,
+   "posterUrl": "https://gobudamozi.hu/cache/images/924/poster_540x800.jpg?1794164467",
+   "genres": [
+    "Akció",
+    "dráma",
+    "sci-fi"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/a-pokol-elovilaga-955": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "director": "Hartung Attila",
+   "ageRating": "16",
+   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
+   "runtimeMin": 90,
+   "posterUrl": "https://gobudamozi.hu/cache/images/955/poster_540x800.jpg?1795352782",
+   "genres": [
+    "Thriller"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/az-igazi-mikulas-babszinhaz-102": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "director": "Niklesz Ildikó, Ametist Bábszínház",
+   "ageRating": null,
+   "ageText": "A tartalom nem rendelkezik korhatár besorolással",
+   "runtimeMin": 60,
+   "posterUrl": "https://gobudamozi.hu/cache/images/102/poster_540x800.jpg?1783296865",
+   "genres": []
+  }
+ },
+ "https://gobudamozi.hu/film/royal-ballet-and-opera-2026-27-a-diotoro-670": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "director": "PETER WRIGHT",
+   "ageRating": null,
+   "ageText": "A tartalom nem rendelkezik korhatár besorolással",
+   "runtimeMin": 210,
+   "posterUrl": "https://gobudamozi.hu/cache/images/670/poster_540x800.jpg?1780916319",
+   "genres": [
+    "Opera/balett"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/dune-harmadik-resz-946": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "Dune: Part Three",
+   "year": 2026,
+   "director": "Denis Villeneuve",
+   "ageRating": "16",
+   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
+   "runtimeMin": 140,
+   "posterUrl": "https://gobudamozi.hu/cache/images/946/poster_540x800.jpg?1795042917",
+   "genres": [
+    "Akció",
+    "dráma",
+    "kaland",
+    "sci-fi"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/bosszuallok-doctor-doom-ebredese-959": {
+  "fetchedAt": "2026-12-06T18:20:48.973Z",
+  "data": {
+   "originalTitle": "Avengers: Doomsday",
+   "year": 2026,
+   "director": "Anthony Russo, Joe Russo",
+   "ageRating": "16",
+   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
+   "runtimeMin": 150,
+   "posterUrl": "https://gobudamozi.hu/cache/images/959/poster_540x800.jpg?1796342043",
+   "genres": [
+    "Akció",
+    "kaland",
+    "sci-fi"
+   ]
+  }
+ }
+}

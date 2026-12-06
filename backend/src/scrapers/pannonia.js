@@ -70,7 +70,10 @@ export function parseFilmPage(html) {
     return m ? stripTags(m[1]).replace(/\.$/, '').trim() || null : null;
   };
   const orig = box[1].match(/<p class="title-original">([\s\S]*?)<\/p>/)?.[1] ?? '';
-  const [origTitle, yearPart] = orig.split(/<br\s*\/?>/).map((x) => stripTags(x ?? ''));
+  // "Dune: Part Three<br />2026"; Hungarian films only have "2026" (no original title)
+  const parts = orig.split(/<br\s*\/?>/).map((x) => stripTags(x ?? '')).filter(Boolean);
+  const yearPart = parts.find((x) => /^\d{4}$/.test(x));
+  const origTitle = parts.find((x) => !/^\d{4}$/.test(x));
   const poster = html.match(/poster_270x400\.jpg[^"]*"\s+srcset="[^"]*?(https:[^"\s]*poster_540x800\.jpg[^"\s]*)\s+2x"/)?.[1]
     ?? html.match(/<meta property="og:image" content="([^"]*poster[^"]*)"/)?.[1] ?? null;
   const genres = (html.match(/data-genres="([^"]*)"/)?.[1] ?? '').split(',').map((g) => decodeHtml(g).trim()).filter(Boolean);
