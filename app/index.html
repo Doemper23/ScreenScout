@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0d0f17">
-<title>ScreenScout</title>
+<title>MoziScanner</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600&display=swap">
@@ -176,7 +176,7 @@ const I18N = {
     addWatch: "Figyelőre", watching: "Figyelve",
     pro: "Pro", free: "Ingyenes",
     watchLimit: "Az ingyenes csomagban legfeljebb {n} filmet figyelhetsz.", upgrade: "Pro aktiválása (demó)",
-    proTitle: "ScreenScout Pro (demó)", proBody: "Korlátlan figyelőlista. A push-értesítés még nincs megvalósítva.",
+    proTitle: "MoziScanner Pro (demó)", proBody: "Korlátlan figyelőlista. A push-értesítés még nincs megvalósítva.",
     watchEmpty: "Még nincs figyelt filmed. Nyiss meg egy filmet, és koppints a „Figyelőre” gombra.",
     notifNote: "Push-értesítés még nincs bekötve: a figyelőlista egyelőre csak ezen az eszközön tárolódik.",
     guest: "Vendég mód", guestNote: "A műsor, filmkereső és mozi-adatlapok belépés nélkül működnek.",
@@ -213,7 +213,7 @@ const I18N = {
     addWatch: "Watch", watching: "Watching",
     pro: "Pro", free: "Free",
     watchLimit: "The free plan allows up to {n} watched films.", upgrade: "Activate Pro (demo)",
-    proTitle: "ScreenScout Pro (demo)", proBody: "Unlimited watchlist. Push notifications are not implemented yet.",
+    proTitle: "MoziScanner Pro (demo)", proBody: "Unlimited watchlist. Push notifications are not implemented yet.",
     watchEmpty: "No watched films yet. Open a film and tap “Watch”.",
     notifNote: "Push notifications are not wired up yet: the watchlist is stored on this device only.",
     guest: "Guest mode", guestNote: "Showtimes, film search and cinema pages work without an account.",
@@ -345,7 +345,7 @@ const tog = (arr, v) => arr.includes(v) ? arr.filter(x => x !== v) : [...arr, v]
 
 /* ============================== views ============================== */
 function renderHeader() {
-  document.getElementById("hdr").innerHTML = `<div class="brand">ScreenScout <small>Budapest</small></div>`;
+  document.getElementById("hdr").innerHTML = `<div class="brand">MoziScanner <small>Budapest</small></div>`;
   document.getElementById("tabs").innerHTML = ["program", "films", "cinemas", "watchlist", "profile"].map(k =>
     `<button data-act="tab" data-v="${k}" ${S.tab === k ? 'aria-current="page"' : ""}>${ic(k)}<span>${t(k)}</span></button>`).join("");
 }

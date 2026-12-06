@@ -44,7 +44,7 @@ test('robots.txt parser: specific rules, wildcard, HTML page counts as "no robot
   assert.equal(ok('/axxb'), false);
   assert.equal(ok('/axxbc'), true);
   assert.equal(parseRobots('<!DOCTYPE html><html>')('/anything'), true);
-  const named = parseRobots('User-agent: ScreenScoutBot\nDisallow: /\nUser-agent: *\nAllow: /\n');
+  const named = parseRobots('User-agent: MoziScannerBot\nDisallow: /\nUser-agent: *\nAllow: /\n');
   assert.equal(named('/x'), false);
 });
 

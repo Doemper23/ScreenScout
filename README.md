@@ -1,4 +1,4 @@
-# ScreenScout – budapesti moziműsor-, watchlist- és jegyárfigyelő
+# MoziScanner – budapesti moziműsor-, watchlist- és jegyárfigyelő
 
 Ez a repó a brief első, **tesztelhető szelete**:
 
@@ -31,6 +31,7 @@ Ez a repó a brief első, **tesztelhető szelete**:
 - Push: FCM (Android) + APNs (iOS), Expo Notifications vagy közvetlen; a szabálymotor a `watchlist_item.rules` alapján fut vetítés-diff után.
 
 ## Élesítés
+- **Név:** az app neve MoziScanner (korábban ScreenScout). Szándékosan nem változott: a GitHub-repó neve, a `screenscout.domapp.link` domain, a Cloudflare-projekt (`screenscout-live`), a `wrangler.jsonc`, a jelszavas kapu app-kulcsa és a böngészőben tárolt `screenscout.v2` kulcs (különben elveszne a mentett figyelőlista). Ezek átnevezése külön, kézi lépés.
 - Élő cím: **https://screenscout.domapp.link** (a domapp.link indítólapjáról is elérhető).
 - Cloudflare Pages, `screenscout-live` projekt, GitHub-hoz kötve: az alapértelmezett ág (`claude/sweet-wright-g9em9a`) minden commitja automatikusan élesedik, kimeneti mappa: `app/`, nincs build-parancs. Így a scraper `showtimes.json`-commitjai is 1–2 percen belül kint vannak.
 - A `wrangler.jsonc` (Workers-változat) jelenleg nincs használatban; a Pages figyelmen kívül hagyja.

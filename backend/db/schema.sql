@@ -1,4 +1,4 @@
--- ScreenScout PostgreSQL schema (MVP, multi-city ready)
+-- MoziScanner PostgreSQL schema (MVP, multi-city ready)
 CREATE TABLE city (
   id          serial PRIMARY KEY,
   slug        text UNIQUE NOT NULL,          -- 'budapest'

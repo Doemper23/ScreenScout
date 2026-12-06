@@ -6,7 +6,7 @@
 
 import { parseTitle } from '../titleParser.js';
 
-export const UA = 'ScreenScoutBot/0.1 (+https://github.com/doemper23/screenscout; showtime aggregator, obeys robots.txt)';
+export const UA = 'MoziScannerBot/0.1 (+https://github.com/doemper23/screenscout; showtime aggregator, obeys robots.txt)';
 export const TZ = 'Europe/Budapest';
 
 export class StructureChangedError extends Error {
@@ -90,6 +90,7 @@ export function makeShowtime({
     bookingUrl,
     soldOut,
     prices,
+    ...(parsed.tags.length ? { tags: parsed.tags } : {}),
     ...(extra ? { extra } : {}),
   };
 }

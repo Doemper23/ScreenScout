@@ -31,8 +31,8 @@ jobs:
       - name: Commit changes
         run: |
           if [ -n "$(git status --porcelain app/data backend/cache)" ]; then
-            git config user.name "screenscout-bot"
-            git config user.email "screenscout-bot@users.noreply.github.com"
+            git config user.name "moziscanner-bot"
+            git config user.email "moziscanner-bot@users.noreply.github.com"
             git add app/data/showtimes.json backend/cache/pannonia-orders.json
             git commit -m "Update showtimes"
             git push

@@ -3,7 +3,7 @@
 import { UA } from './core.js';
 
 /** Minimal robots.txt parser: returns a function (path) => allowed for our UA. */
-export function parseRobots(text, ua = 'ScreenScoutBot') {
+export function parseRobots(text, ua = 'MoziScannerBot') {
   if (!text || /<\s*(html|!doctype)/i.test(text)) return () => true; // not a real robots.txt
   const groups = [];
   let cur = null;

@@ -2,7 +2,7 @@
 
 Ellenőrzés dátuma: 2026-11-30. Minden állítás a hivatalos oldalak akkori állapotán alapul; a robots.txt-t és a felhasználási feltételeket a scraper futtatása előtt kell újraellenőrizni, ha a mozi oldala változik.
 
-A scraper `ScreenScoutBot/0.1` néven jelentkezik, **betartja a robots.txt-t** (`backend/src/scrapers/http.js` maga ellenőrzi, tiltott URL-t nem kér le), hostonként legfeljebb 1 kérés/másodperc.
+A scraper `MoziScannerBot/0.1` néven jelentkezik, **betartja a robots.txt-t** (`backend/src/scrapers/http.js` maga ellenőrzi, tiltott URL-t nem kér le), hostonként legfeljebb 1 kérés/másodperc.
 
 Jelölések: [Biztos] = általam lekért forrásból igazolt; [Valószínű] = következtetés; **Tiltott/kockázatos** = nincs scraper, kérdés a tulajdonosnak.
 
@@ -26,7 +26,7 @@ Fontos tény: a **Mom Park mozi már nem Cinema City**. A cinemacity.hu „About
 - Forrás: `https://www.cinemacity.hu/hu/data-api-service/v1/quickbook/10102/film-events/in-cinema/{cinemaId}/at-date/{YYYY-MM-DD}?attr=&lang=hu_HU` (cinemaId: Arena 1132, Allee 1133, Westend 1137; lista: `.../cinemas/with-event/until/{date}`). Technikailag működik, vetítésenként ad időpontot, termet, nyelvet, formátumot és foglalási linket [Biztos: egy mintakérést lefuttattam].
 - robots.txt: csak `/tsr/assets`, `/booking`, `/facebook/...` tiltott; az API-útvonal nem [Biztos].
 - Felhasználási feltételek (`/regulations-on-rendering-electronic-services-and-website-terms-of-use`, V. „Szerzői jog és szellemi tulajdonjogok”): a weboldalon bemutatott tartalom „semmilyen formában és módon nem reprodukálható vagy terjeszthető a Cinema City előzetes írásbeli engedélye nélkül”; a Felhasználói tájékoztató személyes, nem kereskedelmi célú használatát engedik [Biztos, szó szerint].
-- Értékelés: a ScreenScout egy terjesztett, kereskedelmi célú aggregátor, ezért ez **kockázatos/tiltott**. Nincs adapter, a mozik státusza `disabled`. Teendő: írásbeli engedély vagy partnerszerződés a Cinema City-től (I.T. Magyar Cinema Kft.). Az API-ból egyetlen mintakérést futtattam a vizsgálathoz; fixture-t nem mentettem el belőle, és adatot nem publikálok.
+- Értékelés: a MoziScanner egy terjesztett, kereskedelmi célú aggregátor, ezért ez **kockázatos/tiltott**. Nincs adapter, a mozik státusza `disabled`. Teendő: írásbeli engedély vagy partnerszerződés a Cinema City-től (I.T. Magyar Cinema Kft.). Az API-ból egyetlen mintakérést futtattam a vizsgálathoz; fixture-t nem mentettem el belőle, és adatot nem publikálok.
 
 ## Cinema MOM (Mom Park) – működik
 
@@ -40,7 +40,7 @@ Fontos tény: a **Mom Park mozi már nem Cinema City**. A cinemacity.hu „About
 ## ETELE Cinema – működik
 
 - Az oldal Nuxt SPA; a frontend a `https://api.etelecinema.hu/api/v1/screenings` végpontot hívja (az oldal JS-csomagjából: `apiBase`, `/screenings`) [Biztos]. Egy kérés az összes vetítést adja (kb. 9,5 MB, múltbeli is), a szűrés kliensoldali.
-- robots.txt (mindkét host): `User-agent: *` → `Allow: /`; `Content-Signal: search=yes, ai-train=no, use=reference`. Több AI-tanító bot (ClaudeBot, GPTBot…) névre szólóan tiltott; a ScreenScoutBot nem ilyen, nem tanít modellt, és az adat nem kerül AI-tanításra. [Biztos] A tiltott bot-listát ettől függetlenül jelzem: ha az üzemeltető ezt kifejezetten nem szeretné, ennél a mozinál kikapcsolható.
+- robots.txt (mindkét host): `User-agent: *` → `Allow: /`; `Content-Signal: search=yes, ai-train=no, use=reference`. Több AI-tanító bot (ClaudeBot, GPTBot…) névre szólóan tiltott; a MoziScannerBot nem ilyen, nem tanít modellt, és az adat nem kerül AI-tanításra. [Biztos] A tiltott bot-listát ettől függetlenül jelzem: ha az üzemeltető ezt kifejezetten nem szeretné, ennél a mozinál kikapcsolható.
 - Feltételek: ÁSZF, adatkezelési tájékoztató (az API `/content-pages` végpontján) átnézve; scrape-tilalmat nem találtam [Biztos: kulcsszavas átnézés].
 - Mezők: `print_type` (2D/3D; az `IV 2D`/`IV 3D` jelentése nem ismert, ezért nem alakítom formátummá, csak az `extra.printType` őrzi), `speaking_type` (`DUB`/`ORG`), `language`, `subtitles`, terem. Nyelv: `DUB`+`HU` → DUB; `ORG`+HU → HU; `ORG`+más nyelv → OV.
 - Foglalási URL: `https://etelecinema.hu/jegyvasarlas/<screening-id>`. Ezt a SPA útvonaltáblájából (`jegyvasarlas/:screening()`) vettem [Valószínű]; **nem kértem le**, mert a robots.txt tiltja a `/jegyvasarlas/` útvonalat a crawlereknek (felhasználónak linkelni szabad).
@@ -52,7 +52,7 @@ Azonos a Cinema MOM leírásával (cím: Bécsi út 154., 1032; a JSON-LD-ben sz
 
 ## Uránia Nemzeti Filmszínház – működik
 
-- robots.txt: `*` csak a `/naptar?` útvonalat tiltja; több SEO/AI-bot (köztük ClaudeBot) névre szólóan tiltott a túlterhelés miatt. A ScreenScoutBot nem ezek közül való, és futásonként csak ~35 kérést küld 1 kérés/mp sebességgel; ha az üzemeltető ezt is zavarónak találja, kérdés neki. [Biztos]
+- robots.txt: `*` csak a `/naptar?` útvonalat tiltja; több SEO/AI-bot (köztük ClaudeBot) névre szólóan tiltott a túlterhelés miatt. A MoziScannerBot nem ezek közül való, és futásonként csak ~35 kérést küld 1 kérés/mp sebességgel; ha az üzemeltető ezt is zavarónak találja, kérdés neki. [Biztos]
 - Feltételek: nem találtam felhasználási feltételeket, amelyek tiltanák [Biztos: átnézve a `/kozerdeku-adatok`, `/hazirend` linkek nélkül; a `/hazirend` tartalmát nem olvastam át, ezt [Feltételezés]-ként jelzem].
 - Forrás: `/musoron` (filmlinkek), majd `/film/<slug>`: vetítések „Ma 19:30 - Csortos terem”, „Holnap …”, „2026. 12. 06. Vasárnap 18:00 - Díszterem” alakban, a `urania.jegy.hu` foglalási linkkel (a jegy.hu oldalát nem kérem le).
 - Nyelv a film adatlapon: „francia nyelven, magyar felirattal” → OV, „magyar nyelven” → HU; ha nincs kiírva, `null`.
