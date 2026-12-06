@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-05T23:15:30.259Z",
+ "generatedAt": "2026-12-06T15:40:25.964Z",
  "timezone": "Europe/Budapest",
  "cinemas": {
   "cc-arena": {
    "name": "Cinema City Arena",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -16,7 +16,7 @@
   "cc-westend": {
    "name": "Cinema City WestEnd",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -26,7 +26,7 @@
   "cc-allee": {
    "name": "Cinema City Allee",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -36,10 +36,10 @@
   "mom": {
    "name": "Cinema MOM (MOM Park)",
    "website": "https://cinemamom.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
-   "lastSuccessAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
+   "lastSuccessAt": "2026-12-06T15:40:25.964Z",
    "status": "ok",
-   "count": 62,
+   "count": 50,
    "priceStatus": "ok",
    "price": {
     "huf": 3690,
@@ -59,10 +59,10 @@
   "etele": {
    "name": "ETELE Cinema",
    "website": "https://etelecinema.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
-   "lastSuccessAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
+   "lastSuccessAt": "2026-12-06T15:40:25.964Z",
    "status": "ok",
-   "count": 614,
+   "count": 566,
    "priceStatus": "ok",
    "price": {
     "huf": 3500,
@@ -80,10 +80,10 @@
   "gobuda": {
    "name": "GOBUDA Mozi",
    "website": "https://gobudamozi.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
-   "lastSuccessAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
+   "lastSuccessAt": "2026-12-06T15:40:25.964Z",
    "status": "ok",
-   "count": 89,
+   "count": 69,
    "priceStatus": "ok",
    "price": {
     "huf": 3380,
@@ -103,7 +103,7 @@
   "puskin": {
    "name": "Puskin Art Mozi",
    "website": "https://puskinmozi.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -113,7 +113,7 @@
   "muvesz": {
    "name": "Művész Art Mozi",
    "website": "https://muveszmozi.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -123,7 +123,7 @@
   "toldi": {
    "name": "Toldi Art Mozi",
    "website": "https://toldimozi.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -133,7 +133,7 @@
   "taban": {
    "name": "Tabán Art Mozi",
    "website": "https://tabanartmozi.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -143,7 +143,7 @@
   "kino": {
    "name": "Kino Cafe Mozi",
    "website": "https://kinocafemozi.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -153,10 +153,10 @@
   "urania": {
    "name": "Uránia Nemzeti Filmszínház",
    "website": "https://urania-nf.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
-   "lastSuccessAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
+   "lastSuccessAt": "2026-12-06T15:40:25.964Z",
    "status": "ok",
-   "count": 65,
+   "count": 53,
    "priceStatus": "ok",
    "price": {
     "huf": 3100,
@@ -177,7 +177,7 @@
   "bem": {
    "name": "Bem Mozi",
    "website": null,
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "no_source",
@@ -187,10 +187,10 @@
   "cirko": {
    "name": "Cirko-Gejzír Mozi",
    "website": "https://www.cirkogejzir.hu",
-   "lastRunAt": "2026-12-05T23:15:30.259Z",
-   "lastSuccessAt": "2026-12-05T23:15:30.259Z",
+   "lastRunAt": "2026-12-06T15:40:25.964Z",
+   "lastSuccessAt": "2026-12-06T15:40:25.964Z",
    "status": "ok",
-   "count": 58,
+   "count": 53,
    "priceStatus": "ok",
    "price": {
     "huf": 3500,
@@ -204,2638 +204,20 @@
  },
  "showtimes": [
   {
-   "id": "etele:ae5918ae-43bf-446e-8a6f-7e773fade7fd",
-   "cinemaId": "etele",
-   "rawTitle": "Bot Benő",
-   "title": "Bot Benő",
-   "startsAt": "2026-12-06T10:00:00+01:00",
-   "hall": "10. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ae5918ae-43bf-446e-8a6f-7e773fade7fd",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:8826ec66-d906-4151-a062-b96baf8c979f",
-   "cinemaId": "etele",
-   "rawTitle": "A Hókirálynő",
-   "title": "A Hókirálynő",
-   "startsAt": "2026-12-06T10:00:00+01:00",
-   "hall": "7. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/8826ec66-d906-4151-a062-b96baf8c979f",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34656",
-   "cinemaId": "gobuda",
-   "rawTitle": "A hókirálynő",
-   "title": "A hókirálynő",
-   "startsAt": "2026-12-06T10:00:00+01:00",
-   "hall": "3",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34656",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "etele:5e2c44f8-9887-442f-9c39-57a950193745",
-   "cinemaId": "etele",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T10:15:00+01:00",
-   "hall": "8. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/5e2c44f8-9887-442f-9c39-57a950193745",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34736",
-   "cinemaId": "gobuda",
-   "rawTitle": "Ebenezer",
-   "title": "Ebenezer",
-   "startsAt": "2026-12-06T10:15:00+01:00",
-   "hall": "5",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34736",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "gobuda:34648",
-   "cinemaId": "gobuda",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T10:15:00+01:00",
-   "hall": "2",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34648",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "gobuda:34710",
-   "cinemaId": "gobuda",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T10:30:00+01:00",
-   "hall": "6",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34710",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "gobuda:34621",
-   "cinemaId": "gobuda",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T10:30:00+01:00",
-   "hall": "4",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34621",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "etele:adf04d33-4b0e-487e-83f1-21eea9790b8d",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T10:45:00+01:00",
-   "hall": "5. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/adf04d33-4b0e-487e-83f1-21eea9790b8d",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Pixel Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:900a41a2-be92-47db-bd80-ada0284ab545",
-   "cinemaId": "etele",
-   "rawTitle": "A graffalókölyök",
-   "title": "A graffalókölyök",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "10. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/900a41a2-be92-47db-bd80-ada0284ab545",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:2f3c4ae4-94a2-4053-b17b-dca607311584",
-   "cinemaId": "etele",
-   "rawTitle": "Kalapos Macska",
-   "title": "Kalapos Macska",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "6. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/2f3c4ae4-94a2-4053-b17b-dca607311584",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:70576861-34d0-4837-b759-c41d4acde7fe",
-   "cinemaId": "etele",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "9. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/70576861-34d0-4837-b759-c41d4acde7fe",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:d50d20cc-9450-40ec-9f8f-c729e4a4fa35",
-   "cinemaId": "etele",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "12. Terem Galéria",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d50d20cc-9450-40ec-9f8f-c729e4a4fa35",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:f90f0121-9674-4e14-92e2-2d884b8f9768",
-   "cinemaId": "etele",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "2. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/f90f0121-9674-4e14-92e2-2d884b8f9768",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "mom:27287",
-   "cinemaId": "mom",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "4",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27287",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 3170,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3690,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "mom:25419",
-   "cinemaId": "mom",
-   "rawTitle": "Holnemvolt kapitány kalandjai (bábszínház)",
-   "title": "Holnemvolt kapitány kalandjai bábszínház",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "1",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/25419",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Bábszínház",
-     "huf": 2690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2690,
-    "label": "Bábszínház",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "urania:1545697",
-   "cinemaId": "urania",
-   "rawTitle": "A Hókirálynő",
-   "title": "A Hókirálynő",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-hokiralyno-200749/1545697",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Reisen mot nord norvég animációs film, 85 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "urania:1545787",
-   "cinemaId": "urania",
-   "rawTitle": "Alattunk dobog",
-   "title": "Alattunk dobog",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/alattunk-dobog-200755/1545787",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar-francia dokumentumfilm, 80 perc, 2025 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "urania:1545774",
-   "cinemaId": "urania",
-   "rawTitle": "Andy Warhol, az amerikai álom",
-   "title": "Andy Warhol, az amerikai álom",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/andy-warhol-az-amerikai-alom-200402/1545774",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Andy Warhol - americký sen szlovák dokumentumfilm, 104 perc, 2023 szlovák és angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "urania:1545731",
-   "cinemaId": "urania",
-   "rawTitle": "Moulin",
-   "title": "Moulin",
-   "startsAt": "2026-12-06T11:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/moulin-199786/1545731",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Moulin francia történelmi dráma, 130 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:1e02630f-4c4b-4a75-8437-2ad2e7805e63",
-   "cinemaId": "etele",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T11:15:00+01:00",
-   "hall": "11. Terem Galéria",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/1e02630f-4c4b-4a75-8437-2ad2e7805e63",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:ab837592-9c1d-4e99-820c-b48024b0cdee",
-   "cinemaId": "etele",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T11:15:00+01:00",
-   "hall": "1. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ab837592-9c1d-4e99-820c-b48024b0cdee",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34752",
-   "cinemaId": "gobuda",
-   "rawTitle": "Az éhezők viadala: Az aratás hajnala",
-   "title": "Az éhezők viadala: Az aratás hajnala",
-   "startsAt": "2026-12-06T11:15:00+01:00",
-   "hall": "7",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34752",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "etele:f040de0d-4a6b-4e8f-a53c-053696351db2",
-   "cinemaId": "etele",
-   "rawTitle": "Kalapos Macska",
-   "title": "Kalapos Macska",
-   "startsAt": "2026-12-06T11:30:00+01:00",
-   "hall": "16. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/f040de0d-4a6b-4e8f-a53c-053696351db2",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "etele:22b7dcef-2fe6-49d8-85f0-d840e20a88d0",
-   "cinemaId": "etele",
-   "rawTitle": "Az éhezők viadala: Az aratás hajnala",
-   "title": "Az éhezők viadala: Az aratás hajnala",
-   "startsAt": "2026-12-06T11:30:00+01:00",
-   "hall": "4. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/22b7dcef-2fe6-49d8-85f0-d840e20a88d0",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:dd46a132-180a-4e42-ae0a-231781222d4b",
-   "cinemaId": "etele",
-   "rawTitle": "Vérapó 2.",
-   "title": "Vérapó 2.",
-   "startsAt": "2026-12-06T11:30:00+01:00",
-   "hall": "3. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/dd46a132-180a-4e42-ae0a-231781222d4b",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "mom:26151",
-   "cinemaId": "mom",
-   "rawTitle": "Exhibition on Screen: Pissarro, az impresszionizmus atyja",
-   "title": "Exhibition on Screen: Pissarro, az impresszionizmus atyja",
-   "startsAt": "2026-12-06T11:30:00+01:00",
-   "hall": "3",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/26151",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Exhibition sorozat",
-     "huf": 2690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Feliratos (angol hang)",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2690,
-    "label": "Exhibition sorozat",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "etele:aa424738-52a5-4997-909f-4c38058a6cdb",
-   "cinemaId": "etele",
-   "rawTitle": "Kalapos Macska",
-   "title": "Kalapos Macska",
-   "startsAt": "2026-12-06T12:00:00+01:00",
-   "hall": "10. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/aa424738-52a5-4997-909f-4c38058a6cdb",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:16112c16-8f93-4be9-b193-48de3f3b9823",
-   "cinemaId": "etele",
-   "rawTitle": "Én játszom Rockyt",
-   "title": "Én játszom Rockyt",
-   "startsAt": "2026-12-06T12:00:00+01:00",
-   "hall": "7. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/16112c16-8f93-4be9-b193-48de3f3b9823",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34657",
-   "cinemaId": "gobuda",
-   "rawTitle": "A hókirálynő",
-   "title": "A hókirálynő",
-   "startsAt": "2026-12-06T12:00:00+01:00",
-   "hall": "3",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34657",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "etele:bc4d7957-f56f-455a-a197-d732755b4825",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T12:15:00+01:00",
-   "hall": "18. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/bc4d7957-f56f-455a-a197-d732755b4825",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "mom:27310",
-   "cinemaId": "mom",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T12:15:00+01:00",
-   "hall": "5",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27310",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 3170,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3690,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "etele:046d5422-12d6-412e-b587-ac2f4a377425",
-   "cinemaId": "etele",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T12:30:00+01:00",
-   "hall": "17. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/046d5422-12d6-412e-b587-ac2f4a377425",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "etele:409a67c4-262b-42f9-ac4a-055e21950d79",
-   "cinemaId": "etele",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T12:30:00+01:00",
-   "hall": "8. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/409a67c4-262b-42f9-ac4a-055e21950d79",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34649",
-   "cinemaId": "gobuda",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T12:30:00+01:00",
-   "hall": "2",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34649",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "etele:e44d563a-daf6-4d41-b73f-d7ef717aa000",
-   "cinemaId": "etele",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-06T12:45:00+01:00",
-   "hall": "13. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/e44d563a-daf6-4d41-b73f-d7ef717aa000",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "gobuda:34711",
-   "cinemaId": "gobuda",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T12:45:00+01:00",
-   "hall": "6",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34711",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "gobuda:34622",
-   "cinemaId": "gobuda",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T13:00:00+01:00",
-   "hall": "4",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34622",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "gobuda:34734",
-   "cinemaId": "gobuda",
-   "rawTitle": "Kalapos Macska",
-   "title": "Kalapos Macska",
-   "startsAt": "2026-12-06T13:00:00+01:00",
-   "hall": "5",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34734",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "huf": 2290,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 2290,
-    "label": "Matiné",
-    "basis": "show",
-    "note": "only"
-   }
-  },
-  {
-   "id": "mom:27225",
-   "cinemaId": "mom",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T13:00:00+01:00",
-   "hall": "1",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27225",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 3170,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3690,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "urania:1545772",
-   "cinemaId": "urania",
-   "rawTitle": "Az erdő zenéje",
-   "title": "Az erdő zenéje",
-   "startsAt": "2026-12-06T13:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-erdo-zeneje-200115/1545772",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Le chant des forêts francia természetfilm, 93 perc, 2025 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "urania:1545791",
-   "cinemaId": "urania",
-   "rawTitle": "De Gaulle – Az ellenállás hajnala",
-   "title": "De Gaulle – Az ellenállás hajnala",
-   "startsAt": "2026-12-06T13:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/de-gaulle-az-ellenallas-hajnala-198835/1545791",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "La bataille de Gaulle: L'âge de fer francia-belga-amerikai történelmi film, 160 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:04033bed-c1a5-4e69-9d66-1cc23b7666be",
-   "cinemaId": "etele",
-   "rawTitle": "Kalapos Macska",
-   "title": "Kalapos Macska",
-   "startsAt": "2026-12-06T13:15:00+01:00",
-   "hall": "6. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/04033bed-c1a5-4e69-9d66-1cc23b7666be",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:34bb99d9-a0cc-4163-a232-c5b2336372ea",
-   "cinemaId": "etele",
-   "rawTitle": "Az éhezők viadala: Az aratás hajnala",
-   "title": "Az éhezők viadala: Az aratás hajnala",
-   "startsAt": "2026-12-06T13:15:00+01:00",
-   "hall": "19. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/34bb99d9-a0cc-4163-a232-c5b2336372ea",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "etele:c4aa787c-443c-4803-ae20-a496c4f28805",
-   "cinemaId": "etele",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T13:15:00+01:00",
-   "hall": "9. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/c4aa787c-443c-4803-ae20-a496c4f28805",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:13379308-13c7-4faa-9b6d-8b9c8384ce70",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T13:15:00+01:00",
-   "hall": "5. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/13379308-13c7-4faa-9b6d-8b9c8384ce70",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Pixel Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "cirko:48482",
-   "cinemaId": "cirko",
-   "rawTitle": "Argentin történetek",
-   "title": "Argentin történetek",
-   "startsAt": "2026-12-06T13:30:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48482",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Homo Argentum, színes argentin vígjáték, spanyol nyelven, magyar felirattal, Mariano Cohn és Gastón Duprat, 98'"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   }
-  },
-  {
-   "id": "etele:3e4afeda-c10a-40ed-b69b-d69c694e0b9a",
-   "cinemaId": "etele",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-06T13:30:00+01:00",
-   "hall": "12. Terem Galéria",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/3e4afeda-c10a-40ed-b69b-d69c694e0b9a",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:2c374463-952c-4418-a6b1-31318d437148",
-   "cinemaId": "etele",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-06T13:30:00+01:00",
-   "hall": "2. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/2c374463-952c-4418-a6b1-31318d437148",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "mom:27288",
-   "cinemaId": "mom",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T13:30:00+01:00",
-   "hall": "4",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27288",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 3170,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3690,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "urania:1545693",
-   "cinemaId": "urania",
-   "rawTitle": "Behemoth!",
-   "title": "Behemoth!",
-   "startsAt": "2026-12-06T13:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/behemoth--200750/1545693",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Behemoth! amerikai filmdráma, 127 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "cirko:48460",
-   "cinemaId": "cirko",
-   "rawTitle": "Szerelmem, Marokkó",
-   "title": "Szerelmem, Marokkó",
-   "startsAt": "2026-12-06T13:45:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48460",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Calle Málaga , színes marokkói-francia-spanyol-német-belga romantikus dráma, eredeti nyelven, magyar felirattal, Maryam Touzani, 116'"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   }
-  },
-  {
-   "id": "etele:6348f1b8-28a6-4a56-8ba4-310e4ac2160c",
-   "cinemaId": "etele",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T13:45:00+01:00",
-   "hall": "11. Terem Galéria",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/6348f1b8-28a6-4a56-8ba4-310e4ac2160c",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:e01475a6-cd7d-4f96-9230-87ca322eb132",
-   "cinemaId": "etele",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T13:45:00+01:00",
-   "hall": "1. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/e01475a6-cd7d-4f96-9230-87ca322eb132",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:631a4bd2-c895-4c4c-b2b3-061cdeb4cee3",
-   "cinemaId": "etele",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T13:45:00+01:00",
-   "hall": "16. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/631a4bd2-c895-4c4c-b2b3-061cdeb4cee3",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "urania:1545723",
-   "cinemaId": "urania",
-   "rawTitle": "Shaun, a bárány és Moszatvég szörnye",
-   "title": "Shaun, a bárány és Moszatvég szörnye",
-   "startsAt": "2026-12-06T13:45:00+01:00",
-   "hall": "Fábri terem",
-   "lang": null,
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/shaun-a-barany-es-moszatveg-szornye-197465/1545723",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Shaun the Sheep: The Beast of Mossy Bottom angol-francia animációs film, 81 perc, 2026 párbeszédek nélkül"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:ccbd48f0-7d7e-4e86-8660-c0b36394f7d6",
-   "cinemaId": "etele",
-   "rawTitle": "Vérapó 2.",
-   "title": "Vérapó 2.",
-   "startsAt": "2026-12-06T14:00:00+01:00",
-   "hall": "3. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ccbd48f0-7d7e-4e86-8660-c0b36394f7d6",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34665",
-   "cinemaId": "gobuda",
-   "rawTitle": "A hókirálynő",
-   "title": "A hókirálynő",
-   "startsAt": "2026-12-06T14:00:00+01:00",
-   "hall": "3",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34665",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2850,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3380,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3380,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "mom:27248",
-   "cinemaId": "mom",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T14:00:00+01:00",
-   "hall": "2",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27248",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 3170,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3690,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "cirko:48488",
-   "cinemaId": "cirko",
-   "rawTitle": "Párhuzamos történetek",
-   "title": "Párhuzamos történetek",
-   "startsAt": "2026-12-06T14:15:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48488",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Histoires parallèles / Parallel Tales, színes francia-olasz-belga-szaúd-arábiai-amerikai filmdráma, francia nyelven, magyar felirattal, Asghar Farhadi, 139'"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   }
-  },
-  {
-   "id": "etele:6737a0f8-8897-49a9-ba60-bd90c46e21a9",
-   "cinemaId": "etele",
-   "rawTitle": "Kalapos Macska",
-   "title": "Kalapos Macska",
-   "startsAt": "2026-12-06T14:15:00+01:00",
-   "hall": "10. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/6737a0f8-8897-49a9-ba60-bd90c46e21a9",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34754",
-   "cinemaId": "gobuda",
-   "rawTitle": "Az örökség",
-   "title": "Az örökség",
-   "startsAt": "2026-12-06T14:30:00+01:00",
-   "hall": "7",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34754",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2850,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3380,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3380,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "etele:9bf99a62-395a-495c-953a-7db69b487271",
-   "cinemaId": "etele",
-   "rawTitle": "Az éhezők viadala: Az aratás hajnala",
-   "title": "Az éhezők viadala: Az aratás hajnala",
-   "startsAt": "2026-12-06T14:45:00+01:00",
-   "hall": "4. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/9bf99a62-395a-495c-953a-7db69b487271",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:42b97f9e-a813-464f-8f59-a74ec9e7c9e5",
-   "cinemaId": "etele",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T14:45:00+01:00",
-   "hall": "8. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/42b97f9e-a813-464f-8f59-a74ec9e7c9e5",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:fb44044a-f00f-4cba-8517-78c5b32499e4",
-   "cinemaId": "etele",
-   "rawTitle": "Én játszom Rockyt",
-   "title": "Én játszom Rockyt",
-   "startsAt": "2026-12-06T14:45:00+01:00",
-   "hall": "7. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/fb44044a-f00f-4cba-8517-78c5b32499e4",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:4aabf4f8-a40c-4e58-ad8a-6fb0cf348d6a",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T14:45:00+01:00",
-   "hall": "18. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/4aabf4f8-a40c-4e58-ad8a-6fb0cf348d6a",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "gobuda:34645",
-   "cinemaId": "gobuda",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T14:45:00+01:00",
-   "hall": "2",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34645",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2850,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3380,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3380,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "etele:cb2e9062-d179-4e8c-9147-4d418afcd2d6",
-   "cinemaId": "etele",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T15:00:00+01:00",
-   "hall": "17. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/cb2e9062-d179-4e8c-9147-4d418afcd2d6",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "etele:f70768cc-88d1-48b7-a4de-0db57a6aa962",
-   "cinemaId": "etele",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-06T15:00:00+01:00",
-   "hall": "13. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/f70768cc-88d1-48b7-a4de-0db57a6aa962",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "gobuda:34700",
-   "cinemaId": "gobuda",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T15:00:00+01:00",
-   "hall": "6",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34700",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2850,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3380,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3380,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "mom:27320",
-   "cinemaId": "mom",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-06T15:00:00+01:00",
-   "hall": "5",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27320",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 3170,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3690,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "urania:1545760",
-   "cinemaId": "urania",
-   "rawTitle": "Még egyet az útra",
-   "title": "Még egyet az útra",
-   "startsAt": "2026-12-06T15:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/meg-egyet-az-utra-200108/1545760",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Le città di pianura olasz dráma, 100 perc, 2026 olasz nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34721",
-   "cinemaId": "gobuda",
-   "rawTitle": "Vérapó 2",
-   "title": "Vérapó 2",
-   "startsAt": "2026-12-06T15:15:00+01:00",
-   "hall": "5",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34721",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2850,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3380,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3380,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "cirko:48483",
-   "cinemaId": "cirko",
-   "rawTitle": "El Camino - Találd meg az utad",
-   "title": "El Camino - Találd meg az utad",
-   "startsAt": "2026-12-06T15:30:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48483",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   }
-  },
-  {
-   "id": "etele:63b2968b-5112-495a-814e-b0d7419c8e27",
-   "cinemaId": "etele",
-   "rawTitle": "Az örökség",
-   "title": "Az örökség",
-   "startsAt": "2026-12-06T15:30:00+01:00",
-   "hall": "6. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/63b2968b-5112-495a-814e-b0d7419c8e27",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:505b24e5-ebfe-44ef-a6cc-ca1b342afc90",
-   "cinemaId": "etele",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T15:30:00+01:00",
-   "hall": "9. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/505b24e5-ebfe-44ef-a6cc-ca1b342afc90",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34607",
-   "cinemaId": "gobuda",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T15:30:00+01:00",
-   "hall": "4",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34607",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2850,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3380,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3380,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "mom:27235",
-   "cinemaId": "mom",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T15:30:00+01:00",
-   "hall": "1",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27235",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 3170,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3690,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "urania:1545718",
-   "cinemaId": "urania",
-   "rawTitle": "Mommy Blue",
-   "title": "Mommy Blue",
-   "startsAt": "2026-12-06T15:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "SUB-EN",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/mommy-blue-198184/1545718",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Mommy Blue magyar játékfilm, 96 perc, 2026 magyar nyelven, angol felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:9a14e416-cf1a-479f-a0e6-f1525e24da44",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T15:45:00+01:00",
-   "hall": "5. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/9a14e416-cf1a-479f-a0e6-f1525e24da44",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Pixel Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "cirko:48463",
-   "cinemaId": "cirko",
-   "rawTitle": "Rose",
-   "title": "Rose",
-   "startsAt": "2026-12-06T16:00:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48463",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Rose, fekete-fehér osztrák-német kosztümös filmdráma, német nyelven, magyar felirattal, Markus Schleinzer, 94'"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   }
-  },
-  {
-   "id": "etele:dcd3cb8d-11d4-4b83-a7f3-67ed1f3b2312",
-   "cinemaId": "etele",
-   "rawTitle": "Az örökség",
-   "title": "Az örökség",
-   "startsAt": "2026-12-06T16:00:00+01:00",
-   "hall": "16. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/dcd3cb8d-11d4-4b83-a7f3-67ed1f3b2312",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "etele:53b14a2e-efdd-4b50-94c7-8f46f5043239",
-   "cinemaId": "etele",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-06T16:00:00+01:00",
-   "hall": "2. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/53b14a2e-efdd-4b50-94c7-8f46f5043239",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:5a2cb75d-6576-4a03-a7c9-d50dd54687d1",
-   "cinemaId": "etele",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-06T16:00:00+01:00",
-   "hall": "12. Terem Galéria",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/5a2cb75d-6576-4a03-a7c9-d50dd54687d1",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34675",
-   "cinemaId": "gobuda",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-06T16:00:00+01:00",
-   "hall": "3",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34675",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2850,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3380,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3380,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "mom:27301",
-   "cinemaId": "mom",
-   "rawTitle": "Wild Horse Nine - Original language with Hungarian subtitles",
-   "title": "Wild Horse Nine",
-   "startsAt": "2026-12-06T16:00:00+01:00",
-   "hall": "4",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27301",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 3170,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Feliratos (angol hang)",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3690,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "urania:1545803",
-   "cinemaId": "urania",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T16:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/hogyan-tudnek-elni-nelkuled-2--200757/1545803",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés vígjáték, 116 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "urania:1545687",
-   "cinemaId": "urania",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T16:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/karacsonyra-megjovok-200752/1545687",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar családi vígjáték, 90 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:8fa5b485-7119-409a-961a-24375be9d91b",
-   "cinemaId": "etele",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T16:15:00+01:00",
-   "hall": "1. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/8fa5b485-7119-409a-961a-24375be9d91b",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:9d6083b4-0cb2-4ffe-ac07-faaf9111afb7",
-   "cinemaId": "etele",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T16:15:00+01:00",
-   "hall": "11. Terem Galéria",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/9d6083b4-0cb2-4ffe-ac07-faaf9111afb7",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "mom:27265",
-   "cinemaId": "mom",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-06T16:15:00+01:00",
-   "hall": "3",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27265",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 3170,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3690,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "etele:02c8f0cf-5d1a-49e6-9cbb-cd13af1e96d2",
-   "cinemaId": "etele",
-   "rawTitle": "Kalapos Macska",
-   "title": "Kalapos Macska",
-   "startsAt": "2026-12-06T16:30:00+01:00",
-   "hall": "10. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/02c8f0cf-5d1a-49e6-9cbb-cd13af1e96d2",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "etele:311a7286-f593-43c7-b9b6-27465f84c476",
-   "cinemaId": "etele",
-   "rawTitle": "Az éhezők viadala: Az aratás hajnala",
-   "title": "Az éhezők viadala: Az aratás hajnala",
-   "startsAt": "2026-12-06T16:30:00+01:00",
-   "hall": "19. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/311a7286-f593-43c7-b9b6-27465f84c476",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null
-  },
-  {
-   "id": "etele:953cf30a-cd8d-4f2d-9e6e-1e1d891812d8",
-   "cinemaId": "etele",
-   "rawTitle": "Vérapó 2.",
-   "title": "Vérapó 2.",
-   "startsAt": "2026-12-06T16:30:00+01:00",
-   "hall": "3. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/953cf30a-cd8d-4f2d-9e6e-1e1d891812d8",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   }
-  },
-  {
-   "id": "gobuda:34743",
-   "cinemaId": "gobuda",
-   "rawTitle": "Az éhezők viadala: Az aratás hajnala",
-   "title": "Az éhezők viadala: Az aratás hajnala",
-   "startsAt": "2026-12-06T16:30:00+01:00",
-   "hall": "7",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34743",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2850,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3380,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3380,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "gobuda:34632",
-   "cinemaId": "gobuda",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-06T16:45:00+01:00",
-   "hall": "2",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34632",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2850,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3380,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3380,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "mom:27255",
-   "cinemaId": "mom",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-06T16:45:00+01:00",
-   "hall": "2",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27255",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 3170,
-     "feeHuf": 140
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3690,
-     "feeHuf": 140
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3690,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   }
-  },
-  {
-   "id": "cirko:48487",
+   "id": "cirko:2026-12-06-17:00-/filmek/alattunk-dobog/1252/",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-06T17:00:00+01:00",
    "hall": null,
    "lang": null,
    "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48487",
+   "bookingUrl": null,
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -3329,7 +711,7 @@
    "id": "urania:1540594",
    "cinemaId": "urania",
    "rawTitle": "A fekete golyó - Premier előtti vetítés",
-   "title": "A fekete golyó - Premier előtti vetítés",
+   "title": "A fekete golyó",
    "startsAt": "2026-12-06T18:00:00+01:00",
    "hall": "Díszterem",
    "lang": "OV",
@@ -3337,6 +719,9 @@
    "bookingUrl": "https://urania.jegy.hu/program/a-fekete-golyo-premier-elotti-vetites-200011/1540594",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "preview"
+   ],
    "extra": {
     "info": "La bola negra spanyol-francia dráma, 160 perc, 2026 spanyol, angol és olasz nyelven, magyar felirattal"
    },
@@ -3519,7 +904,7 @@
    "id": "cirko:48486",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-06T18:45:00+01:00",
    "hall": null,
    "lang": null,
@@ -3527,6 +912,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48486",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -3876,7 +1264,7 @@
    "id": "cirko:2026-12-06-19:45-/filmek/mindent-lathattok/1263/",
    "cinemaId": "cirko",
    "rawTitle": "Mindent láthattok | PREMIER ELŐTT",
-   "title": "Mindent láthattok | PREMIER ELŐTT",
+   "title": "Mindent láthattok",
    "startsAt": "2026-12-06T19:45:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -3884,6 +1272,9 @@
    "bookingUrl": null,
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "preview"
+   ],
    "extra": {
     "description": "You Can See Everything, színes amerikai film, angol nyelven, magyar felirattal, Nathan Fielder és Lance Oppenheim, 174'"
    },
@@ -5543,7 +2934,7 @@
    "id": "cirko:48451",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-07T15:45:00+01:00",
    "hall": null,
    "lang": null,
@@ -5551,6 +2942,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48451",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -6192,7 +3586,7 @@
    "id": "cirko:48450",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-07T17:30:00+01:00",
    "hall": null,
    "lang": null,
@@ -6200,6 +3594,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48450",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -6910,7 +4307,7 @@
    "id": "cirko:48449",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-07T19:15:00+01:00",
    "hall": null,
    "lang": null,
@@ -6918,6 +4315,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48449",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -7533,7 +4933,7 @@
    "id": "cirko:48448",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-07T21:00:00+01:00",
    "hall": null,
    "lang": null,
@@ -7541,6 +4941,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48448",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -9009,7 +6412,7 @@
    "id": "cirko:48452",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-08T16:15:00+01:00",
    "hall": null,
    "lang": null,
@@ -9017,6 +6420,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48452",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -10427,7 +7833,7 @@
    "id": "cirko:48453",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-08T20:15:00+01:00",
    "hall": null,
    "lang": null,
@@ -10435,6 +7841,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48453",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -11834,7 +9243,7 @@
    "id": "cirko:48454",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-09T15:45:00+01:00",
    "hall": null,
    "lang": null,
@@ -11842,6 +9251,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48454",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -12483,7 +9895,7 @@
    "id": "cirko:48455",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-09T17:30:00+01:00",
    "hall": null,
    "lang": null,
@@ -12491,6 +9903,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48455",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -13200,7 +10615,7 @@
    "id": "cirko:48456",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-09T19:15:00+01:00",
    "hall": null,
    "lang": null,
@@ -13208,6 +10623,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48456",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -13844,7 +11262,7 @@
    "id": "cirko:48457",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog | PREMIER",
-   "title": "Alattunk dobog | PREMIER",
+   "title": "Alattunk dobog",
    "startsAt": "2026-12-09T21:00:00+01:00",
    "hall": null,
    "lang": null,
@@ -13852,6 +11270,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48457",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'"
    },
@@ -14136,7 +11557,7 @@
    "id": "urania:1542339",
    "cinemaId": "urania",
    "rawTitle": "Wicker - A vesszőből font férj - Premier előtti vetítés",
-   "title": "Wicker - A vesszőből font férj - Premier előtti vetítés",
+   "title": "Wicker - A vesszőből font férj",
    "startsAt": "2026-12-11T19:00:00+01:00",
    "hall": "Díszterem",
    "lang": "OV",
@@ -14144,6 +11565,9 @@
    "bookingUrl": "https://urania.jegy.hu/program/wicker-a-vesszobol-font-ferj-premier-elotti-vetites-200601/1542339",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "preview"
+   ],
    "extra": {
     "info": "Wicker brit–amerikai–ausztrál romantikus fantasy, 105 perc, 2026 angol nyelven, magyar felirattal"
    },
@@ -14478,7 +11902,7 @@
    "id": "urania:1537955",
    "cinemaId": "urania",
    "rawTitle": "Dűne - Harmadik rész | Premier előtti vetítés",
-   "title": "Dűne - Harmadik rész | Premier előtti vetítés",
+   "title": "Dűne - Harmadik rész",
    "startsAt": "2026-12-15T19:00:00+01:00",
    "hall": "Díszterem",
    "lang": "OV",
@@ -14486,6 +11910,9 @@
    "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-premier-elotti-vetites-200267/1537955",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "preview"
+   ],
    "extra": {
     "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
    },
@@ -14538,12 +11965,13 @@
    "id": "etele:22fa5bc7-27a7-41fb-8800-66a24eaf6689",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T00:05:00+01:00",
    "hall": "1. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/22fa5bc7-27a7-41fb-8800-66a24eaf6689",
    "soldOut": null,
@@ -14564,12 +11992,13 @@
    "id": "etele:2012f398-9074-4b20-8d82-2c4587a68c15",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T00:05:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/2012f398-9074-4b20-8d82-2c4587a68c15",
    "soldOut": null,
@@ -14616,12 +12045,13 @@
    "id": "etele:bad0b2a0-a181-4650-b3e0-5aa6bed2a4f0",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T09:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/bad0b2a0-a181-4650-b3e0-5aa6bed2a4f0",
    "soldOut": null,
@@ -14668,12 +12098,13 @@
    "id": "etele:4242b186-91bc-4265-93c2-168cfc62ca36",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T11:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/4242b186-91bc-4265-93c2-168cfc62ca36",
    "soldOut": null,
@@ -14790,12 +12221,13 @@
    "id": "etele:20a581f9-8e4d-4905-b55a-f3cf271f76db",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T12:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/20a581f9-8e4d-4905-b55a-f3cf271f76db",
    "soldOut": null,
@@ -14816,12 +12248,13 @@
    "id": "etele:b0dbd080-f19c-4035-bea0-723374638bbc",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T12:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/b0dbd080-f19c-4035-bea0-723374638bbc",
    "soldOut": null,
@@ -14912,12 +12345,13 @@
    "id": "etele:d0ae0aa9-c323-4d52-a5f1-131e4fa22872",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T14:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d0ae0aa9-c323-4d52-a5f1-131e4fa22872",
    "soldOut": null,
@@ -14938,7 +12372,7 @@
    "id": "urania:1537956",
    "cinemaId": "urania",
    "rawTitle": "Dűne - Harmadik rész | Premier előtti vetítés",
-   "title": "Dűne - Harmadik rész | Premier előtti vetítés",
+   "title": "Dűne - Harmadik rész",
    "startsAt": "2026-12-16T14:00:00+01:00",
    "hall": "Fábri terem",
    "lang": "OV",
@@ -14946,6 +12380,9 @@
    "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-premier-elotti-vetites-200268/1537956",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "preview"
+   ],
    "extra": {
     "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
    },
@@ -15055,12 +12492,13 @@
    "id": "etele:87893e0a-9486-4672-a83f-9caa9204dcf6",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T15:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/87893e0a-9486-4672-a83f-9caa9204dcf6",
    "soldOut": null,
@@ -15081,12 +12519,13 @@
    "id": "etele:904da2a0-a407-4ba2-a1bb-2fb67d40a0a8",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T15:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/904da2a0-a407-4ba2-a1bb-2fb67d40a0a8",
    "soldOut": null,
@@ -15214,12 +12653,13 @@
    "id": "etele:56bb9384-770d-491d-8383-26db5eeddca1",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T17:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/56bb9384-770d-491d-8383-26db5eeddca1",
    "soldOut": null,
@@ -15373,12 +12813,13 @@
    "id": "etele:6571365a-ab1d-408e-8081-a0965d02ccc8",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T18:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/6571365a-ab1d-408e-8081-a0965d02ccc8",
    "soldOut": null,
@@ -15399,12 +12840,13 @@
    "id": "etele:c5a192a8-b87b-413c-afd8-25c87132218d",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T18:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/c5a192a8-b87b-413c-afd8-25c87132218d",
    "soldOut": null,
@@ -15554,12 +12996,13 @@
    "id": "etele:6d728375-b129-49d4-b909-edc335b120a8",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T20:15:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/6d728375-b129-49d4-b909-edc335b120a8",
    "soldOut": null,
@@ -15713,12 +13156,13 @@
    "id": "etele:0b20a5a4-3eb1-43c2-b8d7-dea65cb4d893",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T21:45:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/0b20a5a4-3eb1-43c2-b8d7-dea65cb4d893",
    "soldOut": null,
@@ -15739,12 +13183,13 @@
    "id": "etele:449d40b4-e819-476b-9ef2-7541000309e1",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-16T21:45:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/449d40b4-e819-476b-9ef2-7541000309e1",
    "soldOut": null,
@@ -15791,12 +13236,13 @@
    "id": "etele:69ffb007-0d3a-4f33-87a9-a38a87fb8800",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T09:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/69ffb007-0d3a-4f33-87a9-a38a87fb8800",
    "soldOut": null,
@@ -15843,12 +13289,13 @@
    "id": "etele:6ef8b5df-9cc7-41ed-b755-83a8adfcdb46",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T11:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/6ef8b5df-9cc7-41ed-b755-83a8adfcdb46",
    "soldOut": null,
@@ -15965,12 +13412,13 @@
    "id": "etele:9aaac895-3cef-4b65-9ac2-5910a96c5431",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T12:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/9aaac895-3cef-4b65-9ac2-5910a96c5431",
    "soldOut": null,
@@ -15991,12 +13439,13 @@
    "id": "etele:d6cb40a9-23f4-4854-8340-6b570325a111",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T12:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d6cb40a9-23f4-4854-8340-6b570325a111",
    "soldOut": null,
@@ -16087,12 +13536,13 @@
    "id": "etele:48956c4d-0ef0-4b49-8316-6217b04807a4",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T14:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/48956c4d-0ef0-4b49-8316-6217b04807a4",
    "soldOut": null,
@@ -16209,12 +13659,13 @@
    "id": "etele:224d0652-c6e7-407c-9704-ea835f77d255",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T15:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/224d0652-c6e7-407c-9704-ea835f77d255",
    "soldOut": null,
@@ -16235,12 +13686,13 @@
    "id": "etele:d61556f9-c358-4c7c-a090-6123e02db35b",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T15:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d61556f9-c358-4c7c-a090-6123e02db35b",
    "soldOut": null,
@@ -16331,12 +13783,13 @@
    "id": "etele:92020c1e-a6b4-41c1-b9dd-4d619d5373d7",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T17:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/92020c1e-a6b4-41c1-b9dd-4d619d5373d7",
    "soldOut": null,
@@ -16401,12 +13854,13 @@
    "id": "etele:d11153c9-521d-4901-8799-4183ca89488e",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T18:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d11153c9-521d-4901-8799-4183ca89488e",
    "soldOut": null,
@@ -16427,12 +13881,13 @@
    "id": "etele:94ee0560-8a16-412b-a8bc-d02e3297b0b1",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T18:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/94ee0560-8a16-412b-a8bc-d02e3297b0b1",
    "soldOut": null,
@@ -16566,12 +14021,13 @@
    "id": "etele:85858c5d-1138-4e3e-9f5d-dcdf2630a356",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T20:15:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/85858c5d-1138-4e3e-9f5d-dcdf2630a356",
    "soldOut": null,
@@ -16688,12 +14144,13 @@
    "id": "etele:b3fccf61-ebb6-4ef9-a1d4-156487da7e36",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T21:45:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/b3fccf61-ebb6-4ef9-a1d4-156487da7e36",
    "soldOut": null,
@@ -16714,12 +14171,13 @@
    "id": "etele:5a73d0b6-ca15-4dc2-863c-c61459be4e63",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-17T21:45:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/5a73d0b6-ca15-4dc2-863c-c61459be4e63",
    "soldOut": null,
@@ -16766,12 +14224,13 @@
    "id": "etele:9a54d504-86f8-4e86-8d0d-1965669471c0",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T09:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/9a54d504-86f8-4e86-8d0d-1965669471c0",
    "soldOut": null,
@@ -16818,12 +14277,13 @@
    "id": "etele:f5a02f67-2599-4d1e-ac57-c236063dfa08",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T11:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/f5a02f67-2599-4d1e-ac57-c236063dfa08",
    "soldOut": null,
@@ -16940,12 +14400,13 @@
    "id": "etele:366f389f-4dbc-45ae-aa49-cd18ef290b40",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T12:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/366f389f-4dbc-45ae-aa49-cd18ef290b40",
    "soldOut": null,
@@ -16966,12 +14427,13 @@
    "id": "etele:30e5dbd5-f9a9-4377-b0d0-a4aeef0302af",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T12:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/30e5dbd5-f9a9-4377-b0d0-a4aeef0302af",
    "soldOut": null,
@@ -17062,12 +14524,13 @@
    "id": "etele:6d441fab-77bc-400c-9f4f-08bcdd954d49",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T14:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/6d441fab-77bc-400c-9f4f-08bcdd954d49",
    "soldOut": null,
@@ -17184,12 +14647,13 @@
    "id": "etele:52a5112a-4330-4f81-a4ed-4c7fc1db0a5e",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T15:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/52a5112a-4330-4f81-a4ed-4c7fc1db0a5e",
    "soldOut": null,
@@ -17210,12 +14674,13 @@
    "id": "etele:4c5d4b5c-f0bf-428f-902d-e65c8905dbd2",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T15:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/4c5d4b5c-f0bf-428f-902d-e65c8905dbd2",
    "soldOut": null,
@@ -17306,12 +14771,13 @@
    "id": "etele:5baa3494-1fec-4b7b-9a24-1e417e06925a",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T17:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/5baa3494-1fec-4b7b-9a24-1e417e06925a",
    "soldOut": null,
@@ -17428,12 +14894,13 @@
    "id": "etele:e7def118-f5b7-476d-9c2f-a0fda06d042c",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T18:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/e7def118-f5b7-476d-9c2f-a0fda06d042c",
    "soldOut": null,
@@ -17454,12 +14921,13 @@
    "id": "etele:d580714a-1ee8-4402-8d68-afbb983097b2",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T18:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d580714a-1ee8-4402-8d68-afbb983097b2",
    "soldOut": null,
@@ -17572,12 +15040,13 @@
    "id": "etele:ec6436ae-dc08-4395-97fd-3bbc218808da",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T20:15:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ec6436ae-dc08-4395-97fd-3bbc218808da",
    "soldOut": null,
@@ -17694,12 +15163,13 @@
    "id": "etele:8992425a-4a9f-4a6a-b02a-41cfac0b2bce",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T21:45:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/8992425a-4a9f-4a6a-b02a-41cfac0b2bce",
    "soldOut": null,
@@ -17720,12 +15190,13 @@
    "id": "etele:ffc3f510-eb23-4086-8ad0-a3a0588d41ef",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-18T21:45:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ffc3f510-eb23-4086-8ad0-a3a0588d41ef",
    "soldOut": null,
@@ -17772,12 +15243,13 @@
    "id": "etele:ebb2b0f2-244a-46a5-a725-f9cef63ecf73",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T09:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ebb2b0f2-244a-46a5-a725-f9cef63ecf73",
    "soldOut": null,
@@ -17824,12 +15296,13 @@
    "id": "etele:dc4e1d0e-eaf0-4c9a-94e2-ffb2c45092a0",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T11:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/dc4e1d0e-eaf0-4c9a-94e2-ffb2c45092a0",
    "soldOut": null,
@@ -17946,12 +15419,13 @@
    "id": "etele:4bb77f85-c915-4dbf-9b8c-dbddb55cb457",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T12:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/4bb77f85-c915-4dbf-9b8c-dbddb55cb457",
    "soldOut": null,
@@ -17972,12 +15446,13 @@
    "id": "etele:a3129003-124f-4324-bf33-047ab605f6c9",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T12:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/a3129003-124f-4324-bf33-047ab605f6c9",
    "soldOut": null,
@@ -18068,12 +15543,13 @@
    "id": "etele:93c06500-4224-495e-99a2-0a174aed252c",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T14:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/93c06500-4224-495e-99a2-0a174aed252c",
    "soldOut": null,
@@ -18190,12 +15666,13 @@
    "id": "etele:c857a8e3-37a7-4af2-97cd-3a45c77db82c",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T15:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/c857a8e3-37a7-4af2-97cd-3a45c77db82c",
    "soldOut": null,
@@ -18216,12 +15693,13 @@
    "id": "etele:d9d1fe19-7138-460e-a883-cd4f42960527",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T15:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d9d1fe19-7138-460e-a883-cd4f42960527",
    "soldOut": null,
@@ -18312,12 +15790,13 @@
    "id": "etele:88982e55-76c8-4443-b346-1e78f34325df",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T17:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/88982e55-76c8-4443-b346-1e78f34325df",
    "soldOut": null,
@@ -18434,12 +15913,13 @@
    "id": "etele:635b1fe8-e9e1-4b81-952b-d2f99f3b46da",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T18:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/635b1fe8-e9e1-4b81-952b-d2f99f3b46da",
    "soldOut": null,
@@ -18460,12 +15940,13 @@
    "id": "etele:8f385f9d-e4b0-4941-8f26-a1870cf3a663",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T18:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/8f385f9d-e4b0-4941-8f26-a1870cf3a663",
    "soldOut": null,
@@ -18578,12 +16059,13 @@
    "id": "etele:d56ded4c-f33e-4b80-8a68-53ee09b79fb9",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T20:15:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d56ded4c-f33e-4b80-8a68-53ee09b79fb9",
    "soldOut": null,
@@ -18700,12 +16182,13 @@
    "id": "etele:cf59c393-7d8f-40d0-86fb-63e0b1151f9c",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T21:45:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/cf59c393-7d8f-40d0-86fb-63e0b1151f9c",
    "soldOut": null,
@@ -18726,12 +16209,13 @@
    "id": "etele:e2f5822e-d656-459d-8076-16eb94bb96c9",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-19T21:45:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/e2f5822e-d656-459d-8076-16eb94bb96c9",
    "soldOut": null,
@@ -18778,12 +16262,13 @@
    "id": "etele:a448ff51-40c1-40ea-b2c3-0bf3d7c8e724",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T09:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/a448ff51-40c1-40ea-b2c3-0bf3d7c8e724",
    "soldOut": null,
@@ -18830,12 +16315,13 @@
    "id": "etele:1b84f763-8a1b-48ec-a5ee-9d43e4375d65",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T11:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/1b84f763-8a1b-48ec-a5ee-9d43e4375d65",
    "soldOut": null,
@@ -18952,12 +16438,13 @@
    "id": "etele:17161cf1-74b4-4b69-b39e-0b2cb1ffb0e0",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T12:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/17161cf1-74b4-4b69-b39e-0b2cb1ffb0e0",
    "soldOut": null,
@@ -18978,12 +16465,13 @@
    "id": "etele:ef1d84b7-4568-4e8a-bde4-0a9010b4b333",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T12:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ef1d84b7-4568-4e8a-bde4-0a9010b4b333",
    "soldOut": null,
@@ -19074,12 +16562,13 @@
    "id": "etele:a6ac6146-f3b1-4be4-97c4-4093fe8718da",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T14:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/a6ac6146-f3b1-4be4-97c4-4093fe8718da",
    "soldOut": null,
@@ -19196,12 +16685,13 @@
    "id": "etele:2520b307-da46-4197-ad2c-00628f5b884b",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T15:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/2520b307-da46-4197-ad2c-00628f5b884b",
    "soldOut": null,
@@ -19222,12 +16712,13 @@
    "id": "etele:c87252a0-da72-4f91-91ae-7ed67e43b205",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T15:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/c87252a0-da72-4f91-91ae-7ed67e43b205",
    "soldOut": null,
@@ -19339,12 +16830,13 @@
    "id": "etele:a5bb9b78-fdea-4aee-9667-4b370f65bf72",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T17:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/a5bb9b78-fdea-4aee-9667-4b370f65bf72",
    "soldOut": null,
@@ -19461,12 +16953,13 @@
    "id": "etele:16eaf519-1a6d-4d3b-95e9-ea1f9d25f2c7",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T18:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/16eaf519-1a6d-4d3b-95e9-ea1f9d25f2c7",
    "soldOut": null,
@@ -19487,12 +16980,13 @@
    "id": "etele:a11149f3-fe5a-48de-8933-b43fabc6b720",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T18:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/a11149f3-fe5a-48de-8933-b43fabc6b720",
    "soldOut": null,
@@ -19605,12 +17099,13 @@
    "id": "etele:75c20d43-c8e2-42cf-9630-18957910982e",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T20:15:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/75c20d43-c8e2-42cf-9630-18957910982e",
    "soldOut": null,
@@ -19727,12 +17222,13 @@
    "id": "etele:274a36b5-bcbe-45d4-9346-1b3f579fe208",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T21:45:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/274a36b5-bcbe-45d4-9346-1b3f579fe208",
    "soldOut": null,
@@ -19753,12 +17249,13 @@
    "id": "etele:d209698a-866d-4df5-b18a-28735bbf351f",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-20T21:45:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d209698a-866d-4df5-b18a-28735bbf351f",
    "soldOut": null,
@@ -19805,12 +17302,13 @@
    "id": "etele:034516b3-fccf-41f6-b8f6-cef8b5dd7511",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T09:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/034516b3-fccf-41f6-b8f6-cef8b5dd7511",
    "soldOut": null,
@@ -19857,12 +17355,13 @@
    "id": "etele:650a21c0-16b9-45c3-bca7-5066d682e46b",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T11:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/650a21c0-16b9-45c3-bca7-5066d682e46b",
    "soldOut": null,
@@ -19979,12 +17478,13 @@
    "id": "etele:b472f066-4108-45fb-b6f0-edd833ef6c98",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T12:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/b472f066-4108-45fb-b6f0-edd833ef6c98",
    "soldOut": null,
@@ -20005,12 +17505,13 @@
    "id": "etele:c2831c4e-a916-4f98-b918-0802aaac0076",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T12:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/c2831c4e-a916-4f98-b918-0802aaac0076",
    "soldOut": null,
@@ -20101,12 +17602,13 @@
    "id": "etele:0c8eb062-cd1e-4f86-9ce7-29b5ab95478f",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T14:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/0c8eb062-cd1e-4f86-9ce7-29b5ab95478f",
    "soldOut": null,
@@ -20223,12 +17725,13 @@
    "id": "etele:b3fafb2e-e2bd-48b6-800c-c24ee9d346b1",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T15:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/b3fafb2e-e2bd-48b6-800c-c24ee9d346b1",
    "soldOut": null,
@@ -20249,12 +17752,13 @@
    "id": "etele:2f68c693-c481-42eb-9c80-d2b75acf8edf",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T15:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/2f68c693-c481-42eb-9c80-d2b75acf8edf",
    "soldOut": null,
@@ -20345,12 +17849,13 @@
    "id": "etele:f8fd8022-dfa8-4051-9838-f869d1acd4f3",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T17:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/f8fd8022-dfa8-4051-9838-f869d1acd4f3",
    "soldOut": null,
@@ -20467,12 +17972,13 @@
    "id": "etele:659e06e7-e53c-49cd-97c7-5c6c9c17fad9",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T18:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/659e06e7-e53c-49cd-97c7-5c6c9c17fad9",
    "soldOut": null,
@@ -20493,12 +17999,13 @@
    "id": "etele:3d547d01-b894-40a4-815d-79bac2dd9aea",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T18:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/3d547d01-b894-40a4-815d-79bac2dd9aea",
    "soldOut": null,
@@ -20611,12 +18118,13 @@
    "id": "etele:9d569f5a-ea63-49a1-be6b-5ffc44c02316",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T20:15:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/9d569f5a-ea63-49a1-be6b-5ffc44c02316",
    "soldOut": null,
@@ -20733,12 +18241,13 @@
    "id": "etele:4c6ed290-d85b-4911-a313-bbeb5abef17c",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T21:45:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/4c6ed290-d85b-4911-a313-bbeb5abef17c",
    "soldOut": null,
@@ -20759,12 +18268,13 @@
    "id": "etele:628d0043-36b5-4575-8472-3b454e167a2e",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-21T21:45:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/628d0043-36b5-4575-8472-3b454e167a2e",
    "soldOut": null,
@@ -20811,12 +18321,13 @@
    "id": "etele:921b1d5b-879a-4cf2-9539-21ae18b806dc",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T09:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/921b1d5b-879a-4cf2-9539-21ae18b806dc",
    "soldOut": null,
@@ -20863,12 +18374,13 @@
    "id": "etele:1011034e-1b85-4afc-9569-875614ba77a4",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T11:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/1011034e-1b85-4afc-9569-875614ba77a4",
    "soldOut": null,
@@ -20985,12 +18497,13 @@
    "id": "etele:73951def-dacb-4a61-a1f0-a7febd3933f0",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T12:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/73951def-dacb-4a61-a1f0-a7febd3933f0",
    "soldOut": null,
@@ -21011,12 +18524,13 @@
    "id": "etele:0bf5ad88-1f77-4d83-a145-e0c9256c6bb0",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T12:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/0bf5ad88-1f77-4d83-a145-e0c9256c6bb0",
    "soldOut": null,
@@ -21107,12 +18621,13 @@
    "id": "etele:0c9b33c6-4fc5-4fe7-b59b-a2aa358a27d5",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T14:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/0c9b33c6-4fc5-4fe7-b59b-a2aa358a27d5",
    "soldOut": null,
@@ -21229,12 +18744,13 @@
    "id": "etele:df12254c-8e10-4e1e-ba3e-daedb2e9f449",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T15:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/df12254c-8e10-4e1e-ba3e-daedb2e9f449",
    "soldOut": null,
@@ -21255,12 +18771,13 @@
    "id": "etele:7e6231c6-e814-47dc-8416-8bedb8bddcda",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T15:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/7e6231c6-e814-47dc-8416-8bedb8bddcda",
    "soldOut": null,
@@ -21351,12 +18868,13 @@
    "id": "etele:3759fbee-4f93-41cf-a498-388e394dc001",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T17:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/3759fbee-4f93-41cf-a498-388e394dc001",
    "soldOut": null,
@@ -21473,12 +18991,13 @@
    "id": "etele:8daddec8-61fa-43fd-ae94-fb8f9d1f4ab2",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T18:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/8daddec8-61fa-43fd-ae94-fb8f9d1f4ab2",
    "soldOut": null,
@@ -21499,12 +19018,13 @@
    "id": "etele:669eae0f-5718-4c27-94b8-328b2075e621",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T18:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/669eae0f-5718-4c27-94b8-328b2075e621",
    "soldOut": null,
@@ -21617,12 +19137,13 @@
    "id": "etele:25c98ec9-4d2c-4baa-b0c0-b3da4864d01a",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T20:15:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/25c98ec9-4d2c-4baa-b0c0-b3da4864d01a",
    "soldOut": null,
@@ -21739,12 +19260,13 @@
    "id": "etele:fc5934fe-1e44-4952-bd6a-1c02f3919e55",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T21:45:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/fc5934fe-1e44-4952-bd6a-1c02f3919e55",
    "soldOut": null,
@@ -21765,12 +19287,13 @@
    "id": "etele:ae3ee940-cf47-410d-a6ac-580793c43115",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-22T21:45:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ae3ee940-cf47-410d-a6ac-580793c43115",
    "soldOut": null,
@@ -21817,12 +19340,13 @@
    "id": "etele:50366180-95a5-4224-8221-93f65fa7ea6b",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T09:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/50366180-95a5-4224-8221-93f65fa7ea6b",
    "soldOut": null,
@@ -21891,12 +19415,13 @@
    "id": "etele:7b602983-ecf0-4d04-b936-1bfd1080d2e0",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T11:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/7b602983-ecf0-4d04-b936-1bfd1080d2e0",
    "soldOut": null,
@@ -22057,12 +19582,13 @@
    "id": "etele:ad44bdba-1153-480c-b83c-7da5859a463c",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T12:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ad44bdba-1153-480c-b83c-7da5859a463c",
    "soldOut": null,
@@ -22083,12 +19609,13 @@
    "id": "etele:4ce27293-b2d1-4338-83d7-72e347fe2995",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T12:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/4ce27293-b2d1-4338-83d7-72e347fe2995",
    "soldOut": null,
@@ -22179,12 +19706,13 @@
    "id": "etele:3149fc6f-5225-479c-b584-863530b25059",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T14:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/3149fc6f-5225-479c-b584-863530b25059",
    "soldOut": null,
@@ -22301,12 +19829,13 @@
    "id": "etele:c4646251-214d-4e8e-ac5b-ce170848b2da",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T15:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/c4646251-214d-4e8e-ac5b-ce170848b2da",
    "soldOut": null,
@@ -22327,12 +19856,13 @@
    "id": "etele:be4489fc-4bfa-4013-bf6d-a2811fc679be",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T15:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/be4489fc-4bfa-4013-bf6d-a2811fc679be",
    "soldOut": null,
@@ -22423,12 +19953,13 @@
    "id": "etele:ccd39466-dd18-4864-bd7f-9342114b586a",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T17:00:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ccd39466-dd18-4864-bd7f-9342114b586a",
    "soldOut": null,
@@ -22545,12 +20076,13 @@
    "id": "etele:b65b424d-5627-43a8-af8c-409a046c1171",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T18:30:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/b65b424d-5627-43a8-af8c-409a046c1171",
    "soldOut": null,
@@ -22571,12 +20103,13 @@
    "id": "etele:dd5f7c67-a879-443b-9316-b6c242350263",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T18:30:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/dd5f7c67-a879-443b-9316-b6c242350263",
    "soldOut": null,
@@ -22689,12 +20222,13 @@
    "id": "etele:30f8b425-d750-43e6-b78d-78f0c0a1b222",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T20:15:00+01:00",
    "hall": "4. Terem",
    "lang": "OV",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/30f8b425-d750-43e6-b78d-78f0c0a1b222",
    "soldOut": null,
@@ -22811,12 +20345,13 @@
    "id": "etele:faa7cf3a-eb17-44c3-8c58-9394bfbef692",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T21:45:00+01:00",
    "hall": "12. Terem Galéria",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/faa7cf3a-eb17-44c3-8c58-9394bfbef692",
    "soldOut": null,
@@ -22837,12 +20372,13 @@
    "id": "etele:5dd1f21f-6ebc-40eb-ad79-a7538b6d0ce6",
    "cinemaId": "etele",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
+   "title": "Bosszúállók: Doctor Doom ébredése",
    "startsAt": "2026-12-23T21:45:00+01:00",
    "hall": "2. Terem",
    "lang": "DUB",
    "formats": [
-    "2D"
+    "2D",
+    "INFINITY VISION"
    ],
    "bookingUrl": "https://etelecinema.hu/jegyvasarlas/5dd1f21f-6ebc-40eb-ad79-a7538b6d0ce6",
    "soldOut": null,
@@ -22863,7 +20399,7 @@
    "id": "cirko:48372",
    "cinemaId": "cirko",
    "rawTitle": "Szikrázó csók | PREMIER ELŐTT",
-   "title": "Szikrázó csók | PREMIER ELŐTT",
+   "title": "Szikrázó csók",
    "startsAt": "2026-12-24T18:00:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -22871,6 +20407,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48372",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "preview"
+   ],
    "extra": {
     "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus vígjáték, francia nyelven, magyar felirattal, Pierre Salvadori, 110'"
    },
@@ -22885,7 +20424,7 @@
    "id": "cirko:48420",
    "cinemaId": "cirko",
    "rawTitle": "Családi kvíz | PREMIER",
-   "title": "Családi kvíz | PREMIER",
+   "title": "Családi kvíz",
    "startsAt": "2026-12-24T18:15:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -22893,6 +20432,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48420",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "Camembert / Family Quiz, színes francia-belga vígjáték, francia nyelven, magyar felirattal, Matthieu Rumani és Nicolas Slomka, 91'"
    },
@@ -22929,7 +20471,7 @@
    "id": "urania:1548261",
    "cinemaId": "urania",
    "rawTitle": "A tehetséges gyilkos - Premier előtti vetítés",
-   "title": "A tehetséges gyilkos - Premier előtti vetítés",
+   "title": "A tehetséges gyilkos",
    "startsAt": "2026-12-26T17:00:00+01:00",
    "hall": "Díszterem",
    "lang": "OV",
@@ -22937,6 +20479,9 @@
    "bookingUrl": "https://urania.jegy.hu/program/a-tehetseges-gyilkos-premier-elotti-vetites-201032/1548261",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "preview"
+   ],
    "extra": {
     "info": "A Talent For Murder svájci-osztrák-olasz-amerikai-angol életrajzi dráma, thriller, 106 perc, 2027 angol nyelven, magyar felirattal"
    },
@@ -22950,7 +20495,7 @@
    "id": "urania:1543651",
    "cinemaId": "urania",
    "rawTitle": "Fjord - Premier előtti vetítés",
-   "title": "Fjord - Premier előtti vetítés",
+   "title": "Fjord",
    "startsAt": "2026-12-26T19:15:00+01:00",
    "hall": "Díszterem",
    "lang": "OV",
@@ -22958,6 +20503,9 @@
    "bookingUrl": "https://urania.jegy.hu/program/fjord-premier-elotti-vetites-198969/1543651",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "preview"
+   ],
    "extra": {
     "info": "Fjord román dráma, 146 perc, 2026 eredeti nyelven (angol, norvég, román, svéd), magyar felirattal"
    },
@@ -22988,7 +20536,7 @@
    "id": "urania:1543656",
    "cinemaId": "urania",
    "rawTitle": "Apaföld - Premier előtti vetítés",
-   "title": "Apaföld - Premier előtti vetítés",
+   "title": "Apaföld",
    "startsAt": "2026-12-27T17:30:00+01:00",
    "hall": "Díszterem",
    "lang": "OV",
@@ -22996,6 +20544,9 @@
    "bookingUrl": "https://urania.jegy.hu/program/apafold-premier-elotti-vetites-199038/1543656",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "preview"
+   ],
    "extra": {
     "info": "Fatherland fekete-fehér történelmi dráma, 82 perc, 2026 német és angol nyelven, magyar felirattal"
    },
@@ -23031,7 +20582,7 @@
    "id": "cirko:48489",
    "cinemaId": "cirko",
    "rawTitle": "Szikrázó csók | PREMIER",
-   "title": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
    "startsAt": "2026-12-31T12:45:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -23039,6 +20590,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48489",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus vígjáték, francia nyelven, magyar felirattal, Pierre Salvadori, 110'"
    },
@@ -23053,7 +20607,7 @@
    "id": "cirko:48497",
    "cinemaId": "cirko",
    "rawTitle": "Szikrázó csók | PREMIER",
-   "title": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
    "startsAt": "2026-12-31T13:45:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -23061,6 +20615,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48497",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus vígjáték, francia nyelven, magyar felirattal, Pierre Salvadori, 110'"
    },
@@ -23097,7 +20654,7 @@
    "id": "cirko:48498",
    "cinemaId": "cirko",
    "rawTitle": "Szikrázó csók | PREMIER",
-   "title": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
    "startsAt": "2026-12-31T16:00:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -23105,6 +20662,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48498",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus vígjáték, francia nyelven, magyar felirattal, Pierre Salvadori, 110'"
    },
@@ -23141,7 +20701,7 @@
    "id": "cirko:48499",
    "cinemaId": "cirko",
    "rawTitle": "Szikrázó csók | PREMIER",
-   "title": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
    "startsAt": "2026-12-31T18:15:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -23149,6 +20709,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48499",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus vígjáték, francia nyelven, magyar felirattal, Pierre Salvadori, 110'"
    },
@@ -23229,7 +20792,7 @@
    "id": "cirko:48500",
    "cinemaId": "cirko",
    "rawTitle": "Szikrázó csók | PREMIER",
-   "title": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
    "startsAt": "2026-12-31T20:45:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -23237,6 +20800,9 @@
    "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48500",
    "soldOut": null,
    "prices": null,
+   "tags": [
+    "premiere"
+   ],
    "extra": {
     "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus vígjáték, francia nyelven, magyar felirattal, Pierre Salvadori, 110'"
    },
