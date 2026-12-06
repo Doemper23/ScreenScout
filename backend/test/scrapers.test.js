@@ -108,16 +108,18 @@ test('gobuda: end-to-end with stubbed network, uses and fills the detail cache',
     calls.push(url);
     if (url === 'https://gobudamozi.hu/') return file('gobuda-home.html');
     if (/\/jegyrendeles\/\d+$/.test(url)) return order;
+    if (/\/film\//.test(url)) return file('mom-film-dune.html');
     throw new Error(url);
   };
-  const cache = {};
-  const list = await gobuda.scrape({ fetchText, now: NOW, detailCache: cache });
+  const cache = {}, filmCache = {};
+  const list = await gobuda.scrape({ fetchText, now: NOW, detailCache: cache, filmCache });
   assert.equal(list.length, 56);
   assert.equal(list[0].cinemaId, 'gobuda');
   assert.equal(list[0].bookingUrl, 'https://gobudamozi.hu/jegyrendeles/34535');
-  assert.equal(Object.keys(cache).length, 56);
+  assert.equal(Object.keys(cache.gobuda).length, 56, 'order cache is kept per site');
+  assert.ok(list[0].film?.runtimeMin > 0 && /^https:\/\/gobudamozi\.hu\/film\//.test(list[0].film.sourceUrl));
   const before = calls.length;
-  await gobuda.scrape({ fetchText, now: NOW, detailCache: cache });
+  await gobuda.scrape({ fetchText, now: NOW, detailCache: cache, filmCache });
   assert.equal(calls.length, before + 1, 'second run only fetches the listing page');
 });
 

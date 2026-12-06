@@ -1,6 +1,7 @@
 // Cirko-Gejzír – server-rendered PHP page (iso-8859-2). One tab pane per day: <div id="YYYY-MM-DD_n">.
 
-import { StructureChangedError, budapestIso, makeShowtime, stripTags } from './core.js';
+import { StructureChangedError, budapestIso, decodeHtml, makeShowtime, stripTags } from './core.js';
+import { cachedDetail, normAge, parseRuntime } from '../films.js';
 
 export const CINEMA_ID = 'cirko';
 export const BASE = 'https://www.cirkogejzir.hu';
@@ -38,15 +39,56 @@ export function parse(html) {
         lang: langFromDescription(desc),
         formats: [],
         bookingUrl: booking ? BASE + booking[1] : null,
-        extra: { description: desc || null },
+        extra: { description: desc || null, filmPath: link[1] },
       }));
     }
   });
   return out;
 }
 
-export async function scrape({ fetchText, now = new Date() }) {
+/**
+ * Film page (/filmek/<slug>/<id>/): "(The Braid, színes francia… film, eredeti nyelven, magyar felirattal, 2023, 121 perc)",
+ * age icon, "Forgalmazza:", director, IMDb link, still image (og:image is a landscape frame, not a poster).
+ */
+export function parseFilmPage(html) {
+  const head = html.match(/<div class="article__header">([\s\S]*?)<div class="article__content">/)?.[1];
+  if (!head) throw new StructureChangedError('cirko: film page without article__header');
+  const facts = stripTags(head.match(/<p class="text text--normal">\(([\s\S]*?)\)<\/p>/)?.[1] ?? '');
+  const parts = facts.split(',').map((x) => x.trim());
+  const isTitle = parts.length > 1 && !/\bfilm\b|színes|fekete|nyelven|felirat|\d+\s*perc|^\d{4}$/i.test(parts[0]);
+  const years = [...facts.matchAll(/\b(19\d{2}|20\d{2})\b/g)].map((m) => +m[1]);
+  const age = head.match(/icon--age-([a-z0-9]+)/i)?.[1] ?? null;
+  const cell = (name) => {
+    const m = html.match(new RegExp(`${name}:\\s*</div>\\s*<div class="table__cell">([\\s\\S]*?)</div>`));
+    return m ? stripTags(m[1]).trim() || null : null;
+  };
+  return {
+    originalTitle: isTitle ? decodeHtml(parts[0]) : null,
+    year: years.length ? years[years.length - 1] : null,
+    runtimeMin: parseRuntime(facts),
+    ageRating: normAge(age),
+    director: cell('Rendezte'),
+    distributor: stripTags(html.match(/Forgalmazza:([^<]*)</)?.[1] ?? '').trim() || null,
+    imdbId: html.match(/imdb\.com\/title\/(tt\d+)/)?.[1] ?? null,
+    stillUrl: html.match(/<meta property="og:image" content="([^"]+)"/)?.[1] ?? null,
+    genres: [],
+  };
+}
+
+export async function scrape({ fetchText, now = new Date(), filmCache, usedFilmUrls, log = () => {} }) {
   const html = await fetchText(URL_PROGRAM, { encoding: 'iso-8859-2' });
   const nowMs = now.getTime();
-  return parse(html).filter((s) => Date.parse(s.startsAt) >= nowMs);
+  const list = parse(html).filter((s) => Date.parse(s.startsAt) >= nowMs);
+  const info = new Map();
+  for (const s of list) {
+    const url = new URL(s.extra.filmPath, URL_PROGRAM).href;
+    if (!info.has(url)) {
+      let d = null;
+      try { d = { ...(await cachedDetail(url, { fetchText, filmCache, used: usedFilmUrls, now, encoding: 'iso-8859-2', parse: parseFilmPage })), sourceUrl: url }; }
+      catch (e) { log(`cirko: film page skipped (${e.message})`); }
+      info.set(url, d);
+    }
+    if (info.get(url)) s.film = info.get(url);
+  }
+  return list;
 }

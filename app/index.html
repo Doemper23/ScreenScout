@@ -74,6 +74,19 @@ nav.tabs button[aria-current="page"]::before { content: ""; position: absolute; 
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px; margin-bottom: 12px; }
 .filmhead { display: flex; gap: 12px; align-items: flex-start; width: 100%; text-align: left; }
 .poster { flex: none; width: 52px; height: 74px; border-radius: 8px; display: grid; place-items: center; font: 700 22px var(--font-display); color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.35); }
+img.poster { object-fit: cover; background: var(--surface2); }
+img.poster.big { width: 120px; height: auto; aspect-ratio: 2 / 3; }
+.filmtop { display: flex; gap: 12px; align-items: flex-start; }
+.filmtop .grow { min-width: 0; }
+.stillfig { margin: 0 0 4px; flex: none; width: 140px; }
+.stillfig img { width: 100%; border-radius: 8px; display: block; }
+table.facts td:first-child { color: var(--muted); white-space: nowrap; padding-right: 8px; vertical-align: top; }
+.locbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-bottom: 12px; font-size: 13px; }
+.locbar .grow { flex: 1 1 100%; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.locbar form { gap: 6px; flex-wrap: wrap; }
+.locbar input { width: 96px; height: 34px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); padding: 0 10px; font-size: 16px; }
+.locbar .i { width: 16px; height: 16px; }
+@media (max-width: 380px) { .filmtop { flex-direction: column; } }
 .filmhead .t { min-width: 0; flex: 1; }
 .filmhead h3 { font-size: 17px; line-height: 1.2; }
 .meta { color: var(--muted); font-size: 12px; margin-top: 2px; }
@@ -165,7 +178,14 @@ table.pr tr:last-child td { border-bottom: 0; }
 const I18N = {
   hu: {
     program: "Műsor", films: "Filmek", cinemas: "Mozik", watchlist: "Figyelő", profile: "Profil",
-    today: "Ma", filters: "Szűrők", sort: "Rendezés", s_time: "Idő", s_price: "Ár",
+    today: "Ma", filters: "Szűrők", sort: "Rendezés", s_time: "Idő", s_price: "Ár", s_dist: "Távolság",
+    locAsk: "Add meg az irányítószámod, és a legközelebbi vetítéseket mutatjuk.", locPc: "{pc} irányítószám", locGps: "Jelenlegi helyzet (GPS)", airline: "légvonalban",
+    pcPh: "Irányítószám", gpsBtn: "Helyzetem", clearLoc: "Hely törlése", gpsFail: "A helyzet nem érhető el (engedély megtagadva vagy nincs jel). Add meg az irányítószámot.",
+    badPc: "Budapesti irányítószámot adj meg (1xxx).", unknownPc: "Ezt az irányítószámot nem találjuk a budapesti listában.",
+    min: "{n} perc", ageKNs: "KN", ageKN: "Korhatárra való tekintet nélkül", age6: "6 éven aluliak számára nem ajánlott", age12: "12 éven aluliak számára nem ajánlott", age16: "16 éven aluliak számára nem ajánlott", age18: "18 éven aluliak számára nem ajánlott",
+    runtime: "Hossz", ageRating: "Korhatár", distributor: "Forgalmazó", formats: "Formátumok", versions: "Változatok", origTitle: "Eredeti cím", director: "Rendező",
+    factConflict: "Eltérő adat: {v} ({c})", factsSource: "Adatlap forrása: {s} weboldala. Ami nincs feltüntetve, arról a mozik nem közölnek adatot.", factsNone: "A mozik oldalán nem találtunk adatlapot ehhez a filmhez.",
+    posterAlt: "{t} plakátja", stillAlt: "Jelenet a filmből: {t}", stillNote: "Filmkép a mozi oldaláról (plakát nem érhető el).", whereWhen: "Hol és mikor",
     noShows: "Nincs találat erre a napra és szűrésre.", clearFilters: "Szűrők törlése",
     lang: "Nyelv", format: "Formátum", type: "Mozitípus", district: "Kerület", daypart: "Napszak",
     OV: "Eredeti nyelv", DUB: "Magyar szinkron", "SUB-EN": "Angol felirat", HU: "Magyar nyelvű",
@@ -197,12 +217,19 @@ const I18N = {
     priceOnly: "A forrás csak ezt az egy árat nevezi meg.", priceConflict: "Eltérő adat egy másik oldalon: {v} ({src}). Az árlap adata szerepel.", priceUpcoming: "{v} {d}-től",
     priceCinema: "Teljes árú jegy (mozi árlapja)", priceStatusNone: "A mozi oldalán nem találtunk teljes árú jegyárat.", priceChecked: "Forrás",
     priceFrom: "érvényes {d}-től", t_full: "Teljes árú", t_reduced: "Kedvezményes", unknownLang: "nyelv: nincs adat", unknownHall: "terem: nincs adat",
-    matchNote: "A filmek összevonása egyelőre a tisztított cím alapján történik (TMDB még nincs bekötve), ezért ugyanaz a film különböző címváltozatokkal külön szerepelhet.",
+    matchNote: "A filmeket a tisztított magyar cím, az eredeti cím (+ gyártási év) és az IMDb-azonosító alapján vonjuk össze (TMDB még nincs bekötve). Ritkán előfordulhat, hogy ugyanaz a film külön szerepel.",
     cinemasShown: "Mozik:", showing: "Műsoron",
   },
   en: {
     program: "Showtimes", films: "Films", cinemas: "Cinemas", watchlist: "Watchlist", profile: "Profile",
-    today: "Today", filters: "Filters", sort: "Sort", s_time: "Time", s_price: "Price",
+    today: "Today", filters: "Filters", sort: "Sort", s_time: "Time", s_price: "Price", s_dist: "Distance",
+    locAsk: "Enter your postcode to see the nearest screenings.", locPc: "Postcode {pc}", locGps: "Current location (GPS)", airline: "straight-line",
+    pcPh: "Postcode", gpsBtn: "Locate me", clearLoc: "Clear location", gpsFail: "Location unavailable (permission denied or no signal). Enter your postcode instead.",
+    badPc: "Enter a Budapest postcode (1xxx).", unknownPc: "This postcode is not in the Budapest list.",
+    min: "{n} min", ageKNs: "U", ageKN: "Suitable for all ages", age6: "Not recommended under 6", age12: "Not recommended under 12", age16: "Not recommended under 16", age18: "Not recommended under 18",
+    runtime: "Runtime", ageRating: "Age rating", distributor: "Distributor", formats: "Formats", versions: "Versions", origTitle: "Original title", director: "Director",
+    factConflict: "Differs: {v} ({c})", factsSource: "Data sheet from the website of: {s}. Fields not shown are not published by the cinemas.", factsNone: "No data sheet found for this film on the cinemas’ websites.",
+    posterAlt: "Poster of {t}", stillAlt: "Still from {t}", stillNote: "Still image from the cinema’s site (no poster available).", whereWhen: "Where and when",
     noShows: "No screenings for this day and filter.", clearFilters: "Clear filters",
     lang: "Language", format: "Format", type: "Cinema type", district: "District", daypart: "Time of day",
     OV: "Original language", DUB: "Hungarian dub", "SUB-EN": "English subtitles", HU: "Hungarian-language",
@@ -234,7 +261,7 @@ const I18N = {
     priceOnly: "The source names only this one price.", priceConflict: "Another page states a different value: {v} ({src}). The price-list value is shown.", priceUpcoming: "{v} from {d}",
     priceCinema: "Full-price ticket (cinema price list)", priceStatusNone: "No full-price ticket price found on the cinema’s site.", priceChecked: "Source",
     priceFrom: "valid from {d}", t_full: "Full price", t_reduced: "Reduced", unknownLang: "language: no data", unknownHall: "screen: no data",
-    matchNote: "Films are merged by cleaned title for now (TMDB is not connected yet), so the same film under different title variants may appear separately.",
+    matchNote: "Films are merged by cleaned Hungarian title, original title (+ production year) and IMDb id (TMDB is not connected yet). Occasionally the same film may still appear twice.",
     cinemasShown: "Cinemas:", showing: "Now showing",
   },
 };
@@ -259,7 +286,7 @@ const META = {
   bem: { kind: "art", district: "II.", addr: "Margit körút 5., 1027" },
   cirko: { kind: "art", district: "V.", addr: "Balassi Bálint utca 15-17., 1055" },
 };
-let DATA = null, LOAD_ERR = false;
+let DATA = null, LOAD_ERR = false, GEO = null, LOC = null;
 let CINEMAS = [], CIN = {}, SHOWS = [], FILMS = [], FILM = {};
 
 const fold = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ő/g, "o").replace(/ű/g, "u").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
@@ -269,6 +296,13 @@ function ingest(d) {
   CINEMAS = Object.entries(d.cinemas).map(([id, c]) => ({ id, ...c, ...(META[id] || { kind: "art", district: null, addr: null }) }));
   CIN = Object.fromEntries(CINEMAS.map(c => [c.id, c]));
   SHOWS = d.showtimes.map(s => ({ ...s, start: Date.parse(s.startsAt), fmt: s.formats || [] })).filter(s => CIN[s.cinemaId]);
+  const hue = id => [...id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 360, 7);
+  if (d.films) { // schema 2: the scraper merged films and their data sheets
+    FILMS = Object.values(d.films).map(f => ({ ...f, hue: hue(f.id) }));
+    SHOWS.forEach(s => { s.film = s.filmId; });
+    FILM = Object.fromEntries(FILMS.map(f => [f.id, f]));
+    return;
+  }
   const groups = new Map();
   for (const s of SHOWS) {
     const k = fold(s.title) || s.id;
@@ -278,7 +312,7 @@ function ingest(d) {
   FILMS = [...groups.values()].map(g => {
     const title = [...g.names.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
     g.shows.forEach(s => { s.film = g.id; });
-    return { id: g.id, title, hue: [...g.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 360, 7) };
+    return { id: g.id, title, hue: hue(g.id) };
   });
   FILM = Object.fromEntries(FILMS.map(f => [f.id, f]));
 }
@@ -291,7 +325,7 @@ const lowestOf = s => s.price ? s.price.huf : null;
 const DEFAULT = () => ({
   tab: "program", day: 0, sort: "time", lang: "hu", theme: "auto",
   F: { lang: [], fmt: [], type: [], part: [], district: "" },
-  watch: [], user: null, pro: false, clicks: [], q: "",
+  watch: [], user: null, pro: false, clicks: [], q: "", pc: "",
 });
 let S = DEFAULT();
 function load() {
@@ -308,6 +342,32 @@ const fstamp = iso => iso ? new Date(iso).toLocaleString(locale(), { dateStyle: 
 const NOW = () => Date.now();
 const hasData = c => c.status === "ok";
 
+/* ============================== location ==============================
+   Postcode -> OSM postcode-area centre (app/data/geo.json); GPS position stays in memory only.
+   Distances are straight-line (haversine), not travel distance. */
+function setPostcode(pc) {
+  pc = String(pc || "").trim();
+  if (!pc) { S.pc = ""; LOC = null; return "cleared"; }
+  if (!/^1\d{3}$/.test(pc)) return "badPc";
+  const g = GEO && GEO.postcodes[pc];
+  if (!g) return "unknownPc";
+  S.pc = pc; LOC = { lat: g[0], lon: g[1], label: pc, kind: "pc" };
+  return "ok";
+}
+function km(a, b) {
+  const R = 6371, r = x => x * Math.PI / 180, dLat = r(b.lat - a.lat), dLon = r(b.lon - a.lon);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+const distOf = cid => { const g = GEO && GEO.cinemas[cid]; return LOC && g ? km(LOC, g) : null; };
+const fkm = d => d == null ? "" : (d < 10 ? d.toFixed(1).replace(".", S.lang === "hu" ? "," : ".") : Math.round(d)) + " km";
+function locBar() {
+  if (!GEO) return "";
+  return `<div class="locbar"><span class="grow">${LOC ? `${ic("cinemas")} ${t(LOC.kind === "gps" ? "locGps" : "locPc", { pc: esc(LOC.label) })} · <span class="note">${t("airline")}</span>` : t("locAsk")}</span>
+    <form class="row" data-form="pc"><input id="pc" inputmode="numeric" maxlength="4" pattern="1[0-9]{3}" placeholder="${t("pcPh")}" value="${esc(S.pc || "")}" aria-label="${t("pcPh")}"><button class="btn sm" type="submit">OK</button>
+    ${"geolocation" in navigator ? `<button class="btn ghost sm" type="button" data-act="gps">${t("gpsBtn")}</button>` : ""}${LOC ? `<button class="btn ghost sm" type="button" data-act="clearloc" aria-label="${t("clearLoc")}">${ic("x")}</button>` : ""}</form></div>`;
+}
+
 /* ============================== film status ============================== */
 function filmShows(fid) { return SHOWS.filter(s => s.film === fid && s.start >= NOW()).sort((a, b) => a.start - b.start); }
 function filmCount(fid) { return filmShows(fid).length; }
@@ -322,7 +382,10 @@ const ICON = {
   filter: '<path d="M3 5h18M6 12h12M10 19h4"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
 };
 const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
-const posterHtml = f => `<div class="poster" style="background:linear-gradient(160deg,hsl(${f.hue} 55% 38%),hsl(${(f.hue + 40) % 360} 60% 18%))" aria-hidden="true">${esc(f.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map(w => w[0]).join(""))}</div>`;
+const imgUrl = u => /^https:\/\//.test(u || "") ? u : null;
+const posterHtml = f => imgUrl(f.posterUrl || f.stillUrl)
+  ? `<img class="poster ${f.posterUrl ? "" : "still"}" src="${esc(imgUrl(f.posterUrl || f.stillUrl))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'poster'}))">`
+  : `<div class="poster" style=""background:linear-gradient(160deg,hsl(${f.hue} 55% 38%),hsl(${(f.hue + 40) % 360} 60% 18%))" aria-hidden="true">${esc(f.title.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map(w => w[0]).join(""))}</div>`;
 
 /* ============================== filters ============================== */
 const BASE_FMTS = ["2D", "3D", "IMAX", "Atmos", "ScreenX", "4DX", "VIP", "35mm"];
@@ -378,20 +441,21 @@ function viewProgram() {
   const priceKey = arr => { const v = arr.map(lowestOf).filter(x => x != null); return v.length ? Math.min(...v) : Infinity; };
   const films = [...byFilm.entries()].map(([fid, m]) => {
     const cins = [...m.entries()].map(([cid, arr]) => [cid, arr.sort((a, b) => a.start - b.start)]);
-    cins.sort((a, b) => S.sort === "price" ? priceKey(a[1]) - priceKey(b[1]) : a[1][0].start - b[1][0].start);
+    const dk = cid => distOf(cid) ?? Infinity;
+    cins.sort((a, b) => S.sort === "price" ? priceKey(a[1]) - priceKey(b[1]) : S.sort === "dist" && LOC ? dk(a[0]) - dk(b[0]) || a[1][0].start - b[1][0].start : a[1][0].start - b[1][0].start);
     const all = [...m.values()].flat();
-    return { fid, cins, k: S.sort === "price" ? priceKey(all) : Math.min(...all.map(s => s.start)) };
+    return { fid, cins, k: S.sort === "price" ? priceKey(all) : S.sort === "dist" && LOC ? Math.min(...cins.map(c => dk(c[0]))) * 1e13 + Math.min(...all.map(s => s.start)) : Math.min(...all.map(s => s.start)) };
   }).sort((a, b) => a.k - b.k);
   const seg = `<div class="sortrow"><span>${dayShows.length} ${S.lang === "hu" ? "vetítés" : "screenings"} · ${films.length} ${S.lang === "hu" ? "film" : "films"}</span>
-    <div class="seg" role="group" aria-label="${t("sort")}">${["time", "price"].map(k => `<button data-act="sort" data-v="${k}" aria-pressed="${S.sort === k}">${t("s_" + k)}</button>`).join("")}</div></div>`;
+    <div class="seg" role="group" aria-label="${t("sort")}">${["time", "price", ...(LOC ? ["dist"] : [])].map(k => `<button data-act="sort" data-v="${k}" aria-pressed="${S.sort === k}">${t("s_" + k)}</button>`).join("")}</div></div>`;
   let body = films.map(({ fid, cins }) => {
     const f = FILM[fid];
     return `<article class="card"><button class="filmhead" data-act="film" data-v="${esc(fid)}">${posterHtml(f)}<div class="t"><h3>${esc(f.title)}</h3><div class="meta">${t("showsNext", { n: filmCount(fid) })}</div></div></button>
-      ${cins.map(([cid, arr]) => `<div class="cin"><div class="cinhead"><button data-act="cinema" data-v="${cid}">${esc(CIN[cid].name)}</button><span>${CIN[cid].district || ""}</span></div>
+      ${cins.map(([cid, arr]) => `<div class="cin"><div class="cinhead"><button data-act="cinema" data-v="${cid}">${esc(CIN[cid].name)}</button><span>${LOC && distOf(cid) != null ? fkm(distOf(cid)) : CIN[cid].district || ""}</span></div>
         <div class="times">${arr.map(showChip).join("")}</div></div>`).join("")}</article>`;
   }).join("");
   if (!films.length) body = `<div class="empty">${t("noShows")}<br><br>${fCount() ? `<button class="btn ghost sm" data-act="clearf">${t("clearFilters")}</button>` : ""}</div>`;
-  return coverageBanner() + dayStrip() + quickChips() + seg + body + `<p class="note">${t("matchNote")}</p>`;
+  return coverageBanner() + locBar() + dayStrip() + quickChips() + seg + body + `<p class="note">${t("matchNote")}</p>`;
 }
 function showTags(s) { return [...s.fmt.filter(f => f !== "2D"), s.lang === "HU" || !s.lang ? "" : s.lang === "DUB" ? "HUN" : s.lang].filter(Boolean).join(" · ") || (s.fmt.includes("2D") ? "2D" : ""); }
 function showChip(s) {
@@ -403,8 +467,8 @@ function viewFilms() {
   const q = fold(S.q);
   const items = FILMS.map(f => ({ f, n: filmCount(f.id) })).filter(({ f, n }) => n > 0 && (!q || fold(f.title).includes(q)));
   items.sort((a, b) => b.n - a.n || a.f.title.localeCompare(b.f.title));
-  return `<div class="searchbox">${ic("search")}<input id="q" type="search" placeholder="${t("searchPh")}" value="${esc(S.q)}" autocomplete="off"></div>
-    ${items.map(({ f, n }) => `<article class="card"><button class="filmhead" data-act="film" data-v="${esc(f.id)}">${posterHtml(f)}<div class="t"><h3>${esc(f.title)}</h3><span class="badge b-now">${t("showing")} · ${t("nShows", { n })}</span></div></button></article>`).join("") || `<div class="empty">${t("noShows")}</div>`}
+  return locBar() + `<div class="searchbox">${ic("search")}<input id="q" type="search" placeholder="${t("searchPh")}" value="${esc(S.q)}" autocomplete="off"></div>
+    ${items.map(({ f, n }) => `<article class="card"><button class="filmhead" data-act="film" data-v="${esc(f.id)}">${posterHtml(f)}<div class="t"><h3>${esc(f.title)}</h3><div class="meta">${esc(factLine(f))}</div><span class="badge b-now">${t("showing")} · ${t("nShows", { n })}</span></div></button></article>`).join("") || `<div class="empty">${t("noShows")}</div>`}
     <p class="note">${t("matchNote")}</p>`;
 }
 function statusPill(c) {
@@ -412,7 +476,7 @@ function statusPill(c) {
 }
 function viewCinemas() {
   if (LOAD_ERR) return `<p class="demo err">${t("loadFail")}</p>`;
-  const grp = kind => `<div class="h2">${t(kind)}</div><div class="card" style="padding:4px 14px">${CINEMAS.filter(c => c.kind === kind).map(c => `<button class="listitem" data-act="cinema" data-v="${c.id}"><div class="grow"><b>${esc(c.name)}</b><div class="meta">${c.district ? c.district + (S.lang === "hu" ? " kerület" : " district") : t("noData")}</div></div>${statusPill(c)}</button>`).join("")}</div>`;
+  const grp = kind => `<div class="h2">${t(kind)}</div><div class="card" style="padding:4px 14px">${CINEMAS.filter(c => c.kind === kind).map(c => `<button class="listitem" data-act="cinema" data-v="${c.id}"><div class="grow"><b>${esc(c.name)}</b><div class="meta">${c.district ? c.district + (S.lang === "hu" ? " kerület" : " district") : t("noData")}${distOf(c.id) != null ? " · " + fkm(distOf(c.id)) : ""}</div></div>${statusPill(c)}</button>`).join("")}</div>`;
   return coverageBanner() + grp("multiplex") + grp("art");
 }
 function viewWatch() {
@@ -485,12 +549,44 @@ function sheetShow(id) {
     <div style="display:grid;gap:8px;margin-top:12px"><button class="btn full" data-act="buy" data-v="${esc(s.id)}">${t("buy")}</button><button class="btn ghost" data-act="copyurl" data-v="${esc(s.id)}">${t("copyUrl")}</button></div>` : ""}`,
   };
 }
+const AGE = { KN: "ageKN", "6": "age6", "12": "age12", "16": "age16", "18": "age18" };
+function factLine(f) {
+  return [f.runtimeMin ? t("min", { n: f.runtimeMin }) : "", f.ageRating ? (f.ageRating === "KN" ? t("ageKNs") : f.ageRating + "+") : "", f.year || ""].filter(Boolean).join(" · ");
+}
+const langName = l => l ? t(l) : t("unknownLang");
+function filmFacts(f, shows) {
+  const nd = `<span class="nodata">${t("noData")}</span>`, row = (k, v) => `<tr><td>${k}</td><td>${v}</td></tr>`;
+  const src = field => f.sources && f.sources[field] && CIN[f.sources[field]] ? ` <span class="note">(${esc(CIN[f.sources[field]].name)})</span>` : "";
+  const conf = field => (f.conflicts && f.conflicts[field] || []).map(x => `<div class="note">${t("factConflict", { v: esc(field === "runtimeMin" ? t("min", { n: x.value }) : x.value), c: esc(CIN[x.cinemaId] ? CIN[x.cinemaId].name : x.cinemaId) })}</div>`).join("");
+  const fmtSet = [...new Set(shows.flatMap(s => s.fmt))];
+  const langSet = [...new Set(shows.map(s => s.lang))];
+  return `<table class="pr facts">
+    ${row(t("runtime"), (f.runtimeMin ? t("min", { n: f.runtimeMin }) + src("runtimeMin") : nd) + conf("runtimeMin"))}
+    ${row(t("ageRating"), (f.ageRating ? esc(t(AGE[f.ageRating])) + src("ageRating") : nd) + conf("ageRating"))}
+    ${row(t("distributor"), (f.distributor ? esc(f.distributor) + src("distributor") : nd) + conf("distributor"))}
+    ${row(t("formats"), fmtSet.length ? esc(fmtSet.join(" · ")) : nd)}
+    ${row(t("versions"), langSet.length ? esc(langSet.map(langName).join(" · ")) : nd)}
+    ${f.originalTitle ? row(t("origTitle"), esc(f.originalTitle) + (f.year ? ` (${f.year})` : "")) : ""}
+    ${f.director ? row(t("director"), esc(f.director)) : ""}
+  </table>`;
+}
 function sheetFilm(id) {
-  const f = FILM[id], w = S.watch.includes(id), next = filmShows(id).slice(0, 12);
+  const f = FILM[id], w = S.watch.includes(id), shows = filmShows(id);
+  const byCin = new Map();
+  for (const s of shows) { if (!byCin.has(s.cinemaId)) byCin.set(s.cinemaId, []); byCin.get(s.cinemaId).push(s); }
+  const cins = [...byCin.entries()].sort((a, b) => LOC ? (distOf(a[0]) ?? Infinity) - (distOf(b[0]) ?? Infinity) || a[1][0].start - b[1][0].start : a[1][0].start - b[1][0].start);
+  const big = imgUrl(f.posterUrl) ? `<img class="poster big" src="${esc(f.posterUrl)}" alt="${esc(t("posterAlt", { t: f.title }))}" referrerpolicy="no-referrer">`
+    : imgUrl(f.stillUrl) ? `<figure class="stillfig"><img src="${esc(f.stillUrl)}" alt="${esc(t("stillAlt", { t: f.title }))}" referrerpolicy="no-referrer"><figcaption class="note">${t("stillNote")}</figcaption></figure>` : "";
+  const chip = s => { const p = fullOf(s); return `<button class="st" data-act="show" data-v="${esc(s.id)}"><b>${hhmm(s.start)}</b><small>${fdate(s.start)}</small><small>${esc(showTags(s) || langName(s.lang))}</small><span class="p">${p ? huf(p.huf) : `<span class="nodata">${t("noData")}</span>`}</span></button>`; };
+  const srcCins = [...new Set(Object.values(f.sources || {}))].map(c => CIN[c] ? CIN[c].name : c);
   return {
-    title: esc(f.title), html: `<div class="filmhead">${posterHtml(f)}<div class="t"><div class="meta">${t("showsNext", { n: filmCount(id) })}</div></div></div>
+    title: esc(f.title), html: `<div class="filmtop">${big}<div class="grow">${filmFacts(f, shows)}</div></div>
+    ${srcCins.length ? `<p class="note">${t("factsSource", { s: esc(srcCins.join(", ")) })}</p>` : `<p class="note">${t("factsNone")}</p>`}
     <div class="row" style="margin-block:12px"><button class="btn grow" data-act="togwatch" data-v="${esc(id)}">${w ? t("watching") + " ✓" : t("addWatch")}</button></div>
-    <div class="h2">${t("nextShows")}</div>${next.length ? `<div class="times">${next.map(s => { const f2 = fullOf(s); return `<button class="st" data-act="show" data-v="${esc(s.id)}"><b>${hhmm(s.start)}</b><small>${fdate(s.start)}</small><small>${esc(CIN[s.cinemaId].name)}</small><span class="p">${f2 ? huf(f2.huf) : `<span class="nodata">${t("noData")}</span>`}</span></button>`; }).join("")}</div>` : `<p class="note">${t("noShowsFilm")}</p>`}`,
+    ${locBar()}
+    <div class="h2">${t("whereWhen")}</div>
+    ${cins.length ? cins.map(([cid, arr]) => `<div class="cin"><div class="cinhead"><button data-act="cinema" data-v="${cid}">${esc(CIN[cid].name)}</button><span>${distOf(cid) != null ? fkm(distOf(cid)) : CIN[cid].district || ""}</span></div>
+      <div class="times">${arr.slice(0, 16).map(chip).join("")}${arr.length > 16 ? `<span class="note">+${arr.length - 16}</span>` : ""}</div></div>`).join("") : `<p class="note">${t("noShowsFilm")}</p>`}`,
   };
 }
 function cinemaPrice(c) {
@@ -537,6 +633,12 @@ const A = {
   filters() { openSheet("filters"); },
   film(v) { openSheet("film", v); }, cinema(v) { openSheet("cinema", v); }, show(v) { openSheet("show", v); },
   sheetclose() { closeSheet(true); }, sheetback() { closeSheet(); },
+  gps() {
+    if (!("geolocation" in navigator)) return;
+    navigator.geolocation.getCurrentPosition(p => { LOC = { lat: p.coords.latitude, lon: p.coords.longitude, label: "GPS", kind: "gps" }; S.sort = "dist"; render(); },
+      () => toast(t("gpsBtn"), t("gpsFail")), { maximumAge: 300000, timeout: 15000 });
+  },
+  clearloc() { S.pc = ""; LOC = null; if (S.sort === "dist") S.sort = "time"; },
   togwatch(v) { if (S.watch.includes(v)) S.watch = S.watch.filter(x => x !== v); else { if (!S.pro && S.watch.length >= FREE_LIMIT) { openSheet("paywall"); return; } S.watch.push(v); } },
   gopro() { S.pro = true; closeSheet(true); toast("Pro", S.lang === "hu" ? "Pro aktiválva (demó)." : "Pro activated (demo)."); },
   pro() { S.pro = !S.pro; },
@@ -555,6 +657,14 @@ document.addEventListener("click", e => {
   fn(el.dataset.v, el); save(); render();
 });
 document.addEventListener("input", e => { if (e.target.id === "q") { S.q = e.target.value; const pos = e.target.selectionStart; render(); const q = document.getElementById("q"); q.focus(); q.setSelectionRange(pos, pos); } });
+document.addEventListener("submit", e => {
+  if (e.target.dataset.form !== "pc") return;
+  e.preventDefault();
+  const r = setPostcode(document.getElementById("pc").value);
+  if (r === "ok") S.sort = "dist"; else if (r !== "cleared") toast(t("pcPh"), t(r));
+  if (stack.length) stack[stack.length - 1].keep = true;
+  save(); render();
+});
 document.addEventListener("change", e => { if (e.target.id === "fd") { S.F.district = e.target.value; stack[stack.length - 1].keep = true; save(); render(); } });
 document.addEventListener("keydown", e => { if (e.key === "Escape" && stack.length) { closeSheet(); } });
 
@@ -574,6 +684,7 @@ async function init() {
     if (!r.ok) throw new Error("HTTP " + r.status);
     ingest(await r.json());
   } catch (e) { LOAD_ERR = true; }
+  try { const g = await fetch("data/geo.json", { cache: "no-cache" }); if (g.ok) { GEO = await g.json(); if (S.pc) setPostcode(S.pc); } } catch (e) { GEO = null; }
   S.watch = S.watch.filter(id => FILM[id]); // drop ids from a previous data set
   render();
 }

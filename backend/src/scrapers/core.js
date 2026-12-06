@@ -72,7 +72,7 @@ const LANGS = new Set(['OV', 'DUB', 'SUB-EN', 'HU']);
  */
 export function makeShowtime({
   cinemaId, sourceId, rawTitle, startsAt, hall = null, lang = null, formats = [],
-  bookingUrl = null, soldOut = null, prices = null, extra = null,
+  bookingUrl = null, soldOut = null, prices = null, extra = null, film = null,
 }) {
   if (!cinemaId || !sourceId || !rawTitle || !startsAt) throw new Error('showtime: missing required field');
   if (lang != null && !LANGS.has(lang)) throw new Error(`showtime: bad lang ${lang}`);
@@ -92,6 +92,7 @@ export function makeShowtime({
     prices,
     ...(parsed.tags.length ? { tags: parsed.tags } : {}),
     ...(extra ? { extra } : {}),
+    ...(film ? { film } : {}),
   };
 }
 

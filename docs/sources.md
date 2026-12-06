@@ -90,10 +90,33 @@ A scraper minden futáskor újra beolvassa a mozik árlap- és GYIK-oldalát (`b
 Nem ár-adat, ezért nem használom: az ETELE akciós oldalai (Csütörtöki felező, Black Friday), az Uránia csoportos és sorozat-kedvezményei.
 Cinema City és a Budapest Film mozijai: nincs scraper, így ár sincs.
 
+## Film-adatlap (plakát, hossz, korhatár, forgalmazó)
+
+Az adatlap a mozik saját oldaláról jön (`backend/src/films.js` + adapterek), TMDB nélkül. Mezőnként tároljuk, melyik mozi adta; ha két mozi eltér, mindkét érték megmarad (`conflicts`), nem átlagolunk.
+
+| Mozi | Forrás | Plakát | Hossz | Korhatár | Forgalmazó | Egyéb |
+|---|---|---|---|---|---|---|
+| ETELE | a vetítés-feed `movie` objektuma (nincs külön kérés) | igen (`poster_url`) | igen | igen | **nem közli** | angol cím, rendező, magyar bemutató dátuma (nem gyártási év) |
+| GOBUDA, MOM | `/film/<slug>` filmoldal (filmenként 1 kérés, 3 napos cache) | igen (540×800) | igen | igen (szöveg) | **nem közli** | eredeti cím + év, rendező |
+| Uránia | a már lekért `/film/<slug>` oldal | **nem**: csak fekvő filmkép | igen | igen (ikon) | igen | eredeti cím, rendező |
+| Cirko-Gejzír | `/filmek/<slug>/<id>/` (filmenként 1 kérés, 3 napos cache) | **nem**: csak fekvő filmkép | igen | igen (ikon) | igen | eredeti cím, év, IMDb-azonosító |
+
+- A filmképet (still) az app külön jelöli, nem nevezi plakátnak.
+- A képeket a mozik szerveréről töltjük be (nem másoljuk), `referrerpolicy="no-referrer"`-rel. [Feltételezés] A plakátok a forgalmazók promóciós anyagai; nyilvános indulás előtt ezt jogilag is érdemes tisztázni.
+- Film-összevonás: azonos tisztított magyar cím, azonos eredeti/angol cím (ha a gyártási évek ismertek, legfeljebb 1 év eltéréssel), vagy azonos IMDb-azonosító.
+
+## Helyadat (irányítószám, GPS)
+
+- `app/data/geo.json`, egyszer generálva: `node backend/scripts/build-geo.js <GeoNames HU.txt>`.
+- Irányítószám-lista: GeoNames (CC BY 4.0). A GeoNames koordinátái Budapestre használhatatlanok (mind a 161 kód ugyanarra a városközponti pontra mutat), ezért a koordináta az OpenStreetMap irányítószám-körzetének középpontja (Nominatim, © OpenStreetMap közreműködői, ODbL 1.0). 161/161 kód megvan (2026-12-06).
+- Mozik koordinátái: OSM-objektum név alapján, kerület-ellenőrzéssel. 11/14 találat; a három Cinema City-t az OSM-keresés nem adta vissza (adatuk úgysincs).
+- A Kino Cafe OSM-pontja a Ditrói Mór utca 1. sarkán van, az app címe Szent István körút 16.: saroképület, a távolságot érdemben nem befolyásolja [Valószínű].
+- A távolság **légvonalbeli**, nem útvonal. Az irányítószám és a GPS-pozíció a böngészőben marad; az irányítószám a helyi tárolóba mentődik, a GPS-pozíció nem.
+
 ## Amit nem tudtam megerősíteni
 
 - Az ETELE `IV 2D`/`IV 3D` formátum jelentése.
 - Az ETELE foglalási deep link élő működése (a robots.txt miatt nem kértem le).
 - Az Uránia `/hazirend` tartalma; hogy az ETELE többi „Premium” székes termének (13, 16–19) mi az ára.
 - Az Uránia teljes ára: `/jegyek` 3 100 Ft, GYIK 2 800 Ft; nem tudom, melyik frissebb.
-- Mozik koordinátái (távolság-rendezés ezért ki van véve az appból).
+- Forgalmazó az ETELE és a Pannónia-mozik (GOBUDA, MOM) filmjeinél: az oldalaik nem közlik; ahol csak ők vetítik a filmet, „nincs adat”.

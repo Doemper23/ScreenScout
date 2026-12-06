@@ -2,6 +2,7 @@
 // (the same endpoint the public website uses). One request returns every screening, past ones included.
 
 import { StructureChangedError, budapestIso, budapestDate, makeShowtime } from './core.js';
+import { normAge, parseRuntime } from '../films.js';
 
 export const CINEMA_ID = 'etele';
 export const SCREENINGS_URL = 'https://api.etelecinema.hu/api/v1/screenings';
@@ -31,6 +32,18 @@ export function parse(json, { now = new Date() } = {}) {
     if (!movie || typeof screenings !== 'object') throw new StructureChangedError('etele: entry without movie/screenings');
     const tr = movie.translations?.find((t) => t.locale === 'hu') ?? movie.translations?.[0];
     if (!tr?.title) throw new StructureChangedError('etele: movie without title');
+    const en = movie.translations?.find((t) => t.locale === 'en');
+    // premier_date is the Hungarian release date, not the production year, so it is not used as `year`.
+    const film = {
+      titleEn: en?.title ?? null,
+      runtimeMin: parseRuntime(movie.duration),
+      ageRating: normAge(tr.rating_value ?? tr.rating_description),
+      ageText: tr.rating_description ?? null,
+      director: movie.director || null,
+      posterUrl: movie.poster_url || null,
+      genres: (tr.genres ?? '').split(',').map((g) => g.trim()).filter(Boolean),
+      releaseHu: movie.premier_date ?? null,
+    };
     for (const [day, times] of Object.entries(screenings)) {
       if (day < today) continue;
       for (const byId of Object.values(times)) {
@@ -48,6 +61,7 @@ export function parse(json, { now = new Date() } = {}) {
             formats: formats(s.print_type ?? ''),
             // Route taken from the site's own router table (jegyvasarlas/:screening); not fetched (robots.txt disallows /jegyvasarlas/ for crawlers).
             bookingUrl: `https://etelecinema.hu/jegyvasarlas/${s.id}`,
+            film,
             extra: { screenFeature: s.screen?.feature ?? null, printType: s.print_type ?? null, originalLanguage: s.language ?? null, subtitles: s.subtitles ?? null },
           }));
         }

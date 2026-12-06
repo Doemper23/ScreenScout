@@ -5,6 +5,7 @@
 //                          each linked to a urania.jegy.hu booking page.
 
 import { StructureChangedError, addDays, budapestDate, budapestIso, decodeHtml, makeShowtime, stripTags } from './core.js';
+import { normAge, parseRuntime } from '../films.js';
 
 export const CINEMA_ID = 'urania';
 export const BASE = 'https://urania-nf.hu';
@@ -23,12 +24,36 @@ function langFromInfo(info) {
   return null;
 }
 
+/** Data sheet from the same page: original title, "genre, 114 perc, 2026", age icon, director, distributor, still image. */
+export function parseFilmInfo(html, path = null) {
+  const box = html.match(/<div class='film_fontos_infok'>([\s\S]*?)<\/div>/)?.[1] ?? '';
+  const orig = stripTags(box.match(/<b>([\s\S]*?)<\/b>/)?.[1] ?? '') || null;
+  const lines = box.split(/<br\s*\/?>/).map((l) => stripTags(l));
+  const facts = lines.find((l) => /\d+\s*perc/.test(l)) ?? '';
+  const years = [...facts.matchAll(/\b(19\d{2}|20\d{2})\b/g)].map((m) => +m[1]);
+  const field = (name) => { const m = html.match(new RegExp(`${name}:</strong>\\s*([^<]+)`)); return m ? decodeHtml(m[1]).trim() || null : null; };
+  const still = html.match(/<meta property='og:image' content='([^']+)'/)?.[1]?.replace('urania-nf.hu//', 'urania-nf.hu/') ?? null;
+  const age = html.match(/class='film_ikon_c' src='\/images\/icons\/kor_([a-z0-9]+)_c\.png'/i)?.[1] ?? null;
+  return {
+    originalTitle: orig,
+    year: years.length ? years[years.length - 1] : null,
+    runtimeMin: parseRuntime(facts),
+    ageRating: normAge(age),
+    director: field('Rendező'),
+    distributor: field('Forgalmazó'),
+    stillUrl: still,
+    genres: [],
+    sourceUrl: path ? BASE + path : null,
+  };
+}
+
 export function parseFilm(html, { today, path }) {
   if (!/class='film_box'/.test(html)) throw new StructureChangedError(`urania: ${path} has no film_box`);
   const rawTitle = stripTags(html.match(/<h1 class='film_cim'>([\s\S]*?)<\/h1>/)?.[1] ?? '');
   if (!rawTitle) throw new StructureChangedError(`urania: ${path} has no film_cim`);
   const info = stripTags(html.match(/<div class='film_fontos_infok'>([\s\S]*?)<\/div>/)?.[1] ?? '');
   const lang = langFromInfo(info);
+  const film = parseFilmInfo(html, path);
   const out = [];
   for (const li of html.split("<li class='vetites'>").slice(1)) {
     const a = li.match(/<a target='_blank' href='([^']+)'>\s*<span class='date_terem'>([^<]+)<\/span>/);
@@ -45,6 +70,7 @@ export function parseFilm(html, { today, path }) {
       cinemaId: CINEMA_ID, sourceId, rawTitle, startsAt: budapestIso(date, m[1].padStart(5, '0')),
       hall: m[2].trim(), lang, formats: [], bookingUrl: a[1].replace('jegy.hu//', 'jegy.hu/'),
       extra: { info },
+      film,
     }));
   }
   return out;

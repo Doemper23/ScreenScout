@@ -22,8 +22,8 @@ Ez a repó a brief első, **tesztelhető szelete**:
 
 ## Ami még nincs meg (szándékosan nem színlelem)
 - A fenti 9 mozi adata. Jegyárat a scraper a mozik árlap-/GYIK-oldaláról keresi automatikusan (teljes árú jegy; részletek: `docs/sources.md`); ahol nincs találat, az app „nincs adat”-ot mutat.
-- Film-összepárosítás: egyelőre a tisztított cím alapján (TMDB-kulcs nincs), ezért a más nyelvű címvariánsok külön filmként jelennek meg. Műfaj, hossz, leírás, plakát nincs.
-- Távolság-rendezés (nincs ellenőrzött koordináta), push-értesítés, natív build, bejelentkezés, fizetés: az app ezeket nem valósítja meg; a Pro/belépés gombok „demó”-ként vannak jelölve.
+- Film-összepárosítás TMDB nélkül: tisztított magyar cím, eredeti/angol cím (+év) és IMDb-azonosító alapján. Adatlap (plakát, hossz, korhatár, forgalmazó, formátumok) a mozik oldaláról; a forgalmazót csak az Uránia és a Cirko közli, máshol „nincs adat”. Részletek: `docs/sources.md`.
+- Helyalapú keresés: irányítószám (OSM-körzetközéppont) vagy GPS, légvonalbeli távolság. Push-értesítés, natív build, bejelentkezés, fizetés: az app ezeket nem valósítja meg; a Pro/belépés gombok „demó”-ként vannak jelölve.
 
 ## Javasolt stack a brief 6.1 pontjához
 - Mobil: **React Native (Expo)**; a jelenlegi kliens logikája (szűrők, státuszok, árszámítás) közvetlenül portolható.

@@ -5,6 +5,7 @@
 // Order pages never change for a given id, so details are cached by the runner (see detailCache).
 
 import { StructureChangedError, budapestIso, decodeHtml, makeShowtime, stripTags } from './core.js';
+import { cachedDetail, normAge, parseRuntime } from '../films.js';
 
 const FORMAT_WORDS = [[/INFINITY VISION/i, 'INFINITY VISION'], [/\b3D\b/, '3D'], [/\bIMAX\b/i, 'IMAX']];
 
@@ -60,11 +61,40 @@ export function parseOrder(html) {
   return { lang: langFromLine(langLine), hall, formats, prices, langLine };
 }
 
+/** Film page (/film/<slug>-<id>): original title + year, director, age rating, runtime, poster, genres. */
+export function parseFilmPage(html) {
+  const box = html.match(/<div id="details-wrapper">([\s\S]*?)<div class="description">/);
+  if (!box) throw new StructureChangedError('pannonia: film page without details-wrapper');
+  const row = (name) => {
+    const m = box[1].match(new RegExp(`<td>${name}</td>\\s*<td>([\\s\\S]*?)</td>`));
+    return m ? stripTags(m[1]).replace(/\.$/, '').trim() || null : null;
+  };
+  const orig = box[1].match(/<p class="title-original">([\s\S]*?)<\/p>/)?.[1] ?? '';
+  const [origTitle, yearPart] = orig.split(/<br\s*\/?>/).map((x) => stripTags(x ?? ''));
+  const poster = html.match(/poster_270x400\.jpg[^"]*"\s+srcset="[^"]*?(https:[^"\s]*poster_540x800\.jpg[^"\s]*)\s+2x"/)?.[1]
+    ?? html.match(/<meta property="og:image" content="([^"]*poster[^"]*)"/)?.[1] ?? null;
+  const genres = (html.match(/data-genres="([^"]*)"/)?.[1] ?? '').split(',').map((g) => decodeHtml(g).trim()).filter(Boolean);
+  const ageText = row('Korhatár');
+  return {
+    originalTitle: origTitle || null,
+    year: /^\d{4}$/.test(yearPart ?? '') ? +yearPart : null,
+    director: row('Rendező'),
+    ageRating: normAge(ageText),
+    ageText,
+    runtimeMin: parseRuntime(row('Időtartam')),
+    posterUrl: poster ? decodeHtml(poster) : null,
+    genres,
+  };
+}
+
 /**
  * @param {object} cfg { cinemaId, base }
  * @param {object} ctx { fetchText, now, detailCache }  detailCache: plain object, mutated (orderId -> details)
  */
-export async function scrapeSite(cfg, { fetchText, now = new Date(), detailCache = {} }) {
+export async function scrapeSite(cfg, { fetchText, now = new Date(), detailCache: allCaches = {}, filmCache, usedFilmUrls, log = () => {} }) {
+  // order ids are per site: keep each site's cache separate so one site's run does not evict or shadow the other's
+  const detailCache = (allCaches[cfg.cinemaId] ??= {});
+  const filmInfo = new Map();
   const listing = parseListing(await fetchText(`${cfg.base}/`));
   const seen = new Set();
   const out = [];
@@ -73,7 +103,15 @@ export async function scrapeSite(cfg, { fetchText, now = new Date(), detailCache
     seen.add(row.orderId);
     let d = detailCache[row.orderId];
     if (!d) { d = parseOrder(await fetchText(`${cfg.base}/jegyrendeles/${row.orderId}`)); detailCache[row.orderId] = d; }
+    const filmUrl = new URL(row.filmPath, `${cfg.base}/`).href;
+    if (!filmInfo.has(filmUrl)) {
+      let info = null;
+      try { info = { ...(await cachedDetail(filmUrl, { fetchText, filmCache, used: usedFilmUrls, now, parse: parseFilmPage })), sourceUrl: filmUrl }; }
+      catch (e) { log(`${cfg.cinemaId}: film page skipped (${e.message})`); }
+      filmInfo.set(filmUrl, info);
+    }
     out.push(makeShowtime({
+      film: filmInfo.get(filmUrl),
       cinemaId: cfg.cinemaId, sourceId: row.orderId, rawTitle: row.rawTitle, startsAt: row.startsAt,
       hall: d.hall, lang: d.lang, formats: d.formats, bookingUrl: `${cfg.base}/jegyrendeles/${row.orderId}`,
       prices: d.prices, extra: { langLine: d.langLine, pricesNote: 'huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik' },
