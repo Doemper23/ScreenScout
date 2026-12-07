@@ -304,24 +304,6 @@
    "genres": []
   }
  },
- "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112": {
-  "fetchedAt": "2026-12-06T18:20:48.973Z",
-  "data": {
-   "originalTitle": "Dune: Part Three",
-   "year": 2026,
-   "director": "Denis Villeneuve",
-   "ageRating": "16",
-   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 150,
-   "posterUrl": "https://cinemamom.hu/cache/images/1112/poster_540x800.jpg?1795046421",
-   "genres": [
-    "Akció",
-    "dráma",
-    "kaland",
-    "sci-fi"
-   ]
-  }
- },
  "https://gobudamozi.hu/film/karacsonyra-megjovok-956": {
   "fetchedAt": "2026-12-06T18:20:48.973Z",
   "data": {
@@ -463,91 +445,173 @@
    ]
   }
  },
- "https://gobudamozi.hu/film/dune-harmadik-resz-946": {
-  "fetchedAt": "2026-12-06T18:20:48.973Z",
+ "https://cinemamom.hu/film/dune-original-language-hungarian-subtitles-45": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
   "data": {
-   "originalTitle": "Dune: Part Three",
-   "year": 2026,
+   "originalTitle": null,
+   "year": 2021,
    "director": "Denis Villeneuve",
    "ageRating": "16",
    "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 140,
-   "posterUrl": "https://gobudamozi.hu/cache/images/946/poster_540x800.jpg?1795042917",
+   "runtimeMin": 155,
+   "posterUrl": "https://cinemamom.hu/cache/images/45/poster_540x800.jpg?1796652247",
    "genres": [
     "Akció",
     "dráma",
-    "kaland",
     "sci-fi"
    ]
   }
  },
- "https://gobudamozi.hu/film/bosszuallok-doctor-doom-ebredese-959": {
-  "fetchedAt": "2026-12-06T18:20:48.973Z",
+ "https://cinemamom.hu/film/dune-part-two-original-language-with-hungarian-subtitles-600": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
   "data": {
-   "originalTitle": "Avengers: Doomsday",
-   "year": 2026,
-   "director": "Anthony Russo, Joe Russo",
-   "ageRating": "16",
-   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 150,
-   "posterUrl": "https://gobudamozi.hu/cache/images/959/poster_540x800.jpg?1796342043",
-   "genres": [
-    "Akció",
-    "kaland",
-    "sci-fi"
-   ]
-  }
- },
- "https://cinemamom.hu/film/bosszuallok-doctor-doom-ebredese-1119": {
-  "fetchedAt": "2026-12-06T23:23:52.416Z",
-  "data": {
-   "originalTitle": "Avengers: Doomsday",
-   "year": 2026,
-   "director": "Anthony Russo, Joe Russo",
-   "ageRating": "16",
-   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 150,
-   "posterUrl": "https://cinemamom.hu/cache/images/1119/poster_540x800.jpg?1796338867",
-   "genres": [
-    "Akció",
-    "kaland",
-    "sci-fi"
-   ]
-  }
- },
- "https://cinemamom.hu/film/dune-harmadik-resz-1111": {
-  "fetchedAt": "2026-12-06T23:23:52.416Z",
-  "data": {
-   "originalTitle": "Dune: Part Three",
-   "year": 2026,
+   "originalTitle": null,
+   "year": 2024,
    "director": "Denis Villeneuve",
    "ageRating": "16",
    "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 150,
-   "posterUrl": "https://cinemamom.hu/cache/images/1111/poster_540x800.jpg?1795046465",
+   "runtimeMin": 166,
+   "posterUrl": "https://cinemamom.hu/cache/images/600/poster_540x800.jpg?1796651420",
    "genres": [
     "Akció",
-    "dráma",
     "kaland",
     "sci-fi"
    ]
   }
  },
- "https://cinemamom.hu/film/avengers-doomsday-original-language-with-hungarian-subtitles-1120": {
-  "fetchedAt": "2026-12-06T23:23:52.416Z",
+ "https://gobudamozi.hu/film/a-szabadsag-ara-960": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
   "data": {
-   "originalTitle": "Avengers: Doomsday",
+   "originalTitle": "The Weight",
    "year": 2026,
-   "director": "Anthony Russo, Joe Russo",
+   "director": "Padraic McKinley",
    "ageRating": "16",
    "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 150,
-   "posterUrl": "https://cinemamom.hu/cache/images/1120/poster_540x800.jpg?1796339406",
+   "runtimeMin": 113,
+   "posterUrl": "https://gobudamozi.hu/cache/images/960/poster_540x800.jpg?1796560080",
    "genres": [
-    "Akció",
-    "kaland",
-    "sci-fi"
+    "Thriller"
    ]
+  }
+ },
+ "https://gobudamozi.hu/film/a-hokiralyno-958": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "data": {
+   "originalTitle": "North / Reisen mot nord",
+   "year": 2026,
+   "director": "Bente Lohne",
+   "ageRating": "6",
+   "ageText": "Hat éven aluliak számára nem ajánlott",
+   "runtimeMin": 90,
+   "posterUrl": "https://gobudamozi.hu/cache/images/958/poster_540x800.jpg?1796608136",
+   "genres": [
+    "Animáció",
+    "családi"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/ebenezer-947": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "director": "Ti West",
+   "ageRating": "16",
+   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
+   "runtimeMin": 116,
+   "posterUrl": "https://gobudamozi.hu/cache/images/947/poster_540x800.jpg?1796605962",
+   "genres": [
+    "Dráma",
+    "misztikus",
+    "vígjáték"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/kalapos-macska-942": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "data": {
+   "originalTitle": "The Cat in the Hat",
+   "year": 2026,
+   "director": "Alessandro Carloni, Erica Rivinoja",
+   "ageRating": "6",
+   "ageText": "Hat éven aluliak számára nem ajánlott",
+   "runtimeMin": 107,
+   "posterUrl": "https://gobudamozi.hu/cache/images/942/poster_540x800.jpg?1796608408",
+   "genres": [
+    "Animáció",
+    "családi",
+    "kaland"
+   ]
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/szep-uj-szerelem/1258/": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "data": {
+   "originalTitle": "Brave New Love",
+   "year": 2026,
+   "runtimeMin": 105,
+   "ageRating": "18",
+   "director": "Maria Bäck",
+   "distributor": "Cirko Film",
+   "imdbId": "tt38783328",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4462&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/tanc-a-sivatagban/1117/": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "data": {
+   "originalTitle": "Sirât",
+   "year": 2025,
+   "runtimeMin": 115,
+   "ageRating": "16",
+   "director": "Oliver Laxe",
+   "distributor": "Cirko Film",
+   "imdbId": "tt32298285",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3834&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/szerelmem-marokko/1177/": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "data": {
+   "originalTitle": "Calle Málaga",
+   "year": 2025,
+   "runtimeMin": 116,
+   "ageRating": "16",
+   "director": "Maryam Touzani",
+   "distributor": "Cirko Film",
+   "imdbId": "tt32429174",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4053&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "data": {
+   "originalTitle": "Homo Argentum",
+   "year": 2025,
+   "runtimeMin": 98,
+   "ageRating": "16",
+   "director": "Mariano Cohn és Gastón Duprat",
+   "distributor": "Cirko Film",
+   "imdbId": "tt34996428",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4258&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/father-mother-sister-brother/1142/": {
+  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2025,
+   "runtimeMin": 110,
+   "ageRating": "16",
+   "director": "Jim Jarmusch",
+   "distributor": "Cirko Film",
+   "imdbId": "tt31189315",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3935&ext=jpg&th=main_premier",
+   "genres": []
   }
  }
 }
