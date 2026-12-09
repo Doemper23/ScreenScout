@@ -83,20 +83,6 @@
    "genres": []
   }
  },
- "https://www.cirkogejzir.hu/filmek/termeszetes-feny/1251/": {
-  "fetchedAt": "2026-12-06T18:16:29.789Z",
-  "data": {
-   "originalTitle": null,
-   "year": 2021,
-   "runtimeMin": 103,
-   "ageRating": "12",
-   "director": "Nagy Dénes",
-   "distributor": "Vertigo Média",
-   "imdbId": "tt11681056",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4424&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://www.cirkogejzir.hu/filmek/fortuna-vendegei/1254/": {
   "fetchedAt": "2026-12-06T18:16:29.789Z",
   "data": {
@@ -611,6 +597,56 @@
    "distributor": "Cirko Film",
    "imdbId": "tt31189315",
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=3935&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112": {
+  "fetchedAt": "2026-12-09T00:49:52.902Z",
+  "data": {
+   "originalTitle": "Dune: Part Three",
+   "year": 2026,
+   "director": "Denis Villeneuve",
+   "ageRating": "16",
+   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
+   "runtimeMin": 150,
+   "posterUrl": "https://cinemamom.hu/cache/images/1112/poster_540x800.jpg?1795046421",
+   "genres": [
+    "Akció",
+    "dráma",
+    "kaland",
+    "sci-fi"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/dune-harmadik-resz-946": {
+  "fetchedAt": "2026-12-09T00:49:52.902Z",
+  "data": {
+   "originalTitle": "Dune: Part Three",
+   "year": 2026,
+   "director": "Denis Villeneuve",
+   "ageRating": "16",
+   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
+   "runtimeMin": 140,
+   "posterUrl": "https://gobudamozi.hu/cache/images/946/poster_540x800.jpg?1795042917",
+   "genres": [
+    "Akció",
+    "dráma",
+    "kaland",
+    "sci-fi"
+   ]
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/mindent-lathattok/1263/": {
+  "fetchedAt": "2026-12-09T00:49:52.902Z",
+  "data": {
+   "originalTitle": "You Can See Everything",
+   "year": 2026,
+   "runtimeMin": 174,
+   "ageRating": "16",
+   "director": "Nathan Fielder és Lance Oppenheim",
+   "distributor": "Mozinet",
+   "imdbId": "tt45368240",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4481&ext=jpg&th=main_premier",
    "genres": []
   }
  }
