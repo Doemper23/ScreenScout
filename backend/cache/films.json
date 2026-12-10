@@ -417,7 +417,7 @@
   }
  },
  "https://cinemamom.hu/film/dune-original-language-hungarian-subtitles-45": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": null,
    "year": 2021,
@@ -434,7 +434,7 @@
   }
  },
  "https://cinemamom.hu/film/dune-part-two-original-language-with-hungarian-subtitles-600": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": null,
    "year": 2024,
@@ -451,7 +451,7 @@
   }
  },
  "https://gobudamozi.hu/film/a-szabadsag-ara-960": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": "The Weight",
    "year": 2026,
@@ -466,7 +466,7 @@
   }
  },
  "https://gobudamozi.hu/film/a-hokiralyno-958": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": "North / Reisen mot nord",
    "year": 2026,
@@ -482,7 +482,7 @@
   }
  },
  "https://gobudamozi.hu/film/ebenezer-947": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": null,
    "year": 2026,
@@ -499,7 +499,7 @@
   }
  },
  "https://gobudamozi.hu/film/kalapos-macska-942": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": "The Cat in the Hat",
    "year": 2026,
@@ -516,7 +516,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/szep-uj-szerelem/1258/": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": "Brave New Love",
    "year": 2026,
@@ -530,7 +530,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/tanc-a-sivatagban/1117/": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": "Sirât",
    "year": 2025,
@@ -544,7 +544,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/szerelmem-marokko/1177/": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": "Calle Málaga",
    "year": 2025,
@@ -558,7 +558,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": "Homo Argentum",
    "year": 2025,
@@ -572,7 +572,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/father-mother-sister-brother/1142/": {
-  "fetchedAt": "2026-12-07T19:34:43.362Z",
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
   "data": {
    "originalTitle": null,
    "year": 2025,
@@ -702,6 +702,20 @@
     "kaland",
     "sci-fi"
    ]
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/keseru-karacsony/1192/": {
+  "fetchedAt": "2026-12-10T22:46:21.342Z",
+  "data": {
+   "originalTitle": "Amarga Navidad / Bitter Christmas",
+   "year": 2026,
+   "runtimeMin": 111,
+   "ageRating": "16",
+   "director": "Pedro Almodóvar",
+   "distributor": "Cirko Film",
+   "imdbId": "tt28088049",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4110&ext=jpg&th=main_premier",
+   "genres": []
   }
  }
 }
