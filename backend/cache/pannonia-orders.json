@@ -1,20 +1,54 @@
 {
  "mom": {
-  "26152": {
+  "27094": {
    "lang": "OV",
-   "hall": "3",
-   "formats": [],
+   "hall": "1",
+   "formats": [
+    "INFINITY VISION"
+   ],
    "prices": [
     {
-     "type": "other",
-     "label": "Exhibition sorozat",
-     "huf": 2690,
-     "feeHuf": 140
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
     }
    ],
-   "langLine": "Feliratos (angol hang)"
+   "langLine": "Feliratos (angol hang) INFINITY VISION"
   },
-  "27094": {
+  "27095": {
+   "lang": "DUB",
+   "hall": "1",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált INFINITY VISION"
+  },
+  "27096": {
    "lang": "OV",
    "hall": "1",
    "formats": [
@@ -182,6 +216,76 @@
    ],
    "langLine": "Feliratos (angol hang) INFINITY VISION"
   },
+  "27107": {
+   "lang": "OV",
+   "hall": "1",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Feliratos (angol hang) INFINITY VISION"
+  },
+  "27108": {
+   "lang": "OV",
+   "hall": "1",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Feliratos (angol hang) INFINITY VISION"
+  },
+  "27117": {
+   "lang": "DUB",
+   "hall": "3",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
+  },
   "27119": {
    "lang": "OV",
    "hall": "3",
@@ -205,6 +309,28 @@
    "langLine": "Feliratos (angol hang)"
   },
   "27120": {
+   "lang": "OV",
+   "hall": "3",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Feliratos (angol hang)"
+  },
+  "27121": {
    "lang": "OV",
    "hall": "3",
    "formats": [],
@@ -347,6 +473,54 @@
    "langLine": "Szinkronizált INFINITY VISION"
   },
   "27131": {
+   "lang": "DUB",
+   "hall": "5",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált INFINITY VISION"
+  },
+  "27132": {
+   "lang": "DUB",
+   "hall": "5",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált INFINITY VISION"
+  },
+  "27133": {
    "lang": "DUB",
    "hall": "5",
    "formats": [
@@ -514,6 +688,79 @@
    ],
    "langLine": "Feliratos (angol hang) 4K, INFINITY VISION"
   },
+  "27341": {
+   "lang": "OV",
+   "hall": "2",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Feliratos (angol hang) 4K, INFINITY VISION"
+  },
+  "27342": {
+   "lang": "OV",
+   "hall": "2",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Feliratos (angol hang) 4K, INFINITY VISION"
+  },
+  "27351": {
+   "lang": "DUB",
+   "hall": "2",
+   "formats": [
+    "INFINITY VISION",
+    "3D"
+   ],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált 3D, INFINITY VISION"
+  },
   "27356": {
    "lang": "DUB",
    "hall": "4",
@@ -646,9 +893,9 @@
    ],
    "langLine": "Szinkronizált"
   },
-  "27375": {
-   "lang": "HU",
-   "hall": "1",
+  "27362": {
+   "lang": "DUB",
+   "hall": "4",
    "formats": [],
    "prices": [
     {
@@ -666,11 +913,11 @@
      "feeHuf": 150
     }
    ],
-   "langLine": "Magyar nyelvű"
+   "langLine": "Szinkronizált"
   },
-  "27379": {
-   "lang": "HU",
-   "hall": "1",
+  "27363": {
+   "lang": "DUB",
+   "hall": "4",
    "formats": [],
    "prices": [
     {
@@ -688,53 +935,31 @@
      "feeHuf": 150
     }
    ],
-   "langLine": "Magyar nyelvű"
+   "langLine": "Szinkronizált"
+  },
+  "27372": {
+   "lang": "DUB",
+   "hall": "4",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
   },
   "27380": {
-   "lang": "HU",
-   "hall": "1",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
-  "27387": {
-   "lang": "HU",
-   "hall": "1",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
-  "27388": {
    "lang": "HU",
    "hall": "1",
    "formats": [],
@@ -803,50 +1028,6 @@
   "27391": {
    "lang": "OV",
    "hall": "1",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Feliratos (angol hang)"
-  },
-  "27393": {
-   "lang": "OV",
-   "hall": "2",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Feliratos (angol hang)"
-  },
-  "27396": {
-   "lang": "OV",
-   "hall": "2",
    "formats": [],
    "prices": [
     {
@@ -954,28 +1135,6 @@
    ],
    "langLine": "Magyar nyelvű"
   },
-  "27404": {
-   "lang": "OV",
-   "hall": "3",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Feliratos (angol hang)"
-  },
   "27405": {
    "lang": "OV",
    "hall": "3",
@@ -1020,28 +1179,6 @@
    ],
    "langLine": "Feliratos (angol hang)"
   },
-  "27410": {
-   "lang": "HU",
-   "hall": "3",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
   "27411": {
    "lang": "HU",
    "hall": "3",
@@ -1065,28 +1202,6 @@
    "langLine": "Magyar nyelvű"
   },
   "27412": {
-   "lang": "HU",
-   "hall": "3",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
-  "27416": {
    "lang": "HU",
    "hall": "3",
    "formats": [],
@@ -1152,50 +1267,6 @@
    ],
    "langLine": "Magyar nyelvű"
   },
-  "27420": {
-   "lang": "HU",
-   "hall": "4",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
-  "27424": {
-   "lang": "DUB",
-   "hall": "4",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
   "27425": {
    "lang": "DUB",
    "hall": "4",
@@ -1240,28 +1311,6 @@
    ],
    "langLine": "Szinkronizált"
   },
-  "27430": {
-   "lang": "OV",
-   "hall": "4",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Feliratos (angol hang)"
-  },
   "27431": {
    "lang": "OV",
    "hall": "4",
@@ -1305,94 +1354,6 @@
     }
    ],
    "langLine": "Feliratos (angol hang)"
-  },
-  "27434": {
-   "lang": "DUB",
-   "hall": "5",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "27436": {
-   "lang": "DUB",
-   "hall": "5",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "27443": {
-   "lang": "DUB",
-   "hall": "5",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "27444": {
-   "lang": "DUB",
-   "hall": "5",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
   },
   "27445": {
    "lang": "DUB",
@@ -1548,28 +1509,6 @@
    ],
    "langLine": "Magyar nyelvű"
   },
-  "27453": {
-   "lang": "OV",
-   "hall": "2",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Feliratos (angol hang)"
-  },
   "27454": {
    "lang": "OV",
    "hall": "2",
@@ -1594,34 +1533,6 @@
   }
  },
  "gobuda": {
-  "30781": {
-   "lang": "OV",
-   "hall": "7",
-   "formats": [],
-   "prices": [
-    {
-     "type": "other",
-     "label": "ROH előadás - 3900 Ft",
-     "huf": 3900,
-     "feeHuf": 140
-    }
-   ],
-   "langLine": "Eredeti nyelvű, felirat nélkül (angol hang)"
-  },
-  "31569": {
-   "lang": "HU",
-   "hall": "2",
-   "formats": [],
-   "prices": [
-    {
-     "type": "other",
-     "label": "Bábszínház",
-     "huf": 2490,
-     "feeHuf": 140
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
   "34417": {
    "lang": "DUB",
    "hall": "2",
@@ -1728,6 +1639,26 @@
    ],
    "langLine": "Feliratos (angol hang)"
   },
+  "34422": {
+   "lang": "OV",
+   "hall": "7",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "huf": 2990,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "huf": 3490,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Feliratos (angol hang)"
+  },
   "34429": {
    "lang": "DUB",
    "hall": "2",
@@ -1789,6 +1720,86 @@
    "langLine": "Szinkronizált"
   },
   "34434": {
+   "lang": "DUB",
+   "hall": "2",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "huf": 2990,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "huf": 3490,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
+  },
+  "34435": {
+   "lang": "DUB",
+   "hall": "2",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "huf": 2990,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "huf": 3490,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
+  },
+  "34436": {
+   "lang": "DUB",
+   "hall": "2",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "huf": 2990,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "huf": 3490,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
+  },
+  "34437": {
+   "lang": "DUB",
+   "hall": "2",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "huf": 2990,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "huf": 3490,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
+  },
+  "34438": {
    "lang": "DUB",
    "hall": "2",
    "formats": [],
@@ -1892,6 +1903,26 @@
    ],
    "langLine": "Szinkronizált"
   },
+  "34762": {
+   "lang": "DUB",
+   "hall": "4",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "huf": 2990,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "huf": 3490,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
+  },
   "34767": {
    "lang": "DUB",
    "hall": "4",
@@ -1935,6 +1966,62 @@
     }
    ],
    "langLine": "Szinkronizált 3D"
+  },
+  "34769": {
+   "lang": "DUB",
+   "hall": "4",
+   "formats": [
+    "3D"
+   ],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "huf": 2990,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "huf": 3490,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált 3D"
+  },
+  "34774": {
+   "lang": "DUB",
+   "hall": "4",
+   "formats": [],
+   "prices": [
+    {
+     "type": "other",
+     "label": "Matiné",
+     "huf": 2590,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
+  },
+  "34775": {
+   "lang": "DUB",
+   "hall": "4",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "huf": 2990,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "huf": 3490,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
   },
   "34778": {
    "lang": "DUB",
@@ -2016,20 +2103,59 @@
    ],
    "langLine": "Szinkronizált"
   },
-  "34805": {
-   "lang": "HU",
-   "hall": "4",
+  "34782": {
+   "lang": "DUB",
+   "hall": "3",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "huf": 2990,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "huf": 3490,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
+  },
+  "34783": {
+   "lang": "DUB",
+   "hall": "3",
+   "formats": [],
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "huf": 2990,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "huf": 3490,
+     "feeHuf": 150
+    }
+   ],
+   "langLine": "Szinkronizált"
+  },
+  "34792": {
+   "lang": "DUB",
+   "hall": "3",
    "formats": [],
    "prices": [
     {
      "type": "other",
      "label": "Matiné",
-     "validFrom": "2026-12-10",
      "huf": 2590,
      "feeHuf": 150
     }
    ],
-   "langLine": "Magyar nyelvű"
+   "langLine": "Szinkronizált"
   },
   "34810": {
    "lang": "HU",
@@ -2075,28 +2201,6 @@
    ],
    "langLine": "Magyar nyelvű"
   },
-  "34815": {
-   "lang": "DUB",
-   "hall": "4",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
   "34816": {
    "lang": "DUB",
    "hall": "4",
@@ -2140,72 +2244,6 @@
     }
    ],
    "langLine": "Szinkronizált"
-  },
-  "34828": {
-   "lang": "HU",
-   "hall": "2",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
-  "34829": {
-   "lang": "HU",
-   "hall": "2",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
-  "34830": {
-   "lang": "HU",
-   "hall": "2",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
   },
   "34831": {
    "lang": "HU",
@@ -2252,28 +2290,6 @@
    "langLine": "Magyar nyelvű"
   },
   "34833": {
-   "lang": "HU",
-   "hall": "2",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
-  "34835": {
    "lang": "HU",
    "hall": "2",
    "formats": [],
@@ -2427,50 +2443,6 @@
    ],
    "langLine": "Magyar nyelvű"
   },
-  "34849": {
-   "lang": "HU",
-   "hall": "3",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
-  "34850": {
-   "lang": "HU",
-   "hall": "3",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
   "34851": {
    "lang": "HU",
    "hall": "3",
@@ -2580,161 +2552,6 @@
     }
    ],
    "langLine": "Magyar nyelvű"
-  },
-  "34858": {
-   "lang": "HU",
-   "hall": "3",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
-  "34860": {
-   "lang": "HU",
-   "hall": "3",
-   "formats": [],
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "validFrom": "2026-12-10",
-     "huf": 2590,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Magyar nyelvű"
-  },
-  "34862": {
-   "lang": "DUB",
-   "hall": "3",
-   "formats": [],
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "validFrom": "2026-12-10",
-     "huf": 2590,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "34864": {
-   "lang": "DUB",
-   "hall": "6",
-   "formats": [],
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "validFrom": "2026-12-10",
-     "huf": 2590,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "34866": {
-   "lang": "DUB",
-   "hall": "6",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "34876": {
-   "lang": "DUB",
-   "hall": "6",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "34877": {
-   "lang": "DUB",
-   "hall": "6",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "34878": {
-   "lang": "DUB",
-   "hall": "6",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
   },
   "34879": {
    "lang": "DUB",
@@ -2934,28 +2751,6 @@
    ],
    "langLine": "Szinkronizált"
   },
-  "34891": {
-   "lang": "DUB",
-   "hall": "5",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
   "34892": {
    "lang": "DUB",
    "hall": "5",
@@ -3022,43 +2817,6 @@
    ],
    "langLine": "Szinkronizált"
   },
-  "34897": {
-   "lang": "DUB",
-   "hall": "5",
-   "formats": [],
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "validFrom": "2026-12-10",
-     "huf": 2590,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "34898": {
-   "lang": "DUB",
-   "hall": "5",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
   "34899": {
    "lang": "DUB",
    "hall": "5",
@@ -3082,50 +2840,6 @@
    "langLine": "Szinkronizált"
   },
   "34900": {
-   "lang": "DUB",
-   "hall": "5",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "34907": {
-   "lang": "DUB",
-   "hall": "5",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "34908": {
    "lang": "DUB",
    "hall": "5",
    "formats": [],
@@ -3235,28 +2949,6 @@
    ],
    "langLine": "Szinkronizált"
   },
-  "34920": {
-   "lang": "DUB",
-   "hall": "7",
-   "formats": [],
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
   "34921": {
    "lang": "DUB",
    "hall": "7",
@@ -3296,21 +2988,6 @@
      "label": "Teljes árú jegy",
      "validFrom": "2026-12-10",
      "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "langLine": "Szinkronizált"
-  },
-  "34924": {
-   "lang": "DUB",
-   "hall": "7",
-   "formats": [],
-   "prices": [
-    {
-     "type": "other",
-     "label": "Matiné",
-     "validFrom": "2026-12-10",
-     "huf": 2590,
      "feeHuf": 150
     }
    ],
