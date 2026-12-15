@@ -69,20 +69,6 @@
    "genres": []
   }
  },
- "https://www.cirkogejzir.hu/filmek/fortuna-vendegei/1254/": {
-  "fetchedAt": "2026-12-13T21:38:31.246Z",
-  "data": {
-   "originalTitle": null,
-   "year": 2022,
-   "runtimeMin": 74,
-   "ageRating": null,
-   "director": "Kálmán Mátyás",
-   "distributor": null,
-   "imdbId": "tt4911762",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4443&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://www.cirkogejzir.hu/filmek/a-hokiralyno/1260/": {
   "fetchedAt": "2026-12-13T21:38:31.246Z",
   "data": {
@@ -361,25 +347,8 @@
    ]
   }
  },
- "https://cinemamom.hu/film/dune-original-language-hungarian-subtitles-45": {
-  "fetchedAt": "2026-12-10T22:46:21.342Z",
-  "data": {
-   "originalTitle": null,
-   "year": 2021,
-   "director": "Denis Villeneuve",
-   "ageRating": "16",
-   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 155,
-   "posterUrl": "https://cinemamom.hu/cache/images/45/poster_540x800.jpg?1796652247",
-   "genres": [
-    "Akció",
-    "dráma",
-    "sci-fi"
-   ]
-  }
- },
  "https://cinemamom.hu/film/dune-part-two-original-language-with-hungarian-subtitles-600": {
-  "fetchedAt": "2026-12-10T22:46:21.342Z",
+  "fetchedAt": "2026-12-15T01:45:59.345Z",
   "data": {
    "originalTitle": null,
    "year": 2024,
@@ -396,7 +365,7 @@
   }
  },
  "https://gobudamozi.hu/film/a-szabadsag-ara-960": {
-  "fetchedAt": "2026-12-10T22:46:21.342Z",
+  "fetchedAt": "2026-12-15T01:45:59.345Z",
   "data": {
    "originalTitle": "The Weight",
    "year": 2026,
@@ -411,7 +380,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/szep-uj-szerelem/1258/": {
-  "fetchedAt": "2026-12-10T22:46:21.342Z",
+  "fetchedAt": "2026-12-15T01:45:59.345Z",
   "data": {
    "originalTitle": "Brave New Love",
    "year": 2026,
@@ -425,7 +394,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/szerelmem-marokko/1177/": {
-  "fetchedAt": "2026-12-10T22:46:21.342Z",
+  "fetchedAt": "2026-12-15T01:45:59.345Z",
   "data": {
    "originalTitle": "Calle Málaga",
    "year": 2025,
@@ -439,7 +408,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/": {
-  "fetchedAt": "2026-12-10T22:46:21.342Z",
+  "fetchedAt": "2026-12-15T01:45:59.345Z",
   "data": {
    "originalTitle": "Homo Argentum",
    "year": 2025,
@@ -453,7 +422,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/father-mother-sister-brother/1142/": {
-  "fetchedAt": "2026-12-10T22:46:21.342Z",
+  "fetchedAt": "2026-12-15T01:45:59.345Z",
   "data": {
    "originalTitle": null,
    "year": 2025,
@@ -572,7 +541,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/keseru-karacsony/1192/": {
-  "fetchedAt": "2026-12-10T22:46:21.342Z",
+  "fetchedAt": "2026-12-15T01:45:59.345Z",
   "data": {
    "originalTitle": "Amarga Navidad / Bitter Christmas",
    "year": 2026,
@@ -582,6 +551,48 @@
    "distributor": "Cirko Film",
    "imdbId": "tt28088049",
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=4110&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://cinemamom.hu/film/jegesmaci-baratai-babszinhaz-25": {
+  "fetchedAt": "2026-12-15T01:45:59.345Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2026,
+   "director": "Niklesz Ildikó, Ametist Bábszínház",
+   "ageRating": null,
+   "ageText": "A tartalom nem rendelkezik korhatár besorolással",
+   "runtimeMin": 50,
+   "posterUrl": "https://cinemamom.hu/cache/images/25/poster_540x800.jpg?1783322259",
+   "genres": []
+  }
+ },
+ "https://gobudamozi.hu/film/angry-birds-3-a-film-962": {
+  "fetchedAt": "2026-12-15T01:45:59.345Z",
+  "data": {
+   "originalTitle": "Angry Birds 3",
+   "year": 2026,
+   "director": "John Rice",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 97,
+   "posterUrl": "https://gobudamozi.hu/cache/images/962/poster_540x800.jpg?1796918627",
+   "genres": [
+    "Animáció"
+   ]
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/rose/1239/": {
+  "fetchedAt": "2026-12-15T01:45:59.345Z",
+  "data": {
+   "originalTitle": "Rose",
+   "year": 2026,
+   "runtimeMin": 94,
+   "ageRating": "16",
+   "director": "Markus Schleinzer",
+   "distributor": "Cirko Film",
+   "imdbId": "tt25399154",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4351&ext=jpg&th=main_premier",
    "genres": []
   }
  }
