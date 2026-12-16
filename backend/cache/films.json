@@ -184,21 +184,6 @@
    ]
   }
  },
- "https://cinemamom.hu/film/a-pokol-elovilaga-1116": {
-  "fetchedAt": "2026-12-13T21:38:31.246Z",
-  "data": {
-   "originalTitle": null,
-   "year": 2026,
-   "director": "Hartung Attila",
-   "ageRating": "16",
-   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 90,
-   "posterUrl": "https://cinemamom.hu/cache/images/1116/poster_540x800.jpg?1795352725",
-   "genres": [
-    "Thriller"
-   ]
-  }
- },
  "https://cinemamom.hu/film/hexe-a-varazslat-birodalma-1115": {
   "fetchedAt": "2026-12-13T21:38:31.246Z",
   "data": {
@@ -213,39 +198,6 @@
     "Animáció",
     "kaland",
     "vígjáték"
-   ]
-  }
- },
- "https://cinemamom.hu/film/wild-horse-nine-original-language-with-hungarian-subtitles-1106": {
-  "fetchedAt": "2026-12-13T21:38:31.246Z",
-  "data": {
-   "originalTitle": "Wild Horse Nine",
-   "year": 2026,
-   "director": "Martin McDonagh",
-   "ageRating": "16",
-   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 116,
-   "posterUrl": "https://cinemamom.hu/cache/images/1106/poster_540x800.jpg?1793556490",
-   "genres": [
-    "Vígjáték",
-    "krimi"
-   ]
-  }
- },
- "https://cinemamom.hu/film/hogyan-tudnek-elni-nelkuled-2-1104": {
-  "fetchedAt": "2026-12-13T21:38:31.246Z",
-  "data": {
-   "originalTitle": null,
-   "year": 2026,
-   "director": "Dyga Zsombor",
-   "ageRating": "12",
-   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
-   "runtimeMin": 100,
-   "posterUrl": "https://cinemamom.hu/cache/images/1104/poster_540x800.jpg?1793229958",
-   "genres": [
-    "Romantikus",
-    "vígjáték",
-    "zene"
    ]
   }
  },
@@ -279,22 +231,6 @@
     "Romantikus",
     "vígjáték",
     "zene"
-   ]
-  }
- },
- "https://gobudamozi.hu/film/verapo-2-957": {
-  "fetchedAt": "2026-12-13T21:38:31.246Z",
-  "data": {
-   "originalTitle": "Violent Night 2",
-   "year": 2026,
-   "director": "Tommy Wirkola",
-   "ageRating": "18",
-   "ageText": "Tizennyolc éven aluliak számára nem ajánlott",
-   "runtimeMin": 111,
-   "posterUrl": "https://gobudamozi.hu/cache/images/957/poster_540x800.jpg?1795953519",
-   "genres": [
-    "Akció",
-    "vígjáték"
    ]
   }
  },
@@ -344,38 +280,6 @@
     "Akció",
     "dráma",
     "sci-fi"
-   ]
-  }
- },
- "https://cinemamom.hu/film/dune-part-two-original-language-with-hungarian-subtitles-600": {
-  "fetchedAt": "2026-12-15T01:45:59.345Z",
-  "data": {
-   "originalTitle": null,
-   "year": 2024,
-   "director": "Denis Villeneuve",
-   "ageRating": "16",
-   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 166,
-   "posterUrl": "https://cinemamom.hu/cache/images/600/poster_540x800.jpg?1796651420",
-   "genres": [
-    "Akció",
-    "kaland",
-    "sci-fi"
-   ]
-  }
- },
- "https://gobudamozi.hu/film/a-szabadsag-ara-960": {
-  "fetchedAt": "2026-12-15T01:45:59.345Z",
-  "data": {
-   "originalTitle": "The Weight",
-   "year": 2026,
-   "director": "Padraic McKinley",
-   "ageRating": "16",
-   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 113,
-   "posterUrl": "https://gobudamozi.hu/cache/images/960/poster_540x800.jpg?1796560080",
-   "genres": [
-    "Thriller"
    ]
   }
  },
@@ -436,7 +340,7 @@
   }
  },
  "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112": {
-  "fetchedAt": "2026-12-12T22:12:46.422Z",
+  "fetchedAt": "2026-12-16T07:01:37.827Z",
   "data": {
    "originalTitle": "Dune: Part Three",
    "year": 2026,
@@ -454,7 +358,7 @@
   }
  },
  "https://gobudamozi.hu/film/dune-harmadik-resz-946": {
-  "fetchedAt": "2026-12-12T22:12:46.422Z",
+  "fetchedAt": "2026-12-16T07:01:37.827Z",
   "data": {
    "originalTitle": "Dune: Part Three",
    "year": 2026,
@@ -593,6 +497,62 @@
    "distributor": "Cirko Film",
    "imdbId": "tt25399154",
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=4351&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/mindent-lathattok/1263/": {
+  "fetchedAt": "2026-12-16T07:01:37.827Z",
+  "data": {
+   "originalTitle": "You Can See Everything",
+   "year": 2026,
+   "runtimeMin": 174,
+   "ageRating": "16",
+   "director": "Nathan Fielder és Lance Oppenheim",
+   "distributor": "Mozinet",
+   "imdbId": "tt45368240",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4481&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/tokeletes-napok/907/": {
+  "fetchedAt": "2026-12-16T07:01:37.827Z",
+  "data": {
+   "originalTitle": "Perfect Days",
+   "year": 2023,
+   "runtimeMin": 123,
+   "ageRating": "12",
+   "director": "Wim Wenders",
+   "distributor": "Cirko Film",
+   "imdbId": "tt27503384",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=2938&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/szeretheto/1043/": {
+  "fetchedAt": "2026-12-16T07:01:37.827Z",
+  "data": {
+   "originalTitle": "Elskling / Loveable",
+   "year": 2024,
+   "runtimeMin": 101,
+   "ageRating": "16",
+   "director": "Lilja Ingolfsdottir",
+   "distributor": "Cirko Film",
+   "imdbId": "tt26629652",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3533&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/varatlan-dallamok/1042/": {
+  "fetchedAt": "2026-12-16T07:01:37.827Z",
+  "data": {
+   "originalTitle": "En fanfare / The Marching Band",
+   "year": 2024,
+   "runtimeMin": 104,
+   "ageRating": "12",
+   "director": "Emmanuel Courcol",
+   "distributor": "Cirko Film",
+   "imdbId": "tt30327451",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3532&ext=jpg&th=main_premier",
    "genres": []
   }
  }
