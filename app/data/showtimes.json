@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-17T13:06:48.282Z",
+ "generatedAt": "2026-12-17T21:14:53.363Z",
  "timezone": "Europe/Budapest",
  "cinemas": {
   "cc-arena": {
    "name": "Cinema City Arena",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -16,7 +16,7 @@
   "cc-westend": {
    "name": "Cinema City WestEnd",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -26,7 +26,7 @@
   "cc-allee": {
    "name": "Cinema City Allee",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -36,10 +36,10 @@
   "mom": {
    "name": "Cinema MOM (MOM Park)",
    "website": "https://cinemamom.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
-   "lastSuccessAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
+   "lastSuccessAt": "2026-12-17T21:14:53.363Z",
    "status": "ok",
-   "count": 93,
+   "count": 83,
    "priceStatus": "ok",
    "price": {
     "huf": 3790,
@@ -53,10 +53,10 @@
   "etele": {
    "name": "ETELE Cinema",
    "website": "https://etelecinema.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
-   "lastSuccessAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
+   "lastSuccessAt": "2026-12-17T21:14:53.363Z",
    "status": "ok",
-   "count": 529,
+   "count": 484,
    "priceStatus": "ok",
    "price": {
     "huf": 3500,
@@ -74,10 +74,10 @@
   "gobuda": {
    "name": "GOBUDA Mozi",
    "website": "https://gobudamozi.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
-   "lastSuccessAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
+   "lastSuccessAt": "2026-12-17T21:14:53.363Z",
    "status": "ok",
-   "count": 163,
+   "count": 149,
    "priceStatus": "ok",
    "price": {
     "huf": 3490,
@@ -91,7 +91,7 @@
   "puskin": {
    "name": "Puskin Art Mozi",
    "website": "https://puskinmozi.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -101,7 +101,7 @@
   "muvesz": {
    "name": "Művész Art Mozi",
    "website": "https://muveszmozi.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -111,7 +111,7 @@
   "toldi": {
    "name": "Toldi Art Mozi",
    "website": "https://toldimozi.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -121,7 +121,7 @@
   "taban": {
    "name": "Tabán Art Mozi",
    "website": "https://tabanartmozi.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -131,7 +131,7 @@
   "kino": {
    "name": "Kino Cafe Mozi",
    "website": "https://kinocafemozi.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -141,10 +141,10 @@
   "urania": {
    "name": "Uránia Nemzeti Filmszínház",
    "website": "https://urania-nf.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
-   "lastSuccessAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
+   "lastSuccessAt": "2026-12-17T21:14:53.363Z",
    "status": "ok",
-   "count": 100,
+   "count": 97,
    "priceStatus": "ok",
    "price": {
     "huf": 3100,
@@ -165,7 +165,7 @@
   "bem": {
    "name": "Bem Mozi",
    "website": null,
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "no_source",
@@ -175,10 +175,10 @@
   "cirko": {
    "name": "Cirko-Gejzír Mozi",
    "website": "https://www.cirkogejzir.hu",
-   "lastRunAt": "2026-12-17T13:06:48.282Z",
-   "lastSuccessAt": "2026-12-17T13:06:48.282Z",
+   "lastRunAt": "2026-12-17T21:14:53.363Z",
+   "lastSuccessAt": "2026-12-17T21:14:53.363Z",
    "status": "ok",
-   "count": 144,
+   "count": 135,
    "priceStatus": "ok",
    "price": {
     "huf": 3500,
@@ -191,169 +191,29 @@
   }
  },
  "films": {
-  "dune harmadik resz": {
-   "id": "dune harmadik resz",
-   "title": "Dűne: Harmadik rész",
+  "zog es a repulo doktorok": {
+   "id": "zog es a repulo doktorok",
+   "title": "Zog és a repülő doktorok",
    "titles": [
-    "Dune: Part Three",
-    "Dűne - Harmadik rész",
-    "Dűne: Harmadik rész"
-   ],
-   "sources": {
-    "originalTitle": "mom",
-    "year": "mom",
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "distributor": "urania",
-    "director": "etele",
-    "posterUrl": "etele",
-    "stillUrl": "urania"
-   },
-   "conflicts": {
-    "runtimeMin": [
-     {
-      "cinemaId": "gobuda",
-      "value": 140
-     }
-    ]
-   },
-   "originalTitle": "Dune: Part Three",
-   "year": 2026,
-   "runtimeMin": 150,
-   "ageRating": "16",
-   "distributor": "InterCom",
-   "director": "Denis Villeneuve",
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/c37a66ef-f7cd-46d4-bfda-511fd74628fa.jpg",
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118135826_cg7cb1f2tar.jpg",
-   "genres": [
-    "sci-fi",
-    "akció",
-    "dráma",
-    "kaland"
-   ],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/dune-harmadik-resz",
-    "mom": "https://cinemamom.hu/film/dune-harmadik-resz-1111",
-    "gobuda": "https://gobudamozi.hu/film/dune-harmadik-resz-946"
-   }
-  },
-  "bosszuallok doctor doom ebredese": {
-   "id": "bosszuallok doctor doom ebredese",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "titles": [
-    "Avengers: Doomsday",
-    "Bosszúállók: Doctor Doom ébredése"
-   ],
-   "sources": {
-    "originalTitle": "mom",
-    "year": "mom",
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "director": "etele",
-    "posterUrl": "etele"
-   },
-   "conflicts": {
-    "director": [
-     {
-      "cinemaId": "mom",
-      "value": "Anthony Russo, Joe Russo"
-     },
-     {
-      "cinemaId": "gobuda",
-      "value": "Anthony Russo, Joe Russo"
-     }
-    ]
-   },
-   "originalTitle": "Avengers: Doomsday",
-   "year": 2026,
-   "runtimeMin": 150,
-   "ageRating": "16",
-   "distributor": null,
-   "director": "Anthony Russo",
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/22ab036a-a6ed-4336-afd0-bf687e325f89.jpg",
-   "stillUrl": null,
-   "genres": [
-    "fantasztikus",
-    "akció",
-    "kaland",
-    "sci-fi"
-   ],
-   "detailUrls": {
-    "gobuda": "https://gobudamozi.hu/film/bosszuallok-doctor-doom-ebredese-959",
-    "mom": "https://cinemamom.hu/film/bosszuallok-doctor-doom-ebredese-1119"
-   }
-  },
-  "hexe a varazslat birodalma": {
-   "id": "hexe a varazslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "titles": [
-    "Hexe - A varázslat birodalma"
-   ],
-   "sources": {
-    "originalTitle": "mom",
-    "year": "mom",
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "director": "etele",
-    "posterUrl": "etele"
-   },
-   "conflicts": {
-    "director": [
-     {
-      "cinemaId": "mom",
-      "value": "Fawn Veerasunthorn, Jason Hand"
-     },
-     {
-      "cinemaId": "gobuda",
-      "value": "Fawn Veerasunthorn, Jason Hand"
-     }
-    ]
-   },
-   "originalTitle": "Hexed",
-   "year": 2026,
-   "runtimeMin": 105,
-   "ageRating": "12",
-   "distributor": null,
-   "director": "Jason Hand",
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/4846a8aa-3a19-4150-8269-35d4f3d2baa0.png",
-   "stillUrl": null,
-   "genres": [
-    "animáció",
-    "kaland",
-    "vígjáték"
-   ],
-   "detailUrls": {
-    "gobuda": "https://gobudamozi.hu/film/hexe-a-varazslat-birodalma-954",
-    "mom": "https://cinemamom.hu/film/hexe-a-varazslat-birodalma-1115"
-   }
-  },
-  "en jatszom rockyt": {
-   "id": "en jatszom rockyt",
-   "title": "Én játszom Rockyt",
-   "titles": [
-    "Én játszom Rockyt"
+    "Zog és a repülő doktorok"
    ],
    "sources": {
     "runtimeMin": "etele",
     "ageRating": "etele",
-    "director": "etele",
     "posterUrl": "etele"
    },
    "originalTitle": null,
    "year": null,
-   "runtimeMin": 128,
-   "ageRating": "12",
+   "runtimeMin": 26,
+   "ageRating": "KN",
    "distributor": null,
-   "director": "Peter Farrelly",
+   "director": null,
    "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/ebc6269d-202a-4050-ba70-0dfae6fb8e06.png",
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/aa6cdba9-aa6b-42b4-b767-a4935121f382.jpg",
    "stillUrl": null,
    "genres": [
-    "életrajz",
-    "dráma"
+    "családi",
+    "animáció"
    ],
    "detailUrls": {}
   },
@@ -387,7 +247,7 @@
    "distributor": "Vertigo Média",
    "director": "Herendi Gábor",
    "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/61b391da-7a5c-4d37-b88c-abc8cee94007.png",
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/c275e639-dc87-4f35-8350-f21310ef2d76.png",
    "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118155824_ff1ka4jgb7b.jpg",
    "genres": [
     "vígjáték",
@@ -399,11 +259,58 @@
     "urania": "https://urania-nf.hu/film/karacsonyra-megjovok"
    }
   },
-  "kalapos macska": {
-   "id": "kalapos macska",
-   "title": "Kalapos Macska",
+  "dune harmadik resz": {
+   "id": "dune harmadik resz",
+   "title": "Dűne: Harmadik rész",
    "titles": [
-    "Kalapos Macska"
+    "Dune: Part Three",
+    "Dűne - Harmadik rész",
+    "Dűne: Harmadik rész"
+   ],
+   "sources": {
+    "originalTitle": "mom",
+    "year": "mom",
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "distributor": "urania",
+    "director": "etele",
+    "posterUrl": "etele",
+    "stillUrl": "urania"
+   },
+   "conflicts": {
+    "runtimeMin": [
+     {
+      "cinemaId": "gobuda",
+      "value": 140
+     }
+    ]
+   },
+   "originalTitle": "Dune: Part Three",
+   "year": 2026,
+   "runtimeMin": 150,
+   "ageRating": "16",
+   "distributor": "InterCom",
+   "director": "Denis Villeneuve",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/ef5de87a-a135-4c17-aefc-55c67c15513a.jpg",
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118135826_cg7cb1f2tar.jpg",
+   "genres": [
+    "sci-fi",
+    "akció",
+    "dráma",
+    "kaland"
+   ],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/dune-harmadik-resz",
+    "mom": "https://cinemamom.hu/film/dune-harmadik-resz-1111",
+    "gobuda": "https://gobudamozi.hu/film/dune-harmadik-resz-946"
+   }
+  },
+  "a csiga es a balna": {
+   "id": "a csiga es a balna",
+   "title": "A csiga és a bálna",
+   "titles": [
+    "A csiga és a bálna"
    ],
    "sources": {
     "runtimeMin": "etele",
@@ -413,12 +320,84 @@
    },
    "originalTitle": null,
    "year": null,
-   "runtimeMin": 107,
+   "runtimeMin": 27,
+   "ageRating": "KN",
+   "distributor": null,
+   "director": "Max Lang, Daniel Snaddon",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/6c24bddb-0661-4d4c-acdc-14f79465fac5.jpg",
+   "stillUrl": null,
+   "genres": [
+    "animáció"
+   ],
+   "detailUrls": {}
+  },
+  "bosszuallok doctor doom ebredese": {
+   "id": "bosszuallok doctor doom ebredese",
+   "title": "Bosszúállók: Doctor Doom ébredése",
+   "titles": [
+    "Avengers: Doomsday",
+    "Bosszúállók: Doctor Doom ébredése"
+   ],
+   "sources": {
+    "originalTitle": "mom",
+    "year": "mom",
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "director": "etele",
+    "posterUrl": "etele"
+   },
+   "conflicts": {
+    "runtimeMin": [
+     {
+      "cinemaId": "mom",
+      "value": 150
+     },
+     {
+      "cinemaId": "gobuda",
+      "value": 150
+     }
+    ]
+   },
+   "originalTitle": "Avengers: Doomsday",
+   "year": 2026,
+   "runtimeMin": 151,
+   "ageRating": "16",
+   "distributor": null,
+   "director": "Anthony Russo, Joe Russo",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/a43462c3-4ed0-48c1-8b1d-79420d1afcf6.png",
+   "stillUrl": null,
+   "genres": [
+    "fantasztikus",
+    "kaland",
+    "akció",
+    "sci-fi"
+   ],
+   "detailUrls": {
+    "gobuda": "https://gobudamozi.hu/film/bosszuallok-doctor-doom-ebredese-959",
+    "mom": "https://cinemamom.hu/film/bosszuallok-doctor-doom-ebredese-1119"
+   }
+  },
+  "boszi a seprunyelen": {
+   "id": "boszi a seprunyelen",
+   "title": "Boszi a seprűnyélen",
+   "titles": [
+    "Boszi a seprűnyélen"
+   ],
+   "sources": {
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "posterUrl": "etele"
+   },
+   "originalTitle": null,
+   "year": null,
+   "runtimeMin": 25,
    "ageRating": "6",
    "distributor": null,
-   "director": "Alessandro Carloni",
+   "director": null,
    "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/600dd9a4-21c3-4d3c-bddc-c97132f7f6d7.PNG",
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/f71080e2-0ace-4bb3-add0-1e7d423bd92b.jpg",
    "stillUrl": null,
    "genres": [
     "animáció",
@@ -456,7 +435,7 @@
    "distributor": "InterCom",
    "director": "Dyga Zsombor",
    "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/16b4eeb0-0288-439a-847d-327d9cd0c510.PNG",
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/4e10ad96-f6e2-440d-a56b-ac9e74a373da.PNG",
    "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261026112240_6np4qn6qp9f.jpg",
    "genres": [
     "vígjáték",
@@ -466,6 +445,394 @@
    "detailUrls": {
     "urania": "https://urania-nf.hu/film/hogyan-tudnek-elni-nelkuled-2-",
     "gobuda": "https://gobudamozi.hu/film/hogyan-tudnek-elni-nelkuled-2-923"
+   }
+  },
+  "zog a sarkany": {
+   "id": "zog a sarkany",
+   "title": "Zog, a sárkány",
+   "titles": [
+    "Zog, a sárkány"
+   ],
+   "sources": {
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "director": "etele",
+    "posterUrl": "etele"
+   },
+   "originalTitle": null,
+   "year": null,
+   "runtimeMin": 27,
+   "ageRating": "KN",
+   "distributor": null,
+   "director": "Max Lang, Daniel Snaddon",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/6e81bdf6-4c50-4e20-a150-ae0003576e60.jpg",
+   "stillUrl": null,
+   "genres": [
+    "animáció"
+   ],
+   "detailUrls": {}
+  },
+  "hexe a varazslat birodalma": {
+   "id": "hexe a varazslat birodalma",
+   "title": "Hexe - A varázslat birodalma",
+   "titles": [
+    "Hexe - A varázslat birodalma"
+   ],
+   "sources": {
+    "originalTitle": "mom",
+    "year": "mom",
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "director": "etele",
+    "posterUrl": "etele"
+   },
+   "conflicts": {
+    "director": [
+     {
+      "cinemaId": "mom",
+      "value": "Fawn Veerasunthorn, Jason Hand"
+     },
+     {
+      "cinemaId": "gobuda",
+      "value": "Fawn Veerasunthorn, Jason Hand"
+     }
+    ]
+   },
+   "originalTitle": "Hexed",
+   "year": 2026,
+   "runtimeMin": 105,
+   "ageRating": "12",
+   "distributor": null,
+   "director": "Jason Hand",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/284b1d88-885f-473e-a435-e90e89b882aa.png",
+   "stillUrl": null,
+   "genres": [
+    "animáció",
+    "kaland",
+    "vígjáték"
+   ],
+   "detailUrls": {
+    "gobuda": "https://gobudamozi.hu/film/hexe-a-varazslat-birodalma-954",
+    "mom": "https://cinemamom.hu/film/hexe-a-varazslat-birodalma-1115"
+   }
+  },
+  "menyemre utok": {
+   "id": "menyemre utok",
+   "title": "Menyemre ütök",
+   "titles": [
+    "Menyemre ütök"
+   ],
+   "sources": {
+    "originalTitle": "gobuda",
+    "year": "gobuda",
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "director": "etele",
+    "posterUrl": "etele"
+   },
+   "originalTitle": "Focker In-Law",
+   "year": 2026,
+   "runtimeMin": 105,
+   "ageRating": "12",
+   "distributor": null,
+   "director": "John Hamburg",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/b5c7a88f-5967-4c87-b9a8-d3c6f4045d3b.png",
+   "stillUrl": null,
+   "genres": [
+    "vígjáték"
+   ],
+   "detailUrls": {
+    "gobuda": "https://gobudamozi.hu/film/menyemre-utok-953"
+   }
+  },
+  "kalapos macska": {
+   "id": "kalapos macska",
+   "title": "Kalapos Macska",
+   "titles": [
+    "Kalapos Macska"
+   ],
+   "sources": {
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "director": "etele",
+    "posterUrl": "etele"
+   },
+   "originalTitle": null,
+   "year": null,
+   "runtimeMin": 107,
+   "ageRating": "6",
+   "distributor": null,
+   "director": "Alessandro Carloni",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/df15f4fa-2a00-45b7-a28b-4d9893ed25c2.PNG",
+   "stillUrl": null,
+   "genres": [
+    "animáció",
+    "családi"
+   ],
+   "detailUrls": {}
+  },
+  "a nulladik ev krisztus szuletese": {
+   "id": "a nulladik ev krisztus szuletese",
+   "title": "A nulladik év: Krisztus születése",
+   "titles": [
+    "A nulladik év: Krisztus születése"
+   ],
+   "sources": {
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "director": "etele",
+    "posterUrl": "etele"
+   },
+   "originalTitle": null,
+   "year": null,
+   "runtimeMin": 115,
+   "ageRating": "16",
+   "distributor": null,
+   "director": "Alejandro Monteverde",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/4a00ea75-08b8-497a-a28b-602e8a32df8a.png",
+   "stillUrl": null,
+   "genres": [
+    "dráma",
+    "thriller"
+   ],
+   "detailUrls": {}
+  },
+  "az ehezok viadala az aratas hajnala": {
+   "id": "az ehezok viadala az aratas hajnala",
+   "title": "Az éhezők viadala: Az aratás hajnala",
+   "titles": [
+    "Az éhezők viadala: Az aratás hajnala"
+   ],
+   "sources": {
+    "originalTitle": "gobuda",
+    "year": "gobuda",
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "director": "etele",
+    "posterUrl": "etele"
+   },
+   "conflicts": {
+    "runtimeMin": [
+     {
+      "cinemaId": "gobuda",
+      "value": 150
+     }
+    ]
+   },
+   "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+   "year": 2026,
+   "runtimeMin": 158,
+   "ageRating": "16",
+   "distributor": null,
+   "director": "Francis Lawrence",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/54165ef3-1557-4bea-bb2c-c9f3b82d3bc7.jpg",
+   "stillUrl": null,
+   "genres": [
+    "kaland",
+    "akció",
+    "dráma",
+    "sci-fi"
+   ],
+   "detailUrls": {
+    "gobuda": "https://gobudamozi.hu/film/az-ehezok-viadala-az-aratas-hajnala-924"
+   }
+  },
+  "behemoth": {
+   "id": "behemoth",
+   "title": "Behemoth!",
+   "titles": [
+    "Behemoth!"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "distributor": "urania",
+    "director": "etele",
+    "posterUrl": "etele",
+    "stillUrl": "urania"
+   },
+   "conflicts": {
+    "runtimeMin": [
+     {
+      "cinemaId": "urania",
+      "value": 127
+     }
+    ]
+   },
+   "originalTitle": "Behemoth!",
+   "year": 2026,
+   "runtimeMin": 124,
+   "ageRating": "16",
+   "distributor": "Forum Hungary",
+   "director": "Tony Gilroy",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/dbc1bc72-2b67-4392-a13c-6b64cf7a8649.png",
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261130164946_75hkh0hrym6.jpg",
+   "genres": [
+    "dráma"
+   ],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/behemoth-"
+   }
+  },
+  "moulin": {
+   "id": "moulin",
+   "title": "Moulin",
+   "titles": [
+    "Moulin"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Moulin",
+   "year": 2026,
+   "runtimeMin": 130,
+   "ageRating": "16",
+   "distributor": "ADS Service",
+   "director": "Nemes László",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261029134929_gj0x15ckt3u.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/moulin"
+   }
+  },
+  "en jatszom rockyt": {
+   "id": "en jatszom rockyt",
+   "title": "Én játszom Rockyt",
+   "titles": [
+    "Én játszom Rockyt"
+   ],
+   "sources": {
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "director": "etele",
+    "posterUrl": "etele"
+   },
+   "originalTitle": null,
+   "year": null,
+   "runtimeMin": 128,
+   "ageRating": "12",
+   "distributor": null,
+   "director": "Peter Farrelly",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/4df13c40-f7f2-4e33-84c5-af9b5b0c9fdc.png",
+   "stillUrl": null,
+   "genres": [
+    "életrajz",
+    "dráma"
+   ],
+   "detailUrls": {}
+  },
+  "analog szerelem": {
+   "id": "analog szerelem",
+   "title": "Analóg szerelem",
+   "titles": [
+    "Analóg szerelem"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Juste une illusion",
+   "year": 2026,
+   "runtimeMin": 114,
+   "ageRating": "12",
+   "distributor": "Budapest Film",
+   "director": "Éric Toledano, Olivier Nakache",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261030144123_0myrc3k1g89.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/analog-szerelem"
+   }
+  },
+  "alattunk dobog": {
+   "id": "alattunk dobog",
+   "title": "Alattunk dobog",
+   "titles": [
+    "Alattunk dobog"
+   ],
+   "sources": {
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "cirko"
+   },
+   "conflicts": {
+    "year": [
+     {
+      "cinemaId": "cirko",
+      "value": 2026
+     }
+    ]
+   },
+   "originalTitle": null,
+   "year": 2025,
+   "runtimeMin": 80,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Timár Sára",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4431&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/alattunk-dobog/1252/",
+    "urania": "https://urania-nf.hu/film/alattunk-dobog"
+   }
+  },
+  "rose": {
+   "id": "rose",
+   "title": "Rose",
+   "titles": [
+    "Rose"
+   ],
+   "sources": {
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "originalTitle": "Rose",
+   "year": 2026,
+   "runtimeMin": 94,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Markus Schleinzer",
+   "imdbId": "tt25399154",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4351&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/rose/1239/"
    }
   },
   "szep uj szerelem": {
@@ -507,173 +874,6 @@
     "urania": "https://urania-nf.hu/film/szep-uj-szerelem"
    }
   },
-  "rose": {
-   "id": "rose",
-   "title": "Rose",
-   "titles": [
-    "Rose"
-   ],
-   "sources": {
-    "originalTitle": "cirko",
-    "year": "cirko",
-    "runtimeMin": "cirko",
-    "ageRating": "cirko",
-    "distributor": "cirko",
-    "director": "cirko",
-    "imdbId": "cirko",
-    "stillUrl": "cirko"
-   },
-   "originalTitle": "Rose",
-   "year": 2026,
-   "runtimeMin": 94,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Markus Schleinzer",
-   "imdbId": "tt25399154",
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4351&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/rose/1239/"
-   }
-  },
-  "a szabadsag ara": {
-   "id": "a szabadsag ara",
-   "title": "A szabadság ára",
-   "titles": [
-    "A szabadság ára"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "The Weight",
-   "year": 2026,
-   "runtimeMin": 113,
-   "ageRating": "16",
-   "distributor": "ADS Service",
-   "director": "Padraic McKinley",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118162018_ambep5zh4hn.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-szabadsag-ara"
-   }
-  },
-  "az ehezok viadala az aratas hajnala": {
-   "id": "az ehezok viadala az aratas hajnala",
-   "title": "Az éhezők viadala: Az aratás hajnala",
-   "titles": [
-    "Az éhezők viadala: Az aratás hajnala"
-   ],
-   "sources": {
-    "originalTitle": "gobuda",
-    "year": "gobuda",
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "director": "etele",
-    "posterUrl": "etele"
-   },
-   "conflicts": {
-    "runtimeMin": [
-     {
-      "cinemaId": "gobuda",
-      "value": 150
-     }
-    ]
-   },
-   "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-   "year": 2026,
-   "runtimeMin": 158,
-   "ageRating": "16",
-   "distributor": null,
-   "director": "Francis Lawrence",
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/30d7dd8b-6071-4629-86e6-535d0b3ead64.jpg",
-   "stillUrl": null,
-   "genres": [
-    "kaland",
-    "akció",
-    "dráma",
-    "sci-fi"
-   ],
-   "detailUrls": {
-    "gobuda": "https://gobudamozi.hu/film/az-ehezok-viadala-az-aratas-hajnala-924"
-   }
-  },
-  "alattunk dobog": {
-   "id": "alattunk dobog",
-   "title": "Alattunk dobog",
-   "titles": [
-    "Alattunk dobog"
-   ],
-   "sources": {
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "cirko"
-   },
-   "conflicts": {
-    "year": [
-     {
-      "cinemaId": "cirko",
-      "value": 2026
-     }
-    ]
-   },
-   "originalTitle": null,
-   "year": 2025,
-   "runtimeMin": 80,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Timár Sára",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4431&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/alattunk-dobog/1252/",
-    "urania": "https://urania-nf.hu/film/alattunk-dobog"
-   }
-  },
-  "menyemre utok": {
-   "id": "menyemre utok",
-   "title": "Menyemre ütök",
-   "titles": [
-    "Menyemre ütök"
-   ],
-   "sources": {
-    "originalTitle": "gobuda",
-    "year": "gobuda",
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "director": "etele",
-    "posterUrl": "etele"
-   },
-   "originalTitle": "Focker In-Law",
-   "year": 2026,
-   "runtimeMin": 105,
-   "ageRating": "12",
-   "distributor": null,
-   "director": "John Hamburg",
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/f9ea5966-2f09-4e8e-8162-a07c3f25e941.png",
-   "stillUrl": null,
-   "genres": [
-    "vígjáték"
-   ],
-   "detailUrls": {
-    "gobuda": "https://gobudamozi.hu/film/menyemre-utok-953"
-   }
-  },
   "parhuzamos tortenetek": {
    "id": "parhuzamos tortenetek",
    "title": "Párhuzamos történetek",
@@ -704,6 +904,35 @@
     "cirko": "https://www.cirkogejzir.hu/filmek/parhuzamos-tortenetek/1234/"
    }
   },
+  "harom nap szeptemberben": {
+   "id": "harom nap szeptemberben",
+   "title": "Három nap szeptemberben",
+   "titles": [
+    "Három nap szeptemberben"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "3 zile în septembrie",
+   "year": 2026,
+   "runtimeMin": 77,
+   "ageRating": "16",
+   "distributor": "Mozinet",
+   "director": "Tudor Giurgiu",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118161333_p28ns3hengb.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/harom-nap-szeptemberben"
+   }
+  },
   "egy szobalany naploja": {
    "id": "egy szobalany naploja",
    "title": "Egy szobalány naplója",
@@ -732,375 +961,6 @@
    "genres": [],
    "detailUrls": {
     "cirko": "https://www.cirkogejzir.hu/filmek/egy-szobalany-naploja/1255/"
-   }
-  },
-  "celluloid nights by cinema niche in bruges": {
-   "id": "celluloid nights by cinema niche in bruges",
-   "title": "Celluloid Nights by Cinema Niche: In Bruges",
-   "titles": [
-    "Celluloid Nights by Cinema Niche: In Bruges"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "In Bruges",
-   "year": 2008,
-   "runtimeMin": 107,
-   "ageRating": "18",
-   "distributor": null,
-   "director": "Martin McDonagh",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261112141835_9qt6gxptuh1.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/celluloid-nights-by-cinema-niche-in-bruges"
-   }
-  },
-  "argentin tortenetek": {
-   "id": "argentin tortenetek",
-   "title": "Argentin történetek",
-   "titles": [
-    "Argentin történetek"
-   ],
-   "sources": {
-    "originalTitle": "cirko",
-    "year": "cirko",
-    "runtimeMin": "cirko",
-    "ageRating": "cirko",
-    "distributor": "cirko",
-    "director": "cirko",
-    "imdbId": "cirko",
-    "stillUrl": "cirko"
-   },
-   "originalTitle": "Homo Argentum",
-   "year": 2025,
-   "runtimeMin": 98,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Mariano Cohn és Gastón Duprat",
-   "imdbId": "tt34996428",
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4258&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/"
-   }
-  },
-  "verapo 2": {
-   "id": "verapo 2",
-   "title": "Vérapó 2.",
-   "titles": [
-    "Vérapó 2."
-   ],
-   "sources": {
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "director": "etele",
-    "posterUrl": "etele"
-   },
-   "originalTitle": null,
-   "year": null,
-   "runtimeMin": 111,
-   "ageRating": "18",
-   "distributor": null,
-   "director": "Tommy Wirkola",
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/2d7f2728-7919-4ac4-beb4-c8a7aa0eabad.png",
-   "stillUrl": null,
-   "genres": [
-    "vígjáték"
-   ],
-   "detailUrls": {}
-  },
-  "foldszint": {
-   "id": "foldszint",
-   "title": "Földszint",
-   "titles": [
-    "Földszint"
-   ],
-   "sources": {
-    "year": "cirko",
-    "runtimeMin": "cirko",
-    "ageRating": "cirko",
-    "distributor": "cirko",
-    "director": "cirko",
-    "imdbId": "cirko",
-    "stillUrl": "cirko"
-   },
-   "originalTitle": null,
-   "year": 2026,
-   "runtimeMin": 107,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Reisz Gábor",
-   "imdbId": "tt42685861",
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4327&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/foldszint/1233/"
-   }
-  },
-  "kvirtek es kvartok": {
-   "id": "kvirtek es kvartok",
-   "title": "Kvirtek és kvartok",
-   "titles": [
-    "Kvirtek és kvartok"
-   ],
-   "sources": {
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "posterUrl": "etele"
-   },
-   "originalTitle": null,
-   "year": null,
-   "runtimeMin": 26,
-   "ageRating": "KN",
-   "distributor": null,
-   "director": null,
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/9bb2f667-4e28-4769-bf09-07c1747598d1.png",
-   "stillUrl": null,
-   "genres": [
-    "animáció"
-   ],
-   "detailUrls": {}
-  },
-  "a csiga es a balna": {
-   "id": "a csiga es a balna",
-   "title": "A csiga és a bálna",
-   "titles": [
-    "A csiga és a bálna"
-   ],
-   "sources": {
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "director": "etele",
-    "posterUrl": "etele"
-   },
-   "originalTitle": null,
-   "year": null,
-   "runtimeMin": 27,
-   "ageRating": "KN",
-   "distributor": null,
-   "director": "Max Lang, Daniel Snaddon",
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/8f93c556-0329-4275-bb93-a5ea6dcce92d.jpg",
-   "stillUrl": null,
-   "genres": [
-    "animáció"
-   ],
-   "detailUrls": {}
-  },
-  "macskazene": {
-   "id": "macskazene",
-   "title": "Macskazene",
-   "titles": [
-    "Macskazene"
-   ],
-   "sources": {
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "posterUrl": "etele"
-   },
-   "originalTitle": null,
-   "year": null,
-   "runtimeMin": 25,
-   "ageRating": "KN",
-   "distributor": null,
-   "director": null,
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/4c14975c-d774-4f7a-b71e-ed6afd87afe1.png",
-   "stillUrl": null,
-   "genres": [
-    "animáció"
-   ],
-   "detailUrls": {}
-  },
-  "zog a sarkany": {
-   "id": "zog a sarkany",
-   "title": "Zog, a sárkány",
-   "titles": [
-    "Zog, a sárkány"
-   ],
-   "sources": {
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "director": "etele",
-    "posterUrl": "etele"
-   },
-   "originalTitle": null,
-   "year": null,
-   "runtimeMin": 27,
-   "ageRating": "KN",
-   "distributor": null,
-   "director": "Max Lang, Daniel Snaddon",
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/887cad6f-bb3e-4381-984b-e7dbec513767.jpg",
-   "stillUrl": null,
-   "genres": [
-    "animáció"
-   ],
-   "detailUrls": {}
-  },
-  "a nulladik ev krisztus szuletese": {
-   "id": "a nulladik ev krisztus szuletese",
-   "title": "A nulladik év: Krisztus születése",
-   "titles": [
-    "A nulladik év: Krisztus születése"
-   ],
-   "sources": {
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "director": "etele",
-    "posterUrl": "etele"
-   },
-   "originalTitle": null,
-   "year": null,
-   "runtimeMin": 115,
-   "ageRating": "16",
-   "distributor": null,
-   "director": "Alejandro Monteverde",
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/af448d1d-bfbc-4410-9aff-c9af465e7c1e.png",
-   "stillUrl": null,
-   "genres": [
-    "dráma",
-    "thriller"
-   ],
-   "detailUrls": {}
-  },
-  "behemoth": {
-   "id": "behemoth",
-   "title": "Behemoth!",
-   "titles": [
-    "Behemoth!"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "etele",
-    "ageRating": "etele",
-    "distributor": "urania",
-    "director": "etele",
-    "posterUrl": "etele",
-    "stillUrl": "urania"
-   },
-   "conflicts": {
-    "runtimeMin": [
-     {
-      "cinemaId": "urania",
-      "value": 127
-     }
-    ]
-   },
-   "originalTitle": "Behemoth!",
-   "year": 2026,
-   "runtimeMin": 124,
-   "ageRating": "16",
-   "distributor": "Forum Hungary",
-   "director": "Tony Gilroy",
-   "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/3937ad6f-2ff8-4500-be7b-c359ad43e3da.png",
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261130164946_75hkh0hrym6.jpg",
-   "genres": [
-    "dráma"
-   ],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/behemoth-"
-   }
-  },
-  "moulin": {
-   "id": "moulin",
-   "title": "Moulin",
-   "titles": [
-    "Moulin"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Moulin",
-   "year": 2026,
-   "runtimeMin": 130,
-   "ageRating": "16",
-   "distributor": "ADS Service",
-   "director": "Nemes László",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261029134929_gj0x15ckt3u.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/moulin"
-   }
-  },
-  "analog szerelem": {
-   "id": "analog szerelem",
-   "title": "Analóg szerelem",
-   "titles": [
-    "Analóg szerelem"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Juste une illusion",
-   "year": 2026,
-   "runtimeMin": 114,
-   "ageRating": "12",
-   "distributor": "Budapest Film",
-   "director": "Éric Toledano, Olivier Nakache",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261030144123_0myrc3k1g89.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/analog-szerelem"
-   }
-  },
-  "harom nap szeptemberben": {
-   "id": "harom nap szeptemberben",
-   "title": "Három nap szeptemberben",
-   "titles": [
-    "Három nap szeptemberben"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "3 zile în septembrie",
-   "year": 2026,
-   "runtimeMin": 77,
-   "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "Tudor Giurgiu",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118161333_p28ns3hengb.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/harom-nap-szeptemberben"
    }
   },
   "mindent lathattok": {
@@ -1164,6 +1024,112 @@
     "urania": "https://urania-nf.hu/film/vadlo-kilenc"
    }
   },
+  "argentin tortenetek": {
+   "id": "argentin tortenetek",
+   "title": "Argentin történetek",
+   "titles": [
+    "Argentin történetek"
+   ],
+   "sources": {
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "originalTitle": "Homo Argentum",
+   "year": 2025,
+   "runtimeMin": 98,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Mariano Cohn és Gastón Duprat",
+   "imdbId": "tt34996428",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4258&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/"
+   }
+  },
+  "verapo 2": {
+   "id": "verapo 2",
+   "title": "Vérapó 2.",
+   "titles": [
+    "Vérapó 2."
+   ],
+   "sources": {
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "director": "etele",
+    "posterUrl": "etele"
+   },
+   "originalTitle": null,
+   "year": null,
+   "runtimeMin": 111,
+   "ageRating": "18",
+   "distributor": null,
+   "director": "Tommy Wirkola",
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/6279bb53-30b4-40c3-a6a7-cc4a6765e061.png",
+   "stillUrl": null,
+   "genres": [
+    "vígjáték"
+   ],
+   "detailUrls": {}
+  },
+  "kvirtek es kvartok": {
+   "id": "kvirtek es kvartok",
+   "title": "Kvirtek és kvartok",
+   "titles": [
+    "Kvirtek és kvartok"
+   ],
+   "sources": {
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "posterUrl": "etele"
+   },
+   "originalTitle": null,
+   "year": null,
+   "runtimeMin": 26,
+   "ageRating": "KN",
+   "distributor": null,
+   "director": null,
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/8317714f-ad7a-46b2-92d5-19025a807e0c.png",
+   "stillUrl": null,
+   "genres": [
+    "animáció"
+   ],
+   "detailUrls": {}
+  },
+  "macskazene": {
+   "id": "macskazene",
+   "title": "Macskazene",
+   "titles": [
+    "Macskazene"
+   ],
+   "sources": {
+    "runtimeMin": "etele",
+    "ageRating": "etele",
+    "posterUrl": "etele"
+   },
+   "originalTitle": null,
+   "year": null,
+   "runtimeMin": 25,
+   "ageRating": "KN",
+   "distributor": null,
+   "director": null,
+   "imdbId": null,
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/eba2fa87-f610-454c-8e5d-68b2de51291e.png",
+   "stillUrl": null,
+   "genres": [
+    "animáció"
+   ],
+   "detailUrls": {}
+  },
   "angry birds 3 a film": {
    "id": "angry birds 3 a film",
    "title": "Angry Birds 3 - A film",
@@ -1194,7 +1160,7 @@
    "distributor": null,
    "director": "John Rice",
    "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/8c660d54-2f6f-430a-84c8-12214b77121d.png",
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/239f2093-6575-4dbb-9125-bed892d4e654.png",
    "stillUrl": null,
    "genres": [
     "animáció"
@@ -1510,6 +1476,35 @@
     "cirko": "https://www.cirkogejzir.hu/filmek/tokeletes-napok/907/"
    }
   },
+  "foldszint": {
+   "id": "foldszint",
+   "title": "Földszint",
+   "titles": [
+    "Földszint"
+   ],
+   "sources": {
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "originalTitle": null,
+   "year": 2026,
+   "runtimeMin": 107,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Reisz Gábor",
+   "imdbId": "tt42685861",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4327&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/foldszint/1233/"
+   }
+  },
   "jegesmaci baratai babszinhaz": {
    "id": "jegesmaci baratai babszinhaz",
    "title": "Jegesmaci barátai bábszínház",
@@ -1593,6 +1588,35 @@
    "genres": [],
    "detailUrls": {
     "cirko": "https://www.cirkogejzir.hu/filmek/szerelmem-marokko/1177/"
+   }
+  },
+  "a szabadsag ara": {
+   "id": "a szabadsag ara",
+   "title": "A szabadság ára",
+   "titles": [
+    "A szabadság ára"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "The Weight",
+   "year": 2026,
+   "runtimeMin": 113,
+   "ageRating": "16",
+   "distributor": "ADS Service",
+   "director": "Padraic McKinley",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118162018_ambep5zh4hn.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/a-szabadsag-ara"
    }
   },
   "wildwood a tiltott vadon": {
@@ -1973,7 +1997,7 @@
    "distributor": null,
    "director": "Jake Kasdan",
    "imdbId": null,
-   "posterUrl": "https://api.etelecinema.hu/storage/movies/23eeefed-d953-4a3d-98cb-28848132dedc.png",
+   "posterUrl": "https://api.etelecinema.hu/storage/movies/0c8b035d-d6d5-495c-85d1-ac82e61f224d.png",
    "stillUrl": null,
    "genres": [
     "kaland",
@@ -2653,67 +2677,78 @@
    "detailUrls": {
     "urania": "https://urania-nf.hu/film/club-kid"
    }
+  },
+  "sarga boritekok premier elotti vetites es beszelgetes": {
+   "id": "sarga boritekok premier elotti vetites es beszelgetes",
+   "title": "Sárga borítékok | Premier előtti vetítés és beszélgetés",
+   "titles": [
+    "Sárga borítékok | Premier előtti vetítés és beszélgetés"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Gelbe Briefe",
+   "year": 2026,
+   "runtimeMin": 127,
+   "ageRating": "16",
+   "distributor": "Mozinet",
+   "director": "Ilker Çatak",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261217131615_js3basva335.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/sarga-boritekok-premier-elotti-vetites-es-beszelgetes"
+   }
+  },
+  "celluloid nights by cinema niche haz a sziklak alatt": {
+   "id": "celluloid nights by cinema niche haz a sziklak alatt",
+   "title": "Celluloid Nights by Cinema Niche: Ház a sziklák alatt",
+   "titles": [
+    "Celluloid Nights by Cinema Niche: Ház a sziklák alatt"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Ház a sziklák alatt",
+   "year": 1958,
+   "runtimeMin": 96,
+   "ageRating": "12",
+   "distributor": null,
+   "director": "Makk Károly",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261217175459_4vghwmbayrk.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/celluloid-nights-by-cinema-niche-haz-a-sziklak-alatt"
+   }
   }
  },
  "showtimes": [
   {
-   "id": "etele:0876b897-649c-4dbe-9253-804d74d6aa74",
+   "id": "etele:3387cc5a-da64-4a7c-833d-74a320a8aecc",
    "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T14:15:00+01:00",
-   "hall": "19. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/0876b897-649c-4dbe-9253-804d74d6aa74",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null,
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "etele:85b87d31-a93d-47ac-a720-68689dc4aa96",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T14:30:00+01:00",
-   "hall": "13. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/85b87d31-a93d-47ac-a720-68689dc4aa96",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null,
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "etele:2cbb71c6-33c1-4de7-bcf7-9afc582b100c",
-   "cinemaId": "etele",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-17T15:00:00+01:00",
+   "rawTitle": "Zog és a repülő doktorok",
+   "title": "Zog és a repülő doktorok",
+   "startsAt": "2026-12-18T09:00:00+01:00",
    "hall": "9. Terem",
    "lang": "DUB",
    "formats": [
     "2D"
    ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/2cbb71c6-33c1-4de7-bcf7-9afc582b100c",
+   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/3387cc5a-da64-4a7c-833d-74a320a8aecc",
    "soldOut": null,
    "prices": null,
    "extra": {
@@ -2727,2329 +2762,7 @@
     "label": "KIDS termi jegy",
     "basis": "cinema"
    },
-   "filmId": "hexe a varazslat birodalma"
-  },
-  {
-   "id": "etele:517d6bf3-27c7-45af-9ca9-1efd09fd2a4b",
-   "cinemaId": "etele",
-   "rawTitle": "Én játszom Rockyt",
-   "title": "Én játszom Rockyt",
-   "startsAt": "2026-12-17T15:00:00+01:00",
-   "hall": "7. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/517d6bf3-27c7-45af-9ca9-1efd09fd2a4b",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "en jatszom rockyt"
-  },
-  {
-   "id": "etele:97a6d78f-ee7b-4ee4-81ca-19954660a1b9",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T15:00:00+01:00",
-   "hall": "3. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/97a6d78f-ee7b-4ee4-81ca-19954660a1b9",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "gobuda:34778",
-   "cinemaId": "gobuda",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T15:00:00+01:00",
-   "hall": "3",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34778",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "etele:61af6ca3-8407-4e76-817f-6f2a26381b52",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T15:15:00+01:00",
-   "hall": "1. Terem",
-   "lang": "OV",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/61af6ca3-8407-4e76-817f-6f2a26381b52",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "etele:ddfa4b4d-5556-478b-99bd-be8f77a0b0f3",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T15:15:00+01:00",
-   "hall": "11. Terem Galéria",
-   "lang": "OV",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ddfa4b4d-5556-478b-99bd-be8f77a0b0f3",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "gobuda:35024",
-   "cinemaId": "gobuda",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T15:15:00+01:00",
-   "hall": "6",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/35024",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "mom:27459",
-   "cinemaId": "mom",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T15:15:00+01:00",
-   "hall": "3",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27459",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "etele:bb18caea-a6bd-4580-bae3-ccf42d85bdcb",
-   "cinemaId": "etele",
-   "rawTitle": "Kalapos Macska",
-   "title": "Kalapos Macska",
-   "startsAt": "2026-12-17T15:30:00+01:00",
-   "hall": "10. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/bb18caea-a6bd-4580-bae3-ccf42d85bdcb",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   },
-   "filmId": "kalapos macska"
-  },
-  {
-   "id": "etele:224d0652-c6e7-407c-9704-ea835f77d255",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T15:30:00+01:00",
-   "hall": "2. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D",
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/224d0652-c6e7-407c-9704-ea835f77d255",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "IV 2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "etele:d61556f9-c358-4c7c-a090-6123e02db35b",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T15:30:00+01:00",
-   "hall": "12. Terem Galéria",
-   "lang": "DUB",
-   "formats": [
-    "2D",
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d61556f9-c358-4c7c-a090-6123e02db35b",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "IV 2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "urania:1553231",
-   "cinemaId": "urania",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-17T15:30:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/hogyan-tudnek-elni-nelkuled-2--200757/1553231",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés vígjáték, 116 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
-  },
-  {
-   "id": "cirko:48599",
-   "cinemaId": "cirko",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
-   "startsAt": "2026-12-17T15:45:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48599",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
-    "filmPath": "/filmek/szep-uj-szerelem/1258/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "szep uj szerelem"
-  },
-  {
-   "id": "cirko:48606",
-   "cinemaId": "cirko",
-   "rawTitle": "Rose",
-   "title": "Rose",
-   "startsAt": "2026-12-17T15:45:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48606",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Rose, fekete-fehér osztrák-német kosztümös filmdráma, német nyelven, magyar felirattal, Markus Schleinzer, 94'",
-    "filmPath": "/filmek/rose/1239/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "rose"
-  },
-  {
-   "id": "etele:3ae512e1-13b5-4ca1-b55d-fd338c721030",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T15:45:00+01:00",
-   "hall": "18. Terem",
-   "lang": "OV",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/3ae512e1-13b5-4ca1-b55d-fd338c721030",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": null,
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "gobuda:35076",
-   "cinemaId": "gobuda",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-17T15:45:00+01:00",
-   "hall": "5",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/35076",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "hexe a varazslat birodalma"
-  },
-  {
-   "id": "mom:27358",
-   "cinemaId": "mom",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T15:45:00+01:00",
-   "hall": "4",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27358",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "urania:1553162",
-   "cinemaId": "urania",
-   "rawTitle": "A szabadság ára",
-   "title": "A szabadság ára",
-   "startsAt": "2026-12-17T15:45:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-szabadsag-ara-201056/1553162",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "The Weight kanadai-amerikai-német thriller, 113 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a szabadsag ara"
-  },
-  {
-   "id": "etele:51976305-4d56-4aeb-960a-85f2ac567f96",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T16:00:00+01:00",
-   "hall": "8. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/51976305-4d56-4aeb-960a-85f2ac567f96",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "etele:0faa43c4-f203-4ead-a84d-0ab02db3adbb",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T16:00:00+01:00",
-   "hall": "17. Terem",
-   "lang": "OV",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/0faa43c4-f203-4ead-a84d-0ab02db3adbb",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": null,
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "urania:1553125",
-   "cinemaId": "urania",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-17T16:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-200269/1553125",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1553184",
-   "cinemaId": "urania",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T16:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/karacsonyra-megjovok-200753/1553184",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar családi vígjáték, 90 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "etele:d9fa85f5-7635-427f-91d0-f5160591a10e",
-   "cinemaId": "etele",
-   "rawTitle": "Az éhezők viadala: Az aratás hajnala",
-   "title": "Az éhezők viadala: Az aratás hajnala",
-   "startsAt": "2026-12-17T16:15:00+01:00",
-   "hall": "6. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d9fa85f5-7635-427f-91d0-f5160591a10e",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az ehezok viadala az aratas hajnala"
-  },
-  {
-   "id": "mom:27128",
-   "cinemaId": "mom",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-17T16:15:00+01:00",
-   "hall": "5",
-   "lang": "DUB",
-   "formats": [
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27128",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált INFINITY VISION",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "cirko:48603",
-   "cinemaId": "cirko",
-   "rawTitle": "Alattunk dobog",
-   "title": "Alattunk dobog",
-   "startsAt": "2026-12-17T16:30:00+01:00",
-   "hall": null,
-   "lang": null,
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48603",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'",
-    "filmPath": "/filmek/alattunk-dobog/1252/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "alattunk dobog"
-  },
-  {
-   "id": "etele:18a22c43-14a1-4ac8-960b-88ddfe6cc400",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T16:45:00+01:00",
-   "hall": "5. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/18a22c43-14a1-4ac8-960b-88ddfe6cc400",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Pixel Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "etele:a80cfef4-f500-4113-beda-b81de6ac9fc0",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T16:45:00+01:00",
-   "hall": "16. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/a80cfef4-f500-4113-beda-b81de6ac9fc0",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null,
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "mom:27337",
-   "cinemaId": "mom",
-   "rawTitle": "Avengers: Doomsday - Original language with Hungarian subtitles",
-   "title": "Avengers: Doomsday",
-   "startsAt": "2026-12-17T16:45:00+01:00",
-   "hall": "2",
-   "lang": "OV",
-   "formats": [
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27337",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Feliratos (angol hang) 4K, INFINITY VISION",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "etele:a4c5f29a-330d-43a0-be4d-deb7647c1f27",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T17:00:00+01:00",
-   "hall": "3. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/a4c5f29a-330d-43a0-be4d-deb7647c1f27",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "etele:92020c1e-a6b4-41c1-b9dd-4d619d5373d7",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T17:00:00+01:00",
-   "hall": "4. Terem",
-   "lang": "OV",
-   "formats": [
-    "2D",
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/92020c1e-a6b4-41c1-b9dd-4d619d5373d7",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "",
-    "printType": "IV 2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "gobuda:34767",
-   "cinemaId": "gobuda",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T17:00:00+01:00",
-   "hall": "4",
-   "lang": "DUB",
-   "formats": [
-    "3D"
-   ],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34767",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált 3D",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "gobuda:35078",
-   "cinemaId": "gobuda",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-17T17:00:00+01:00",
-   "hall": "7",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/35078",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "menyemre utok"
-  },
-  {
-   "id": "etele:874aa657-6b4d-4445-8153-e1db0469e6a2",
-   "cinemaId": "etele",
-   "rawTitle": "Hexe - A varázslat birodalma",
-   "title": "Hexe - A varázslat birodalma",
-   "startsAt": "2026-12-17T17:15:00+01:00",
-   "hall": "9. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/874aa657-6b4d-4445-8153-e1db0469e6a2",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   },
-   "filmId": "hexe a varazslat birodalma"
-  },
-  {
-   "id": "etele:99639a0e-1f4e-4bc1-86ef-d532d21ff5e9",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T17:15:00+01:00",
-   "hall": "19. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/99639a0e-1f4e-4bc1-86ef-d532d21ff5e9",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null,
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "etele:20c2bc33-871e-405a-aad2-c93b69ab6c2f",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T17:30:00+01:00",
-   "hall": "13. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/20c2bc33-871e-405a-aad2-c93b69ab6c2f",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null,
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "gobuda:35025",
-   "cinemaId": "gobuda",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T17:30:00+01:00",
-   "hall": "6",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/35025",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "gobuda:34429",
-   "cinemaId": "gobuda",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-17T17:30:00+01:00",
-   "hall": "2",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34429",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "mom:27103",
-   "cinemaId": "mom",
-   "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
-   "title": "Dune: Part Three",
-   "startsAt": "2026-12-17T17:30:00+01:00",
-   "hall": "1",
-   "lang": "OV",
-   "formats": [
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27103",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Feliratos (angol hang) INFINITY VISION",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "cirko:48607",
-   "cinemaId": "cirko",
-   "rawTitle": "Párhuzamos történetek",
-   "title": "Párhuzamos történetek",
-   "startsAt": "2026-12-17T17:45:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48607",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Histoires parallèles / Parallel Tales, színes francia-olasz-belga-szaúd-arábiai-amerikai filmdráma, francia nyelven, magyar felirattal, Asghar Farhadi, 139'",
-    "filmPath": "/filmek/parhuzamos-tortenetek/1234/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "parhuzamos tortenetek"
-  },
-  {
-   "id": "etele:7eadd57d-beb9-4a9e-8a29-a6dd87318887",
-   "cinemaId": "etele",
-   "rawTitle": "Kalapos Macska",
-   "title": "Kalapos Macska",
-   "startsAt": "2026-12-17T17:45:00+01:00",
-   "hall": "10. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/7eadd57d-beb9-4a9e-8a29-a6dd87318887",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   },
-   "filmId": "kalapos macska"
-  },
-  {
-   "id": "etele:2e98d5d7-c578-4f44-851c-fd867e374e98",
-   "cinemaId": "etele",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-17T17:45:00+01:00",
-   "hall": "7. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/2e98d5d7-c578-4f44-851c-fd867e374e98",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
-  },
-  {
-   "id": "cirko:48501",
-   "cinemaId": "cirko",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
-   "startsAt": "2026-12-17T18:00:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48501",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
-    "filmPath": "/filmek/szep-uj-szerelem/1258/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "szep uj szerelem"
-  },
-  {
-   "id": "etele:5f1fab56-1e05-412f-9f48-1d6ca58d4259",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T18:00:00+01:00",
-   "hall": "8. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/5f1fab56-1e05-412f-9f48-1d6ca58d4259",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "gobuda:35062",
-   "cinemaId": "gobuda",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-17T18:00:00+01:00",
-   "hall": "5",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/35062",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
-  },
-  {
-   "id": "cirko:48604",
-   "cinemaId": "cirko",
-   "rawTitle": "Egy szobalány naplója",
-   "title": "Egy szobalány naplója",
-   "startsAt": "2026-12-17T18:15:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48604",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Le journal d'une femme de chambre / Diary of a Chambermaid, színes román-francia film, eredeti nyelven, magyar felirattal, Radu Jude, 94'",
-    "filmPath": "/filmek/egy-szobalany-naploja/1255/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "egy szobalany naploja"
-  },
-  {
-   "id": "etele:ebadc0b7-a17c-40eb-94ee-339a6487d804",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T18:15:00+01:00",
-   "hall": "1. Terem",
-   "lang": "OV",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ebadc0b7-a17c-40eb-94ee-339a6487d804",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "gobuda:34779",
-   "cinemaId": "gobuda",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T18:15:00+01:00",
-   "hall": "3",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34779",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "etele:d11153c9-521d-4901-8799-4183ca89488e",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T18:30:00+01:00",
-   "hall": "2. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D",
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d11153c9-521d-4901-8799-4183ca89488e",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "IV 2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "etele:94ee0560-8a16-412b-a8bc-d02e3297b0b1",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T18:30:00+01:00",
-   "hall": "12. Terem Galéria",
-   "lang": "DUB",
-   "formats": [
-    "2D",
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/94ee0560-8a16-412b-a8bc-d02e3297b0b1",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "IV 2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "etele:30e3f59c-8d20-4430-bfe8-148f1a370922",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T18:45:00+01:00",
-   "hall": "18. Terem",
-   "lang": "OV",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/30e3f59c-8d20-4430-bfe8-148f1a370922",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": null,
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "mom:27119",
-   "cinemaId": "mom",
-   "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
-   "title": "Dune: Part Three",
-   "startsAt": "2026-12-17T18:45:00+01:00",
-   "hall": "3",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27119",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Feliratos (angol hang)",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "etele:7d6ae9bf-e12e-46b9-aab4-3f1f80e2e2c3",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T19:00:00+01:00",
-   "hall": "3. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/7d6ae9bf-e12e-46b9-aab4-3f1f80e2e2c3",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "etele:4a2c6c43-4675-4380-823a-662f6a59328e",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T19:00:00+01:00",
-   "hall": "17. Terem",
-   "lang": "OV",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/4a2c6c43-4675-4380-823a-662f6a59328e",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": null,
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "urania:1534766",
-   "cinemaId": "urania",
-   "rawTitle": "Celluloid Nights by Cinema Niche: In Bruges",
-   "title": "Celluloid Nights by Cinema Niche: In Bruges",
-   "startsAt": "2026-12-17T19:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/celluloid-nights-by-cinema-niche-in-bruges-200012/1534766",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "In Bruges angol-amerikai vígjáték, 107 perc, 2008 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "celluloid nights by cinema niche in bruges"
-  },
-  {
-   "id": "etele:0737dea1-2e8a-40d7-beba-5074a2a058e4",
-   "cinemaId": "etele",
-   "rawTitle": "Menyemre ütök",
-   "title": "Menyemre ütök",
-   "startsAt": "2026-12-17T19:15:00+01:00",
-   "hall": "6. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/0737dea1-2e8a-40d7-beba-5074a2a058e4",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "menyemre utok"
-  },
-  {
-   "id": "gobuda:34420",
-   "cinemaId": "gobuda",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-17T19:15:00+01:00",
-   "hall": "7",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34420",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Feliratos (angol hang)",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "mom:27359",
-   "cinemaId": "mom",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T19:15:00+01:00",
-   "hall": "4",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27359",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "etele:4f756aba-a9af-4507-8410-6c0a462b953c",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T19:45:00+01:00",
-   "hall": "5. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/4f756aba-a9af-4507-8410-6c0a462b953c",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Pixel Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "gobuda:35026",
-   "cinemaId": "gobuda",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T19:45:00+01:00",
-   "hall": "6",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/35026",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "mom:27129",
-   "cinemaId": "mom",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-17T19:45:00+01:00",
-   "hall": "5",
-   "lang": "DUB",
-   "formats": [
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27129",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált INFINITY VISION",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "etele:07d591ef-a2ec-47c5-b3eb-2608d20e4bca",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T20:00:00+01:00",
-   "hall": "8. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/07d591ef-a2ec-47c5-b3eb-2608d20e4bca",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "etele:d9b751be-1719-4310-aa69-90f295c20959",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T20:00:00+01:00",
-   "hall": "16. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/d9b751be-1719-4310-aa69-90f295c20959",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null,
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "cirko:48605",
-   "cinemaId": "cirko",
-   "rawTitle": "Argentin történetek",
-   "title": "Argentin történetek",
-   "startsAt": "2026-12-17T20:15:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48605",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Homo Argentum, színes argentin vígjáték, spanyol nyelven, magyar felirattal, Mariano Cohn és Gastón Duprat, 98'",
-    "filmPath": "/filmek/argentin-tortenetek/1218/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "argentin tortenetek"
-  },
-  {
-   "id": "etele:0ad6c343-029b-4e2b-8f55-e42ff23b5d28",
-   "cinemaId": "etele",
-   "rawTitle": "Vérapó 2.",
-   "title": "Vérapó 2.",
-   "startsAt": "2026-12-17T20:15:00+01:00",
-   "hall": "7. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/0ad6c343-029b-4e2b-8f55-e42ff23b5d28",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "verapo 2"
-  },
-  {
-   "id": "etele:23fb3feb-f131-48b5-b872-66de19ca4f29",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T20:15:00+01:00",
-   "hall": "19. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/23fb3feb-f131-48b5-b872-66de19ca4f29",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null,
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "etele:85858c5d-1138-4e3e-9f5d-dcdf2630a356",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T20:15:00+01:00",
-   "hall": "4. Terem",
-   "lang": "OV",
-   "formats": [
-    "2D",
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/85858c5d-1138-4e3e-9f5d-dcdf2630a356",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "",
-    "printType": "IV 2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "gobuda:34760",
-   "cinemaId": "gobuda",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T20:15:00+01:00",
-   "hall": "4",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34760",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "mom:27338",
-   "cinemaId": "mom",
-   "rawTitle": "Avengers: Doomsday - Original language with Hungarian subtitles",
-   "title": "Avengers: Doomsday",
-   "startsAt": "2026-12-17T20:15:00+01:00",
-   "hall": "2",
-   "lang": "OV",
-   "formats": [
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27338",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Feliratos (angol hang) 4K, INFINITY VISION",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "cirko:48608",
-   "cinemaId": "cirko",
-   "rawTitle": "Földszint",
-   "title": "Földszint",
-   "startsAt": "2026-12-17T20:30:00+01:00",
-   "hall": null,
-   "lang": null,
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48608",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "színes magyar-olasz film, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Reisz Gábor, 107'",
-    "filmPath": "/filmek/foldszint/1233/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "foldszint"
-  },
-  {
-   "id": "etele:5c34e0e4-aed0-43a8-8b97-60c517233011",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T20:30:00+01:00",
-   "hall": "13. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/5c34e0e4-aed0-43a8-8b97-60c517233011",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": null,
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "gobuda:35063",
-   "cinemaId": "gobuda",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-17T20:30:00+01:00",
-   "hall": "5",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/35063",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Magyar nyelvű",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
-  },
-  {
-   "id": "gobuda:34430",
-   "cinemaId": "gobuda",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-17T20:45:00+01:00",
-   "hall": "2",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://gobudamozi.hu/jegyrendeles/34430",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "huf": 2990,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "huf": 3490,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3490,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "mom:27104",
-   "cinemaId": "mom",
-   "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
-   "title": "Dune: Part Three",
-   "startsAt": "2026-12-17T20:45:00+01:00",
-   "hall": "1",
-   "lang": "OV",
-   "formats": [
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27104",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Feliratos (angol hang) INFINITY VISION",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "cirko:48600",
-   "cinemaId": "cirko",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
-   "startsAt": "2026-12-17T21:00:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48600",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
-    "filmPath": "/filmek/szep-uj-szerelem/1258/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "szep uj szerelem"
-  },
-  {
-   "id": "etele:770fd8f7-e2be-4536-9bf8-f60a173f31d8",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T21:00:00+01:00",
-   "hall": "3. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/770fd8f7-e2be-4536-9bf8-f60a173f31d8",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "etele:f1ee78e1-dbf5-495f-8540-f3f4f3eafa31",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T21:30:00+01:00",
-   "hall": "1. Terem",
-   "lang": "OV",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/f1ee78e1-dbf5-495f-8540-f3f4f3eafa31",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "etele:48a91e19-d9c9-4471-b1c1-461da34c8d93",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T21:30:00+01:00",
-   "hall": "11. Terem Galéria",
-   "lang": "OV",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/48a91e19-d9c9-4471-b1c1-461da34c8d93",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "etele:b1c36eb7-fe74-4b6f-aef1-df6843039880",
-   "cinemaId": "etele",
-   "rawTitle": "Dűne: Harmadik rész",
-   "title": "Dűne: Harmadik rész",
-   "startsAt": "2026-12-17T21:45:00+01:00",
-   "hall": "18. Terem",
-   "lang": "OV",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/b1c36eb7-fe74-4b6f-aef1-df6843039880",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "2D",
-    "originalLanguage": "EN",
-    "subtitles": "HU"
-   },
-   "price": null,
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "etele:5a73d0b6-ca15-4dc2-863c-c61459be4e63",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T21:45:00+01:00",
-   "hall": "12. Terem Galéria",
-   "lang": "DUB",
-   "formats": [
-    "2D",
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/5a73d0b6-ca15-4dc2-863c-c61459be4e63",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Recliners,Premium Single Seat,Premium Twin Seat,Relax",
-    "printType": "IV 2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 12990,
-    "label": "Premium jegy",
-    "basis": "cinema"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "etele:b3fccf61-ebb6-4ef9-a1d4-156487da7e36",
-   "cinemaId": "etele",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése - Infinity Vision",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-17T21:45:00+01:00",
-   "hall": "2. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D",
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/b3fccf61-ebb6-4ef9-a1d4-156487da7e36",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "IV 2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "etele:ac3c3965-4d4c-4cc3-b3a3-29071e78526d",
-   "cinemaId": "etele",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-17T22:00:00+01:00",
-   "hall": "8. Terem",
-   "lang": "HU",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/ac3c3965-4d4c-4cc3-b3a3-29071e78526d",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Twin seat,Standard Seat",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
+   "filmId": "zog es a repulo doktorok"
   },
   {
    "id": "etele:f110281d-b1a8-4044-8893-f3d7ffa3a55c",
@@ -5077,33 +2790,6 @@
     "basis": "cinema"
    },
    "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "etele:46e17426-d293-4335-83f2-64d3680200e3",
-   "cinemaId": "etele",
-   "rawTitle": "Kvirtek és kvartok",
-   "title": "Kvirtek és kvartok",
-   "startsAt": "2026-12-18T09:00:00+01:00",
-   "hall": "9. Terem",
-   "lang": "DUB",
-   "formats": [
-    "2D"
-   ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/46e17426-d293-4335-83f2-64d3680200e3",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "screenFeature": "Kid's Room",
-    "printType": "2D",
-    "originalLanguage": "HU",
-    "subtitles": null
-   },
-   "price": {
-    "huf": 3200,
-    "label": "KIDS termi jegy",
-    "basis": "cinema"
-   },
-   "filmId": "kvirtek es kvartok"
   },
   {
    "id": "etele:6b05f981-90fe-44c2-8d3d-77df3900cbdc",
@@ -5188,17 +2874,17 @@
    "filmId": "bosszuallok doctor doom ebredese"
   },
   {
-   "id": "etele:b0c239b2-da7e-4cdf-8984-63f4950e4b5b",
+   "id": "etele:b69b8ed3-f835-4b62-9201-29d09aeb693c",
    "cinemaId": "etele",
-   "rawTitle": "Macskazene",
-   "title": "Macskazene",
+   "rawTitle": "Boszi a seprűnyélen",
+   "title": "Boszi a seprűnyélen",
    "startsAt": "2026-12-18T09:45:00+01:00",
    "hall": "9. Terem",
    "lang": "DUB",
    "formats": [
     "2D"
    ],
-   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/b0c239b2-da7e-4cdf-8984-63f4950e4b5b",
+   "bookingUrl": "https://etelecinema.hu/jegyvasarlas/b69b8ed3-f835-4b62-9201-29d09aeb693c",
    "soldOut": null,
    "prices": null,
    "extra": {
@@ -5212,7 +2898,7 @@
     "label": "KIDS termi jegy",
     "basis": "cinema"
    },
-   "filmId": "macskazene"
+   "filmId": "boszi a seprunyelen"
   },
   {
    "id": "etele:c72be739-2255-4d1f-86b9-f1d4f574f897",
@@ -30030,20 +27716,20 @@
    "filmId": "keseru karacsony"
   },
   {
-   "id": "cirko:48593",
+   "id": "cirko:48589",
    "cinemaId": "cirko",
-   "rawTitle": "El Camino - Találd meg az utad",
-   "title": "El Camino - Találd meg az utad",
+   "rawTitle": "Szép új szerelem",
+   "title": "Szép új szerelem",
    "startsAt": "2026-12-26T16:15:00+01:00",
    "hall": null,
    "lang": "OV",
    "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48593",
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48589",
    "soldOut": null,
    "prices": null,
    "extra": {
-    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'",
-    "filmPath": "/filmek/el-camino-talald-meg-az-utad/1230/"
+    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
+    "filmPath": "/filmek/szep-uj-szerelem/1258/"
    },
    "price": {
     "huf": 3500,
@@ -30051,7 +27737,7 @@
     "basis": "cinema",
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
-   "filmId": "el camino talald meg az utad"
+   "filmId": "szep uj szerelem"
   },
   {
    "id": "cirko:48583",
@@ -30131,20 +27817,20 @@
    "filmId": "holnap szerelmes leszek"
   },
   {
-   "id": "cirko:48589",
+   "id": "cirko:48593",
    "cinemaId": "cirko",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
+   "rawTitle": "El Camino - Találd meg az utad",
+   "title": "El Camino - Találd meg az utad",
    "startsAt": "2026-12-26T18:15:00+01:00",
    "hall": null,
    "lang": "OV",
    "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48589",
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48593",
    "soldOut": null,
    "prices": null,
    "extra": {
-    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
-    "filmPath": "/filmek/szep-uj-szerelem/1258/"
+    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'",
+    "filmPath": "/filmek/el-camino-talald-meg-az-utad/1230/"
    },
    "price": {
     "huf": 3500,
@@ -30152,7 +27838,7 @@
     "basis": "cinema",
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
-   "filmId": "szep uj szerelem"
+   "filmId": "el camino talald meg az utad"
   },
   {
    "id": "cirko:48594",
@@ -30531,8 +28217,8 @@
   {
    "id": "cirko:48680",
    "cinemaId": "cirko",
-   "rawTitle": "El Camino - Találd meg az utad",
-   "title": "El Camino - Találd meg az utad",
+   "rawTitle": "Szép új szerelem",
+   "title": "Szép új szerelem",
    "startsAt": "2026-12-27T16:15:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -30541,8 +28227,8 @@
    "soldOut": null,
    "prices": null,
    "extra": {
-    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'",
-    "filmPath": "/filmek/el-camino-talald-meg-az-utad/1230/"
+    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
+    "filmPath": "/filmek/szep-uj-szerelem/1258/"
    },
    "price": {
     "huf": 3500,
@@ -30550,7 +28236,7 @@
     "basis": "cinema",
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
-   "filmId": "el camino talald meg az utad"
+   "filmId": "szep uj szerelem"
   },
   {
    "id": "cirko:48670",
@@ -30607,8 +28293,8 @@
   {
    "id": "cirko:48676",
    "cinemaId": "cirko",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
+   "rawTitle": "El Camino - Találd meg az utad",
+   "title": "El Camino - Találd meg az utad",
    "startsAt": "2026-12-27T18:15:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -30617,8 +28303,8 @@
    "soldOut": null,
    "prices": null,
    "extra": {
-    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
-    "filmPath": "/filmek/szep-uj-szerelem/1258/"
+    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'",
+    "filmPath": "/filmek/el-camino-talald-meg-az-utad/1230/"
    },
    "price": {
     "huf": 3500,
@@ -30626,7 +28312,7 @@
     "basis": "cinema",
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
-   "filmId": "szep uj szerelem"
+   "filmId": "el camino talald meg az utad"
   },
   {
    "id": "cirko:48681",
@@ -30935,8 +28621,8 @@
   {
    "id": "cirko:48693",
    "cinemaId": "cirko",
-   "rawTitle": "El Camino - Találd meg az utad",
-   "title": "El Camino - Találd meg az utad",
+   "rawTitle": "Szép új szerelem",
+   "title": "Szép új szerelem",
    "startsAt": "2026-12-28T16:15:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -30945,8 +28631,8 @@
    "soldOut": null,
    "prices": null,
    "extra": {
-    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'",
-    "filmPath": "/filmek/el-camino-talald-meg-az-utad/1230/"
+    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
+    "filmPath": "/filmek/szep-uj-szerelem/1258/"
    },
    "price": {
     "huf": 3500,
@@ -30954,7 +28640,7 @@
     "basis": "cinema",
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
-   "filmId": "el camino talald meg az utad"
+   "filmId": "szep uj szerelem"
   },
   {
    "id": "cirko:48684",
@@ -30986,8 +28672,8 @@
   {
    "id": "cirko:48689",
    "cinemaId": "cirko",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
+   "rawTitle": "El Camino - Találd meg az utad",
+   "title": "El Camino - Találd meg az utad",
    "startsAt": "2026-12-28T18:15:00+01:00",
    "hall": null,
    "lang": "OV",
@@ -30996,8 +28682,8 @@
    "soldOut": null,
    "prices": null,
    "extra": {
-    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
-    "filmPath": "/filmek/szep-uj-szerelem/1258/"
+    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'",
+    "filmPath": "/filmek/el-camino-talald-meg-az-utad/1230/"
    },
    "price": {
     "huf": 3500,
@@ -31005,7 +28691,7 @@
     "basis": "cinema",
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
-   "filmId": "szep uj szerelem"
+   "filmId": "el camino talald meg az utad"
   },
   {
    "id": "cirko:48694",
@@ -31747,6 +29433,50 @@
     "basis": "cinema"
    },
    "filmId": "egyke premier elotti vetites es kozonsegtalalkozo"
+  },
+  {
+   "id": "urania:1554957",
+   "cinemaId": "urania",
+   "rawTitle": "Sárga borítékok | Premier előtti vetítés és beszélgetés",
+   "title": "Sárga borítékok | Premier előtti vetítés és beszélgetés",
+   "startsAt": "2027-01-13T19:00:00+01:00",
+   "hall": "Díszterem",
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://urania.jegy.hu/program/sarga-boritekok-premier-elotti-vetites-es-beszelgetes-201542/1554957",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "info": "Gelbe Briefe német-francia-török filmdráma, 127 perc, 2026 török nyelven, magyar felirattal"
+   },
+   "price": {
+    "huf": 3100,
+    "label": "Teljes árú jegy",
+    "basis": "cinema"
+   },
+   "filmId": "sarga boritekok premier elotti vetites es beszelgetes"
+  },
+  {
+   "id": "urania:1555108",
+   "cinemaId": "urania",
+   "rawTitle": "Celluloid Nights by Cinema Niche: Ház a sziklák alatt",
+   "title": "Celluloid Nights by Cinema Niche: Ház a sziklák alatt",
+   "startsAt": "2027-01-14T19:00:00+01:00",
+   "hall": "Díszterem",
+   "lang": "HU",
+   "formats": [],
+   "bookingUrl": "https://urania.jegy.hu/program/celluloid-nights-by-cinema-niche-haz-a-sziklak-alatt-201571/1555108",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "info": "Ház a sziklák alatt magyar filmdráma, 96 perc, 1958 magyar nyelven"
+   },
+   "price": {
+    "huf": 3100,
+    "label": "Teljes árú jegy",
+    "basis": "cinema"
+   },
+   "filmId": "celluloid nights by cinema niche haz a sziklak alatt"
   }
  ]
 }
