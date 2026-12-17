@@ -568,5 +568,21 @@
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=3677&ext=jpg&th=main_premier",
    "genres": []
   }
+ },
+ "https://gobudamozi.hu/film/jumanji-a-nagy-szokes-961": {
+  "fetchedAt": "2026-12-17T13:06:48.282Z",
+  "data": {
+   "originalTitle": "Jumanji: Open World",
+   "year": 2026,
+   "director": "Jake Kasdan",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 120,
+   "posterUrl": "https://gobudamozi.hu/cache/images/961/poster_540x800.jpg?1796918611",
+   "genres": [
+    "Kaland",
+    "vígjáték"
+   ]
+  }
  }
 }
