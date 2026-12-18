@@ -485,20 +485,6 @@
    "genres": []
   }
  },
- "https://www.cirkogejzir.hu/filmek/mindent-lathattok/1263/": {
-  "fetchedAt": "2026-12-16T07:01:37.827Z",
-  "data": {
-   "originalTitle": "You Can See Everything",
-   "year": 2026,
-   "runtimeMin": 174,
-   "ageRating": "16",
-   "director": "Nathan Fielder és Lance Oppenheim",
-   "distributor": "Mozinet",
-   "imdbId": "tt45368240",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4481&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://www.cirkogejzir.hu/filmek/tokeletes-napok/907/": {
   "fetchedAt": "2026-12-16T07:01:37.827Z",
   "data": {
