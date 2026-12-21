@@ -441,20 +441,6 @@
    ]
   }
  },
- "https://www.cirkogejzir.hu/filmek/szeretheto/1043/": {
-  "fetchedAt": "2026-12-19T12:09:24.904Z",
-  "data": {
-   "originalTitle": "Elskling / Loveable",
-   "year": 2024,
-   "runtimeMin": 101,
-   "ageRating": "16",
-   "director": "Lilja Ingolfsdottir",
-   "distributor": "Cirko Film",
-   "imdbId": "tt26629652",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3533&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://www.cirkogejzir.hu/filmek/varatlan-dallamok/1042/": {
   "fetchedAt": "2026-12-19T12:09:24.904Z",
   "data": {
@@ -513,34 +499,6 @@
    ]
   }
  },
- "https://cinemamom.hu/film/exhibition-egy-zseni-latomasai-hieronymus-bosch-kulonos-vilaga-382": {
-  "fetchedAt": "2026-12-21T15:23:47.813Z",
-  "data": {
-   "originalTitle": "Exhibition: The Curious World of Hieronymus Bosch",
-   "year": 2027,
-   "director": "David Bickerstaff",
-   "ageRating": "12",
-   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
-   "runtimeMin": 87,
-   "posterUrl": "https://cinemamom.hu/cache/images/382/poster_540x800.jpg?1797364806",
-   "genres": [
-    "Dokumentumfilm"
-   ]
-  }
- },
- "https://cinemamom.hu/film/a-makktunder-csodai-babszinhaz-256": {
-  "fetchedAt": "2026-12-19T12:09:24.904Z",
-  "data": {
-   "originalTitle": "A Makktündér csodái",
-   "year": 2027,
-   "director": "Niklesz Ildikó, Ametist Bábszínház",
-   "ageRating": null,
-   "ageText": "A tartalom nem rendelkezik korhatár besorolással",
-   "runtimeMin": 50,
-   "posterUrl": "https://cinemamom.hu/cache/images/256/poster_540x800.jpg?1783339449",
-   "genres": []
-  }
- },
  "https://www.cirkogejzir.hu/filmek/uj-ev-uj-szerelem/1141/": {
   "fetchedAt": "2026-12-19T12:09:24.904Z",
   "data": {
@@ -555,18 +513,36 @@
    "genres": []
   }
  },
- "https://cinemamom.hu/film/exhibition-on-screen-en-claude-monet-1123": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+ "https://cinemamom.hu/film/jumanji-a-nagy-szokes-1121": {
+  "fetchedAt": "2026-12-21T23:35:29.688Z",
   "data": {
-   "originalTitle": "I, Claude Monet",
-   "year": 2027,
-   "director": "Phil Grabsky",
+   "originalTitle": "Jumanji: Open World",
+   "year": 2026,
+   "director": "Jake Kasdan",
    "ageRating": "12",
    "ageText": "Tizenkét éven aluliak számára nem ajánlott",
-   "runtimeMin": 90,
-   "posterUrl": "https://cinemamom.hu/cache/images/1123/poster_540x800.jpg?1797338242",
+   "runtimeMin": 120,
+   "posterUrl": "https://cinemamom.hu/cache/images/1121/poster_540x800.jpg?1796918263",
    "genres": [
-    "Dokumentumfilm"
+    "Kaland",
+    "vígjáték"
+   ]
+  }
+ },
+ "https://cinemamom.hu/film/hexe-a-varazslat-birodalma-1115": {
+  "fetchedAt": "2026-12-21T23:35:29.688Z",
+  "data": {
+   "originalTitle": "Hexed",
+   "year": 2026,
+   "director": "Fawn Veerasunthorn, Jason Hand",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 105,
+   "posterUrl": "https://cinemamom.hu/cache/images/1115/poster_540x800.jpg?1797813544",
+   "genres": [
+    "Animáció",
+    "kaland",
+    "vígjáték"
    ]
   }
  }
