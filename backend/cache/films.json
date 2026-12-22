@@ -441,20 +441,6 @@
    ]
   }
  },
- "https://www.cirkogejzir.hu/filmek/varatlan-dallamok/1042/": {
-  "fetchedAt": "2026-12-19T12:09:24.904Z",
-  "data": {
-   "originalTitle": "En fanfare / The Marching Band",
-   "year": 2024,
-   "runtimeMin": 104,
-   "ageRating": "12",
-   "director": "Emmanuel Courcol",
-   "distributor": "Cirko Film",
-   "imdbId": "tt30327451",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3532&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://www.cirkogejzir.hu/filmek/dragakovek/1092/": {
   "fetchedAt": "2026-12-20T12:18:31.696Z",
   "data": {
@@ -500,7 +486,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/uj-ev-uj-szerelem/1141/": {
-  "fetchedAt": "2026-12-19T12:09:24.904Z",
+  "fetchedAt": "2026-12-22T20:28:01.516Z",
   "data": {
    "originalTitle": "Det nye år / To New Beginnings",
    "year": 2025,
@@ -544,6 +530,104 @@
     "kaland",
     "vígjáték"
    ]
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/akkor-ejjel/833/": {
+  "fetchedAt": "2026-12-22T20:28:01.516Z",
+  "data": {
+   "originalTitle": "La nuit du 12 / The Night of the 12th",
+   "year": 2022,
+   "runtimeMin": 115,
+   "ageRating": "16",
+   "director": "Dominik Moll",
+   "distributor": "ADS Service",
+   "imdbId": "tt16953666",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=2633&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/fekete-kutya/1103/": {
+  "fetchedAt": "2026-12-22T20:28:01.516Z",
+  "data": {
+   "originalTitle": "Gouzhen / Black Dog",
+   "year": 2024,
+   "runtimeMin": 114,
+   "ageRating": "16",
+   "director": "Guan Hu",
+   "distributor": "magyarhangya",
+   "imdbId": "tt28131427",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3769&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/kafarnaum-a-remeny-utja/612/": {
+  "fetchedAt": "2026-12-22T20:28:01.516Z",
+  "data": {
+   "originalTitle": "Capharnaüm",
+   "year": 2018,
+   "runtimeMin": 121,
+   "ageRating": "16",
+   "director": "Nadine Labaki",
+   "distributor": "Mozinet",
+   "imdbId": "tt8267604",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=1593&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/volt-egyszer-egy-nyar/988/": {
+  "fetchedAt": "2026-12-22T20:28:01.516Z",
+  "data": {
+   "originalTitle": "Aftersun",
+   "year": 2022,
+   "runtimeMin": 102,
+   "ageRating": "16",
+   "director": "Charlotte Wells",
+   "distributor": "ADS Service",
+   "imdbId": "tt19770238",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3287&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/ha-tudnek-beled-rugnek/1204/": {
+  "fetchedAt": "2026-12-22T20:28:01.516Z",
+  "data": {
+   "originalTitle": "If I Had Legs I'd Kick You",
+   "year": 2025,
+   "runtimeMin": 113,
+   "ageRating": "16",
+   "director": "Mary Bronstein",
+   "distributor": "ADS Service Company",
+   "imdbId": "tt18382850",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4173&ext=png&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/bird/1214/": {
+  "fetchedAt": "2026-12-22T20:28:01.516Z",
+  "data": {
+   "originalTitle": "Bird",
+   "year": 2024,
+   "runtimeMin": 119,
+   "ageRating": "16",
+   "director": "Andrea Arnold",
+   "distributor": "ADS Service Company",
+   "imdbId": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4233&ext=png&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/fiume-vagy-halal/1202/": {
+  "fetchedAt": "2026-12-22T20:28:01.516Z",
+  "data": {
+   "originalTitle": "Fiume o morte!",
+   "year": 2025,
+   "runtimeMin": 112,
+   "ageRating": "12",
+   "director": "Igor Bezinovic",
+   "distributor": "magyarhangya",
+   "imdbId": "tt34383611",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4170&ext=jpg&th=main_premier",
+   "genres": []
   }
  }
 }
