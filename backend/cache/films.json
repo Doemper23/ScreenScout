@@ -1,6 +1,6 @@
 {
  "https://www.cirkogejzir.hu/filmek/egy-szobalany-naploja/1255/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
   "data": {
    "originalTitle": "Le journal d'une femme de chambre / Diary of a Chambermaid",
    "year": 2026,
@@ -13,22 +13,8 @@
    "genres": []
   }
  },
- "https://www.cirkogejzir.hu/filmek/foldszint/1233/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
-  "data": {
-   "originalTitle": null,
-   "year": 2026,
-   "runtimeMin": 107,
-   "ageRating": "16",
-   "director": "Reisz Gábor",
-   "distributor": "Cirko Film",
-   "imdbId": "tt42685861",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4327&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://www.cirkogejzir.hu/filmek/alattunk-dobog/1252/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
   "data": {
    "originalTitle": null,
    "year": 2026,
@@ -42,7 +28,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/el-camino-talald-meg-az-utad/1230/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
   "data": {
    "originalTitle": "Compostelle / Santiago: The Camino Therapy",
    "year": 2026,
@@ -55,64 +41,8 @@
    "genres": []
   }
  },
- "https://www.cirkogejzir.hu/filmek/parhuzamos-tortenetek/1234/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
-  "data": {
-   "originalTitle": "Histoires parallèles / Parallel Tales",
-   "year": 2026,
-   "runtimeMin": 139,
-   "ageRating": "16",
-   "director": "Asghar Farhadi",
-   "distributor": "Cirko Film",
-   "imdbId": "tt36646880",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4329&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
- "https://www.cirkogejzir.hu/filmek/a-hokiralyno/1260/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
-  "data": {
-   "originalTitle": "Reisen mot nord / North",
-   "year": 2025,
-   "runtimeMin": 85,
-   "ageRating": "6",
-   "director": "Bente Lohne",
-   "distributor": "ADS Service Company",
-   "imdbId": "tt35485979",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4469&ext=png&th=main_premier",
-   "genres": []
-  }
- },
- "https://www.cirkogejzir.hu/filmek/az-erdo-zeneje/1259/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
-  "data": {
-   "originalTitle": "Le chant des forêts / Whispers in the Woods",
-   "year": 2026,
-   "runtimeMin": 95,
-   "ageRating": "12",
-   "director": "Vincent Munier",
-   "distributor": "Mozinet",
-   "imdbId": "tt32368068",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4466&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
- "https://www.cirkogejzir.hu/filmek/karacsonyi-allatmesek/1046/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
-  "data": {
-   "originalTitle": "Le grand Noël des animaux",
-   "year": 2024,
-   "runtimeMin": 72,
-   "ageRating": "6",
-   "director": "Camille Alméres, Ceylan Beyoglu, Natalia Chernysheva",
-   "distributor": "ADS Service Company",
-   "imdbId": "tt33077003",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3540&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://www.cirkogejzir.hu/filmek/szikrazo-csok/1242/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
   "data": {
    "originalTitle": "La Vénus électrique / The Electric Kiss",
    "year": 2026,
@@ -126,7 +56,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/csaladi-kviz/1262/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
   "data": {
    "originalTitle": "Camembert / Family Quiz",
    "year": 2026,
@@ -140,7 +70,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/vilma-es-a-ferfiak/1044/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
   "data": {
    "originalTitle": "Tre menn til Vilma",
    "year": 2024,
@@ -308,7 +238,7 @@
   }
  },
  "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112": {
-  "fetchedAt": "2026-12-19T12:09:24.904Z",
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
   "data": {
    "originalTitle": "Dune: Part Three",
    "year": 2026,
@@ -326,7 +256,7 @@
   }
  },
  "https://gobudamozi.hu/film/dune-harmadik-resz-946": {
-  "fetchedAt": "2026-12-19T12:09:24.904Z",
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
   "data": {
    "originalTitle": "Dune: Part Three",
    "year": 2026,
@@ -442,7 +372,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/dragakovek/1092/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
   "data": {
    "originalTitle": "Diamanti / Diamonds",
    "year": 2024,
@@ -456,7 +386,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/a-hajfonat/1084/": {
-  "fetchedAt": "2026-12-20T12:18:31.696Z",
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
   "data": {
    "originalTitle": "The Braid",
    "year": 2023,
@@ -627,6 +557,20 @@
    "distributor": "magyarhangya",
    "imdbId": "tt34383611",
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=4170&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/en-meg-itt-vagyok/1072/": {
+  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "data": {
+   "originalTitle": "Ainda Estou Aqui / I'm Still Here",
+   "year": 2024,
+   "runtimeMin": 137,
+   "ageRating": "16",
+   "director": "Walter Salles",
+   "distributor": "magyarhangya",
+   "imdbId": "tt14961016",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3637&ext=jpg&th=main_premier",
    "genres": []
   }
  }
