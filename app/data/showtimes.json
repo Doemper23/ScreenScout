@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-24T13:54:02.456Z",
+ "generatedAt": "2026-12-24T21:59:17.074Z",
  "timezone": "Europe/Budapest",
  "cinemas": {
   "cc-arena": {
    "name": "Cinema City Arena",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -16,7 +16,7 @@
   "cc-westend": {
    "name": "Cinema City WestEnd",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -26,7 +26,7 @@
   "cc-allee": {
    "name": "Cinema City Allee",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -36,8 +36,8 @@
   "mom": {
    "name": "Cinema MOM (MOM Park)",
    "website": "https://cinemamom.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
-   "lastSuccessAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
+   "lastSuccessAt": "2026-12-24T21:59:17.074Z",
    "status": "ok",
    "count": 91,
    "priceStatus": "ok",
@@ -53,7 +53,7 @@
   "etele": {
    "name": "ETELE Cinema",
    "website": "https://etelecinema.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": "2026-12-21T15:23:47.813Z",
    "status": "error",
    "count": 0,
@@ -62,7 +62,7 @@
   "gobuda": {
    "name": "GOBUDA Mozi",
    "website": "https://gobudamozi.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": "2026-12-21T23:35:29.688Z",
    "status": "structure_changed",
    "count": 0,
@@ -71,7 +71,7 @@
   "puskin": {
    "name": "Puskin Art Mozi",
    "website": "https://puskinmozi.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -81,7 +81,7 @@
   "muvesz": {
    "name": "Művész Art Mozi",
    "website": "https://muveszmozi.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -91,7 +91,7 @@
   "toldi": {
    "name": "Toldi Art Mozi",
    "website": "https://toldimozi.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -101,7 +101,7 @@
   "taban": {
    "name": "Tabán Art Mozi",
    "website": "https://tabanartmozi.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -111,7 +111,7 @@
   "kino": {
    "name": "Kino Cafe Mozi",
    "website": "https://kinocafemozi.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -121,31 +121,16 @@
   "urania": {
    "name": "Uránia Nemzeti Filmszínház",
    "website": "https://urania-nf.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": "2026-12-24T13:54:02.456Z",
-   "status": "ok",
-   "count": 111,
-   "priceStatus": "ok",
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "rule": "full",
-    "validFrom": null,
-    "sourceUrl": "https://urania-nf.hu/jegyek",
-    "sourceKind": "price",
-    "conflicts": [
-     {
-      "huf": 2800,
-      "label": "Normál mozijegy",
-      "sourceUrl": "https://urania-nf.hu/gyik"
-     }
-    ]
-   }
+   "status": "structure_changed",
+   "count": 0,
+   "error": "urania: unknown date label \"2026. 12. 26. Szombat 17:00 -\" on /film/holnap-szerelmes-leszek-premier-elotti-vetites"
   },
   "bem": {
    "name": "Bem Mozi",
    "website": null,
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "no_source",
@@ -155,10 +140,10 @@
   "cirko": {
    "name": "Cirko-Gejzír Mozi",
    "website": "https://www.cirkogejzir.hu",
-   "lastRunAt": "2026-12-24T13:54:02.456Z",
-   "lastSuccessAt": "2026-12-24T13:54:02.456Z",
+   "lastRunAt": "2026-12-24T21:59:17.074Z",
+   "lastSuccessAt": "2026-12-24T21:59:17.074Z",
    "status": "ok",
-   "count": 108,
+   "count": 105,
    "priceStatus": "ok",
    "price": {
     "huf": 3500,
@@ -171,120 +156,6 @@
   }
  },
  "films": {
-  "szikrazo csok": {
-   "id": "szikrazo csok",
-   "title": "Szikrázó csók",
-   "titles": [
-    "Szikrázó csók"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "imdbId": "cirko",
-    "stillUrl": "cirko"
-   },
-   "conflicts": {
-    "originalTitle": [
-     {
-      "cinemaId": "cirko",
-      "value": "La Vénus électrique / The Electric Kiss"
-     }
-    ]
-   },
-   "originalTitle": "La Vénus électrique",
-   "year": 2026,
-   "runtimeMin": 123,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Pierre Salvadori",
-   "imdbId": "tt37163509",
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4370&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/szikrazo-csok/1242/",
-    "urania": "https://urania-nf.hu/film/szikrazo-csok-premier-elotti-vetites"
-   }
-  },
-  "csaladi kviz": {
-   "id": "csaladi kviz",
-   "title": "Családi kvíz",
-   "titles": [
-    "Családi kvíz"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "imdbId": "cirko",
-    "stillUrl": "cirko"
-   },
-   "conflicts": {
-    "originalTitle": [
-     {
-      "cinemaId": "cirko",
-      "value": "Camembert / Family Quiz"
-     }
-    ],
-    "director": [
-     {
-      "cinemaId": "cirko",
-      "value": "Matthieu Rumani és Nicolas Slomka"
-     }
-    ]
-   },
-   "originalTitle": "Camembert",
-   "year": 2026,
-   "runtimeMin": 91,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Nicolas Slomka, Matthieu Rumani",
-   "imdbId": "tt39314834",
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4477&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/csaladi-kviz/1262/",
-    "urania": "https://urania-nf.hu/film/csaladi-kviz"
-   }
-  },
-  "vilma es a ferfiak": {
-   "id": "vilma es a ferfiak",
-   "title": "Vilma és a férfiak",
-   "titles": [
-    "Vilma és a férfiak"
-   ],
-   "sources": {
-    "originalTitle": "cirko",
-    "year": "cirko",
-    "runtimeMin": "cirko",
-    "ageRating": "cirko",
-    "distributor": "cirko",
-    "director": "cirko",
-    "imdbId": "cirko",
-    "stillUrl": "cirko"
-   },
-   "originalTitle": "Tre menn til Vilma",
-   "year": 2024,
-   "runtimeMin": 92,
-   "ageRating": "12",
-   "distributor": "Cirko Film",
-   "director": "Charlotte Blom",
-   "imdbId": "tt32766835",
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3534&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/vilma-es-a-ferfiak/1044/"
-   }
-  },
   "dune harmadik resz": {
    "id": "dune harmadik resz",
    "title": "Dűne - Harmadik rész",
@@ -297,20 +168,18 @@
     "year": "mom",
     "runtimeMin": "mom",
     "ageRating": "mom",
-    "distributor": "urania",
     "director": "mom",
-    "posterUrl": "mom",
-    "stillUrl": "urania"
+    "posterUrl": "mom"
    },
    "originalTitle": "Dune: Part Three",
    "year": 2026,
    "runtimeMin": 150,
    "ageRating": "16",
-   "distributor": "InterCom",
+   "distributor": null,
    "director": "Denis Villeneuve",
    "imdbId": null,
    "posterUrl": "https://cinemamom.hu/cache/images/1112/poster_540x800.jpg?1795046421",
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118135826_cg7cb1f2tar.jpg",
+   "stillUrl": null,
    "genres": [
     "akció",
     "dráma",
@@ -318,8 +187,7 @@
     "sci-fi"
    ],
    "detailUrls": {
-    "mom": "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112",
-    "urania": "https://urania-nf.hu/film/dune-harmadik-resz"
+    "mom": "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112"
    }
   },
   "bosszuallok doctor doom ebredese": {
@@ -365,150 +233,114 @@
     "year": "mom",
     "runtimeMin": "mom",
     "ageRating": "mom",
-    "distributor": "urania",
     "director": "mom",
-    "posterUrl": "mom",
-    "stillUrl": "urania"
-   },
-   "conflicts": {
-    "runtimeMin": [
-     {
-      "cinemaId": "urania",
-      "value": 90
-     }
-    ]
+    "posterUrl": "mom"
    },
    "originalTitle": null,
    "year": 2026,
    "runtimeMin": 96,
    "ageRating": "12",
-   "distributor": "Vertigo Média",
+   "distributor": null,
    "director": "Herendi Gábor",
    "imdbId": null,
    "posterUrl": "https://cinemamom.hu/cache/images/1117/poster_540x800.jpg?1795430976",
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118155824_ff1ka4jgb7b.jpg",
+   "stillUrl": null,
    "genres": [
     "családi",
     "vígjáték"
    ],
    "detailUrls": {
-    "mom": "https://cinemamom.hu/film/karacsonyra-megjovok-1117",
-    "urania": "https://urania-nf.hu/film/karacsonyra-megjovok"
+    "mom": "https://cinemamom.hu/film/karacsonyra-megjovok-1117"
    }
   },
-  "az erdo zeneje": {
-   "id": "az erdo zeneje",
-   "title": "Az erdő zenéje",
+  "szikrazo csok": {
+   "id": "szikrazo csok",
+   "title": "Szikrázó csók",
    "titles": [
-    "Az erdő zenéje"
+    "Szikrázó csók"
    ],
    "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
    },
-   "originalTitle": "Le chant des forêts",
-   "year": 2025,
-   "runtimeMin": 93,
-   "ageRating": "12",
-   "distributor": "Mozinet",
-   "director": "Vincent Munier",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261002172133_2m408yraspe.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/az-erdo-zeneje"
-   }
-  },
-  "harom nap szeptemberben": {
-   "id": "harom nap szeptemberben",
-   "title": "Három nap szeptemberben",
-   "titles": [
-    "Három nap szeptemberben"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "3 zile în septembrie",
+   "originalTitle": "La Vénus électrique / The Electric Kiss",
    "year": 2026,
-   "runtimeMin": 77,
+   "runtimeMin": 123,
    "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "Tudor Giurgiu",
-   "imdbId": null,
+   "distributor": "Cirko Film",
+   "director": "Pierre Salvadori",
+   "imdbId": "tt37163509",
    "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118161333_p28ns3hengb.jpg",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4370&ext=jpg&th=main_premier",
    "genres": [],
    "detailUrls": {
-    "urania": "https://urania-nf.hu/film/harom-nap-szeptemberben"
+    "cirko": "https://www.cirkogejzir.hu/filmek/szikrazo-csok/1242/"
    }
   },
-  "moulin": {
-   "id": "moulin",
-   "title": "Moulin",
+  "vilma es a ferfiak": {
+   "id": "vilma es a ferfiak",
+   "title": "Vilma és a férfiak",
    "titles": [
-    "Moulin"
+    "Vilma és a férfiak"
    ],
    "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
    },
-   "originalTitle": "Moulin",
-   "year": 2026,
-   "runtimeMin": 130,
-   "ageRating": "16",
-   "distributor": "ADS Service",
-   "director": "Nemes László",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261029134929_gj0x15ckt3u.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/moulin"
-   }
-  },
-  "hogyan tudnek elni nelkuled 2": {
-   "id": "hogyan tudnek elni nelkuled 2",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "titles": [
-    "Hogyan tudnék élni nélküled? 2."
-   ],
-   "sources": {
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": null,
-   "year": 2026,
-   "runtimeMin": 116,
+   "originalTitle": "Tre menn til Vilma",
+   "year": 2024,
+   "runtimeMin": 92,
    "ageRating": "12",
-   "distributor": "InterCom",
-   "director": "Dyga Zsombor",
-   "imdbId": null,
+   "distributor": "Cirko Film",
+   "director": "Charlotte Blom",
+   "imdbId": "tt32766835",
    "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261026112240_6np4qn6qp9f.jpg",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3534&ext=jpg&th=main_premier",
    "genres": [],
    "detailUrls": {
-    "urania": "https://urania-nf.hu/film/hogyan-tudnek-elni-nelkuled-2-"
+    "cirko": "https://www.cirkogejzir.hu/filmek/vilma-es-a-ferfiak/1044/"
+   }
+  },
+  "csaladi kviz": {
+   "id": "csaladi kviz",
+   "title": "Családi kvíz",
+   "titles": [
+    "Családi kvíz"
+   ],
+   "sources": {
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "originalTitle": "Camembert / Family Quiz",
+   "year": 2026,
+   "runtimeMin": 91,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Matthieu Rumani és Nicolas Slomka",
+   "imdbId": "tt39314834",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4477&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/csaladi-kviz/1262/"
    }
   },
   "jumanji a nagy szokes": {
@@ -542,35 +374,6 @@
     "mom": "https://cinemamom.hu/film/jumanji-a-nagy-szokes-1121"
    }
   },
-  "a legmaganyosabb ember a varosban": {
-   "id": "a legmaganyosabb ember a varosban",
-   "title": "A legmagányosabb ember a városban",
-   "titles": [
-    "A legmagányosabb ember a városban"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Wiener Blues - The Loneliest Man in Town",
-   "year": 2026,
-   "runtimeMin": 86,
-   "ageRating": "12",
-   "distributor": "Vertigo Média Kft.",
-   "director": "Tizza Covi, Rainer Frimmel",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261030141657_87qn96bkmpa.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-legmaganyosabb-ember-a-varosban"
-   }
-  },
   "szep uj szerelem": {
    "id": "szep uj szerelem",
    "title": "Szép új szerelem",
@@ -578,24 +381,16 @@
     "Szép új szerelem"
    ],
    "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
     "imdbId": "cirko",
     "stillUrl": "cirko"
    },
-   "conflicts": {
-    "originalTitle": [
-     {
-      "cinemaId": "cirko",
-      "value": "Brave New Love"
-     }
-    ]
-   },
-   "originalTitle": "Fagre nye kærlighed",
+   "originalTitle": "Brave New Love",
    "year": 2026,
    "runtimeMin": 105,
    "ageRating": "18",
@@ -606,66 +401,7 @@
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=4462&ext=jpg&th=main_premier",
    "genres": [],
    "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/szep-uj-szerelem/1258/",
-    "urania": "https://urania-nf.hu/film/szep-uj-szerelem"
-   }
-  },
-  "behemoth": {
-   "id": "behemoth",
-   "title": "Behemoth!",
-   "titles": [
-    "Behemoth!"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Behemoth!",
-   "year": 2026,
-   "runtimeMin": 127,
-   "ageRating": "16",
-   "distributor": "Forum Hungary",
-   "director": "Tony Gilroy",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261130164946_75hkh0hrym6.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/behemoth-"
-   }
-  },
-  "mommy blue": {
-   "id": "mommy blue",
-   "title": "Mommy Blue",
-   "titles": [
-    "Mommy Blue"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Mommy Blue",
-   "year": 2026,
-   "runtimeMin": 96,
-   "ageRating": "12",
-   "distributor": "InterCom",
-   "director": "Mayer Bernadette",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260919140032_n4zasheh99t.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/mommy-blue"
+    "cirko": "https://www.cirkogejzir.hu/filmek/szep-uj-szerelem/1258/"
    }
   },
   "father mother sister brother": {
@@ -697,93 +433,6 @@
     "cirko": "https://www.cirkogejzir.hu/filmek/father-mother-sister-brother/1142/"
    }
   },
-  "de gaulle az ellenallas hajnala": {
-   "id": "de gaulle az ellenallas hajnala",
-   "title": "De Gaulle – Az ellenállás hajnala",
-   "titles": [
-    "De Gaulle – Az ellenállás hajnala"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "La bataille de Gaulle: L'âge de fer",
-   "year": 2026,
-   "runtimeMin": 160,
-   "ageRating": "16",
-   "distributor": "ADS Service",
-   "director": "Antonin Baudry",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260919145919_mbue2n9364a.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/de-gaulle-az-ellenallas-hajnala"
-   }
-  },
-  "mohacs vilagok harca": {
-   "id": "mohacs vilagok harca",
-   "title": "Mohács – Világok harca",
-   "titles": [
-    "Mohács – Világok harca"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Mohács – Világok harca",
-   "year": 2026,
-   "runtimeMin": 80,
-   "ageRating": "12",
-   "distributor": "Vinyl Creative Kft.",
-   "director": "Diósy Mihály és Mező Levente",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260518105108_vbvbh3wkzrt.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/mohacs-vilagok-harca"
-   }
-  },
-  "shaun a barany es moszatveg szornye": {
-   "id": "shaun a barany es moszatveg szornye",
-   "title": "Shaun, a bárány és Moszatvég szörnye",
-   "titles": [
-    "Shaun, a bárány és Moszatvég szörnye"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Shaun the Sheep: The Beast of Mossy Bottom",
-   "year": 2026,
-   "runtimeMin": 81,
-   "ageRating": "6",
-   "distributor": "Mozinet",
-   "director": "Steve Cox  és Matthew Walker",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260825153533_jec9117n731.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/shaun-a-barany-es-moszatveg-szornye"
-   }
-  },
   "alattunk dobog": {
    "id": "alattunk dobog",
    "title": "Alattunk dobog",
@@ -810,63 +459,6 @@
    "genres": [],
    "detailUrls": {
     "cirko": "https://www.cirkogejzir.hu/filmek/alattunk-dobog/1252/"
-   }
-  },
-  "a velazquez rejtely": {
-   "id": "a velazquez rejtely",
-   "title": "A Velázquez-rejtély",
-   "titles": [
-    "A Velázquez-rejtély"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "L'énigme Velázquez",
-   "year": 2025,
-   "runtimeMin": 90,
-   "ageRating": "12",
-   "distributor": "Pannonia Entertainment",
-   "director": "Stéphane Sorlat",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260717110910_xhavc2awcj0.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-velazquez-rejtely"
-   }
-  },
-  "magyar menyegzo": {
-   "id": "magyar menyegzo",
-   "title": "Magyar menyegző",
-   "titles": [
-    "Magyar menyegző"
-   ],
-   "sources": {
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": null,
-   "year": 2026,
-   "runtimeMin": 93,
-   "ageRating": "12",
-   "distributor": "Fórum Hungary",
-   "director": "Káel Csaba",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260119143022_6nq590bk4k3.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/magyar-menyegzo"
    }
   },
   "hexe a varazslat birodalma": {
@@ -908,24 +500,16 @@
     "Egy szobalány naplója"
    ],
    "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
     "imdbId": "cirko",
     "stillUrl": "cirko"
    },
-   "conflicts": {
-    "originalTitle": [
-     {
-      "cinemaId": "cirko",
-      "value": "Le journal d'une femme de chambre / Diary of a Chambermaid"
-     }
-    ]
-   },
-   "originalTitle": "Le journal d'une femme de chambre",
+   "originalTitle": "Le journal d'une femme de chambre / Diary of a Chambermaid",
    "year": 2026,
    "runtimeMin": 94,
    "ageRating": "16",
@@ -936,8 +520,7 @@
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=4446&ext=jpg&th=main_premier",
    "genres": [],
    "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/egy-szobalany-naploja/1255/",
-    "urania": "https://urania-nf.hu/film/egy-szobalany-naploja"
+    "cirko": "https://www.cirkogejzir.hu/filmek/egy-szobalany-naploja/1255/"
    }
   },
   "szerelmem marokko": {
@@ -970,64 +553,6 @@
     "cirko": "https://www.cirkogejzir.hu/filmek/szerelmem-marokko/1177/"
    }
   },
-  "sacre coeur a szent sziv csodalatos hatalma": {
-   "id": "sacre coeur a szent sziv csodalatos hatalma",
-   "title": "SACRÉ COEUR - A Szent Szív csodálatos hatalma",
-   "titles": [
-    "SACRÉ COEUR - A Szent Szív csodálatos hatalma"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Sacré Cœur : Son règne n'a pas de fin",
-   "year": 2026,
-   "runtimeMin": 95,
-   "ageRating": "12",
-   "distributor": "Etalon Film",
-   "director": "Sabrina Gunnell, Steven Gunnell",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260519165710_1una2f6s5nb.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/sacre-coeur-a-szent-sziv-csodalatos-hatalma"
-   }
-  },
-  "wicker a vesszobol font ferj": {
-   "id": "wicker a vesszobol font ferj",
-   "title": "Wicker - A vesszőből font férj",
-   "titles": [
-    "Wicker - A vesszőből font férj"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Wicker",
-   "year": 2026,
-   "runtimeMin": 105,
-   "ageRating": "16",
-   "distributor": "ADS Service",
-   "director": "Alex Huston Fischer, Eleanor Wilson",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261211134023_57qc4t0rw4s.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/wicker-a-vesszobol-font-ferj-premier-elotti-vetites"
-   }
-  },
   "keseru karacsony": {
    "id": "keseru karacsony",
    "title": "Keserű karácsony",
@@ -1056,64 +581,6 @@
    "genres": [],
    "detailUrls": {
     "cirko": "https://www.cirkogejzir.hu/filmek/keseru-karacsony/1192/"
-   }
-  },
-  "a tehetseges gyilkos": {
-   "id": "a tehetseges gyilkos",
-   "title": "A tehetséges gyilkos",
-   "titles": [
-    "A tehetséges gyilkos"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "A Talent For Murder",
-   "year": 2027,
-   "runtimeMin": 106,
-   "ageRating": "16",
-   "distributor": "Prorom Entertainment Kft.",
-   "director": "Anton Corbijn",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261204205109_r6wfz0phrfy.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-tehetseges-gyilkos-premier-elotti-vetites"
-   }
-  },
-  "holnap szerelmes leszek": {
-   "id": "holnap szerelmes leszek",
-   "title": "Holnap szerelmes leszek",
-   "titles": [
-    "Holnap szerelmes leszek"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Demain je tombe amoureux",
-   "year": 2026,
-   "runtimeMin": 107,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Martin Provost",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261210155258_nghpn18hpmy.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/holnap-szerelmes-leszek-premier-elotti-vetites"
    }
   },
   "el camino talald meg az utad": {
@@ -1146,64 +613,6 @@
     "cirko": "https://www.cirkogejzir.hu/filmek/el-camino-talald-meg-az-utad/1230/"
    }
   },
-  "fjord": {
-   "id": "fjord",
-   "title": "Fjord",
-   "titles": [
-    "Fjord"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Fjord",
-   "year": 2026,
-   "runtimeMin": 146,
-   "ageRating": "16",
-   "distributor": "Vertigo Média",
-   "director": "Cristian Mungiu",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261127160714_1jczf0ey3ku.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/fjord-premier-elotti-vetites"
-   }
-  },
-  "a szabadsag ara": {
-   "id": "a szabadsag ara",
-   "title": "A szabadság ára",
-   "titles": [
-    "A szabadság ára"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "The Weight",
-   "year": 2026,
-   "runtimeMin": 113,
-   "ageRating": "16",
-   "distributor": "ADS Service",
-   "director": "Padraic McKinley",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118162018_ambep5zh4hn.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-szabadsag-ara"
-   }
-  },
   "argentin tortenetek": {
    "id": "argentin tortenetek",
    "title": "Argentin történetek",
@@ -1232,352 +641,6 @@
    "genres": [],
    "detailUrls": {
     "cirko": "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/"
-   }
-  },
-  "a hokiralyno": {
-   "id": "a hokiralyno",
-   "title": "A Hókirálynő",
-   "titles": [
-    "A Hókirálynő"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Reisen mot nord",
-   "year": 2026,
-   "runtimeMin": 85,
-   "ageRating": "6",
-   "distributor": "ADS Service",
-   "director": "Bente Lohne",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261124121419_8e7fwywrwz4.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-hokiralyno"
-   }
-  },
-  "a mikulas muhelye": {
-   "id": "a mikulas muhelye",
-   "title": "A Mikulás műhelye",
-   "titles": [
-    "A Mikulás műhelye"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Julenissens verksted",
-   "year": 2026,
-   "runtimeMin": 75,
-   "ageRating": "KN",
-   "distributor": "ADS Service",
-   "director": "Rasmus A. Sivertsen, Mette Tange",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261124132144_kx0u4c726f9.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-mikulas-muhelye"
-   }
-  },
-  "exhibition on screen turner constable": {
-   "id": "exhibition on screen turner constable",
-   "title": "Exhibition on Screen: Turner & Constable",
-   "titles": [
-    "Exhibition on Screen: Turner & Constable"
-   ],
-   "sources": {
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": null,
-   "year": 2026,
-   "runtimeMin": 91,
-   "ageRating": "12",
-   "distributor": "Pannonia Entertainment",
-   "director": "David Bickerstaff",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261124135514_95vhsb4z5vn.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/exhibition-on-screen-turner-constable"
-   }
-  },
-  "a nyomorultak": {
-   "id": "a nyomorultak",
-   "title": "A nyomorultak",
-   "titles": [
-    "A nyomorultak"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Les Misérables",
-   "year": 2026,
-   "runtimeMin": 180,
-   "ageRating": "16",
-   "distributor": "ADS Service",
-   "director": "Fred Cavayé",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261124141508_612ya2pwhn2.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-nyomorultak"
-   }
-  },
-  "az uj dolgok hangja": {
-   "id": "az uj dolgok hangja",
-   "title": "Az új dolgok hangja",
-   "titles": [
-    "Az új dolgok hangja"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Il rumore delle cose nuove",
-   "year": 2026,
-   "runtimeMin": 113,
-   "ageRating": "16",
-   "distributor": "Vertigo Média Kft.",
-   "director": "Paolo Genovese",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261211140203_zfhczkyx1sg.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/az-uj-dolgok-hangja-premier-elotti-vetites"
-   }
-  },
-  "ertelem es erzelem": {
-   "id": "ertelem es erzelem",
-   "title": "Értelem és érzelem",
-   "titles": [
-    "Értelem és érzelem"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Sense and Sensibility",
-   "year": 2026,
-   "runtimeMin": 131,
-   "ageRating": "12",
-   "distributor": "UIP-Duna Film",
-   "director": "Georgia Oakley",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260919134812_nczswq92axq.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/ertelem-es-erzelem"
-   }
-  },
-  "az orokseg": {
-   "id": "az orokseg",
-   "title": "Az örökség",
-   "titles": [
-    "Az örökség"
-   ],
-   "sources": {
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": null,
-   "year": 2026,
-   "runtimeMin": 91,
-   "ageRating": "16",
-   "distributor": "Vertigo Média",
-   "director": "Tasnádi István",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260916182339_heub63e8pj7.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/az-orokseg"
-   }
-  },
-  "vadlo kilenc": {
-   "id": "vadlo kilenc",
-   "title": "Vadló Kilenc",
-   "titles": [
-    "Vadló Kilenc"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Wild Horse Nine",
-   "year": 2027,
-   "runtimeMin": 117,
-   "ageRating": "16",
-   "distributor": "Fórum Hungary",
-   "director": "Martin McDonagh",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261029134135_btfnx5k6n39.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/vadlo-kilenc"
-   }
-  },
-  "apafold": {
-   "id": "apafold",
-   "title": "Apaföld",
-   "titles": [
-    "Apaföld"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Fatherland",
-   "year": 2026,
-   "runtimeMin": 82,
-   "ageRating": "16",
-   "distributor": "Vertigo Média Kft.",
-   "director": "Paweł Pawlikowski",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261005150831_pewkesam95u.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/apafold-premier-elotti-vetites"
-   }
-  },
-  "papirtigris": {
-   "id": "papirtigris",
-   "title": "Papírtigris",
-   "titles": [
-    "Papírtigris"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Paper Tiger",
-   "year": 2026,
-   "runtimeMin": 115,
-   "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "James Gray",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261210192607_79xztjrsvv5.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/papirtigris-premier-elotti-vetites"
-   }
-  },
-  "wildwood a tiltott vadon": {
-   "id": "wildwood a tiltott vadon",
-   "title": "Wildwood - A tiltott Vadon",
-   "titles": [
-    "Wildwood - A tiltott Vadon"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Wildwood",
-   "year": 2026,
-   "runtimeMin": 139,
-   "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "Travis Knight",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261022164956_3zmuy1ucq3v.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/wildwood-a-tiltott-vadon"
-   }
-  },
-  "andy warhol az amerikai alom": {
-   "id": "andy warhol az amerikai alom",
-   "title": "Andy Warhol, az amerikai álom",
-   "titles": [
-    "Andy Warhol, az amerikai álom"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Andy Warhol - americký sen",
-   "year": 2023,
-   "runtimeMin": 104,
-   "ageRating": "12",
-   "distributor": "Pannonia Entertainment",
-   "director": "Ľubomír Ján Slivka",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118155154_t5chvmy973y.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/andy-warhol-az-amerikai-alom"
    }
   },
   "dragakovek": {
@@ -1610,35 +673,6 @@
     "cirko": "https://www.cirkogejzir.hu/filmek/dragakovek/1092/"
    }
   },
-  "az utolso new york i zsebtolvaj": {
-   "id": "az utolso new york i zsebtolvaj",
-   "title": "Az utolsó New York-i zsebtolvaj",
-   "titles": [
-    "Az utolsó New York-i zsebtolvaj"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "The Only Living Pickpocket in New York",
-   "year": 2026,
-   "runtimeMin": 88,
-   "ageRating": "16",
-   "distributor": "bubbling_under",
-   "director": "Noah Segan",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261019094553_sjw1xqve7nf.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/az-utolso-new-york-i-zsebtolvaj"
-   }
-  },
   "a hajfonat": {
    "id": "a hajfonat",
    "title": "A hajfonat",
@@ -1669,152 +703,6 @@
     "cirko": "https://www.cirkogejzir.hu/filmek/a-hajfonat/1084/"
    }
   },
-  "meg egyet az utra": {
-   "id": "meg egyet az utra",
-   "title": "Még egyet az útra",
-   "titles": [
-    "Még egyet az útra"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Le città di pianura",
-   "year": 2026,
-   "runtimeMin": 100,
-   "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "Francesco Sossai",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261029141123_hguvtsq7mp7.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/meg-egyet-az-utra"
-   }
-  },
-  "a fekete golyo": {
-   "id": "a fekete golyo",
-   "title": "A fekete golyó",
-   "titles": [
-    "A fekete golyó",
-    "A fekete golyó - Premier előtti vetítés és irodalmi est"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "La bola negra",
-   "year": 2026,
-   "runtimeMin": 160,
-   "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "Javier Ambrossi, Javier Calvo",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261112170157_rjfrk6hxkw6.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/-a-fekete-golyo-premier-elotti-vetites"
-   }
-  },
-  "analog szerelem": {
-   "id": "analog szerelem",
-   "title": "Analóg szerelem",
-   "titles": [
-    "Analóg szerelem"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Juste une illusion",
-   "year": 2026,
-   "runtimeMin": 114,
-   "ageRating": "12",
-   "distributor": "Budapest Film",
-   "director": "Éric Toledano, Olivier Nakache",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261030144123_0myrc3k1g89.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/analog-szerelem"
-   }
-  },
-  "az apam es victor hugo": {
-   "id": "az apam es victor hugo",
-   "title": "Az apám és Victor Hugo",
-   "titles": [
-    "Az apám és Victor Hugo"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Victor comme tout le monde",
-   "year": 2026,
-   "runtimeMin": 88,
-   "ageRating": "12",
-   "distributor": "Cirko Film",
-   "director": "Pascal Bonitzer",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260430120538_nfh5s7yqqp7.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/az-apam-es-victor-hugo"
-   }
-  },
-  "a pokol elovilaga": {
-   "id": "a pokol elovilaga",
-   "title": "A pokol élővilága",
-   "titles": [
-    "A pokol élővilága"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "A pokol élővilága",
-   "year": 2026,
-   "runtimeMin": 90,
-   "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "Hartung Attila",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261030143313_krqtrxu0h6j.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-pokol-elovilaga"
-   }
-  },
   "uj ev uj szerelem": {
    "id": "uj ev uj szerelem",
    "title": "Új év, új szerelem",
@@ -1843,209 +731,6 @@
    "genres": [],
    "detailUrls": {
     "cirko": "https://www.cirkogejzir.hu/filmek/uj-ev-uj-szerelem/1141/"
-   }
-  },
-  "tony egy sef szuletese": {
-   "id": "tony egy sef szuletese",
-   "title": "Tony – Egy séf születése",
-   "titles": [
-    "Tony – Egy séf születése"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Tony",
-   "year": 2026,
-   "runtimeMin": 106,
-   "ageRating": "16",
-   "distributor": "ADS Service",
-   "director": "Matt Johnson",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20260916170134_383u93uhpbn.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/tony-egy-sef-szuletese"
-   }
-  },
-  "egyke premier elotti vetites es kozonsegtalalkozo": {
-   "id": "egyke premier elotti vetites es kozonsegtalalkozo",
-   "title": "Egyke - Premier előtti vetítés és közönségtalálkozó",
-   "titles": [
-    "Egyke",
-    "Egyke - Premier előtti vetítés és közönségtalálkozó"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Egyke",
-   "year": 2027,
-   "runtimeMin": 85,
-   "ageRating": "16",
-   "distributor": "Vertigo Média",
-   "director": "Szentgyörgyi Bálint",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261210162042_8cku5frqg0t.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/egyke-premier-elotti-vetites"
-   }
-  },
-  "verfarkas": {
-   "id": "verfarkas",
-   "title": "Vérfarkas",
-   "titles": [
-    "Vérfarkas"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Werwulf",
-   "year": 2027,
-   "runtimeMin": 120,
-   "ageRating": "18",
-   "distributor": "UIP-Duna Film",
-   "director": "Robert Eggers",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261207134952_4ff6spz5hff.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/verfarkas-premier-elotti-vetites"
-   }
-  },
-  "elsinore": {
-   "id": "elsinore",
-   "title": "Elsinore",
-   "titles": [
-    "Elsinore"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Elsinore",
-   "year": 2026,
-   "runtimeMin": 111,
-   "ageRating": "16",
-   "distributor": "ADS Service",
-   "director": "Simon Stone",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261211134335_tmqv6fgz7ja.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/elsinore-premier-elotti-vetites"
-   }
-  },
-  "a peldakep": {
-   "id": "a peldakep",
-   "title": "A példakép",
-   "titles": [
-    "A példakép"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "El ser querido",
-   "year": 2027,
-   "runtimeMin": 135,
-   "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "Rodrigo Sorogoyen",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261218135818_z8k2h2wanxx.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-peldakep-premier-elotti-vetites"
-   }
-  },
-  "club kid": {
-   "id": "club kid",
-   "title": "Club Kid",
-   "titles": [
-    "Club Kid"
-   ],
-   "sources": {
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": null,
-   "year": 2026,
-   "runtimeMin": 122,
-   "ageRating": "18",
-   "distributor": "ADS Service",
-   "director": "Jordan Firstman",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261124144917_rg2hxnbwwf1.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/club-kid"
-   }
-  },
-  "mindent lathattok kozonsegtalalkozo": {
-   "id": "mindent lathattok kozonsegtalalkozo",
-   "title": "Mindent láthattok - Közönségtalálkozó",
-   "titles": [
-    "Mindent láthattok - Közönségtalálkozó"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "You Can See Everything",
-   "year": 2026,
-   "runtimeMin": 174,
-   "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "Nathan Fielder és Lance Oppenheim",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261217142119_byguf2pc2tg.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/mindent-lathattok-kozonsegtalalkozo"
    }
   },
   "exhibition egy zseni latomasai hieronymus bosch kulonos vilaga": {
@@ -2106,63 +791,6 @@
    "genres": [],
    "detailUrls": {
     "cirko": "https://www.cirkogejzir.hu/filmek/akkor-ejjel/833/"
-   }
-  },
-  "sarga boritekok premier elotti vetites es beszelgetes": {
-   "id": "sarga boritekok premier elotti vetites es beszelgetes",
-   "title": "Sárga borítékok | Premier előtti vetítés és beszélgetés",
-   "titles": [
-    "Sárga borítékok | Premier előtti vetítés és beszélgetés"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Gelbe Briefe",
-   "year": 2026,
-   "runtimeMin": 127,
-   "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "Ilker Çatak",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261217131615_js3basva335.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/sarga-boritekok-premier-elotti-vetites-es-beszelgetes"
-   }
-  },
-  "celluloid nights by cinema niche haz a sziklak alatt": {
-   "id": "celluloid nights by cinema niche haz a sziklak alatt",
-   "title": "Celluloid Nights by Cinema Niche: Ház a sziklák alatt",
-   "titles": [
-    "Celluloid Nights by Cinema Niche: Ház a sziklák alatt"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Ház a sziklák alatt",
-   "year": 1958,
-   "runtimeMin": 96,
-   "ageRating": "12",
-   "distributor": null,
-   "director": "Makk Károly",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261217175459_4vghwmbayrk.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/celluloid-nights-by-cinema-niche-haz-a-sziklak-alatt"
    }
   },
   "fekete kutya": {
@@ -2377,84 +1005,6 @@
  },
  "showtimes": [
   {
-   "id": "cirko:48372",
-   "cinemaId": "cirko",
-   "rawTitle": "Szikrázó csók | PREMIER ELŐTT",
-   "title": "Szikrázó csók",
-   "startsAt": "2026-12-24T18:00:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48372",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
-    "filmPath": "/filmek/szikrazo-csok/1242/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "szikrazo csok"
-  },
-  {
-   "id": "cirko:48420",
-   "cinemaId": "cirko",
-   "rawTitle": "Családi kvíz | PREMIER",
-   "title": "Családi kvíz",
-   "startsAt": "2026-12-24T18:15:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48420",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "premiere"
-   ],
-   "extra": {
-    "description": "Camembert / Family Quiz, színes francia-belga vígjáték, francia nyelven, magyar felirattal, Matthieu Rumani és Nicolas Slomka, 91'",
-    "filmPath": "/filmek/csaladi-kviz/1262/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "csaladi kviz"
-  },
-  {
-   "id": "cirko:48373",
-   "cinemaId": "cirko",
-   "rawTitle": "Vilma és a férfiak",
-   "title": "Vilma és a férfiak",
-   "startsAt": "2026-12-24T18:45:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48373",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Tre menn til Vilma, színes norvég vígjáték, norvég nyelven, magyar felirattal, Charlotte Blom, 92'",
-    "filmPath": "/filmek/vilma-es-a-ferfiak/1044/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "vilma es a ferfiak"
-  },
-  {
    "id": "mom:27537",
    "cinemaId": "mom",
    "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
@@ -2571,72 +1121,6 @@
     "basis": "show"
    },
    "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "urania:1556606",
-   "cinemaId": "urania",
-   "rawTitle": "Az erdő zenéje",
-   "title": "Az erdő zenéje",
-   "startsAt": "2026-12-25T15:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-erdo-zeneje-200115/1556606",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Le chant des forêts francia természetfilm, 93 perc, 2025 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az erdo zeneje"
-  },
-  {
-   "id": "urania:1556582",
-   "cinemaId": "urania",
-   "rawTitle": "Három nap szeptemberben",
-   "title": "Három nap szeptemberben",
-   "startsAt": "2026-12-25T15:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/harom-nap-szeptemberben-201351/1556582",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "3 zile în septembrie román filmdráma, vígjáték, 77 perc, 2026 román nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "harom nap szeptemberben"
-  },
-  {
-   "id": "urania:1556669",
-   "cinemaId": "urania",
-   "rawTitle": "Moulin",
-   "title": "Moulin",
-   "startsAt": "2026-12-25T15:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/moulin-200121/1556669",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Moulin francia történelmi dráma, 130 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "moulin"
   },
   {
    "id": "mom:27590",
@@ -2808,28 +1292,6 @@
    "filmId": "bosszuallok doctor doom ebredese"
   },
   {
-   "id": "urania:1556577",
-   "cinemaId": "urania",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-25T16:45:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/hogyan-tudnek-elni-nelkuled-2--199980/1556577",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés vígjáték, 116 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
-  },
-  {
    "id": "cirko:48572",
    "cinemaId": "cirko",
    "rawTitle": "Családi kvíz | PREMIER",
@@ -2895,28 +1357,6 @@
    "filmId": "jumanji a nagy szokes"
   },
   {
-   "id": "urania:1556615",
-   "cinemaId": "urania",
-   "rawTitle": "Családi kvíz",
-   "title": "Családi kvíz",
-   "startsAt": "2026-12-25T17:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/csaladi-kviz-201525/1556615",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Camembert francia vígjáték, 91 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "csaladi kviz"
-  },
-  {
    "id": "mom:27519",
    "cinemaId": "mom",
    "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
@@ -2955,28 +1395,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556671",
-   "cinemaId": "urania",
-   "rawTitle": "A legmagányosabb ember a városban",
-   "title": "A legmagányosabb ember a városban",
-   "startsAt": "2026-12-25T17:30:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-legmaganyosabb-ember-a-varosban-200105/1556671",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Wiener Blues - The Loneliest Man in Town osztrák dráma, 86 perc, 2026 német és angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a legmaganyosabb ember a varosban"
   },
   {
    "id": "cirko:48576",
@@ -3095,28 +1513,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556619",
-   "cinemaId": "urania",
-   "rawTitle": "Behemoth!",
-   "title": "Behemoth!",
-   "startsAt": "2026-12-25T19:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/behemoth--200751/1556619",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Behemoth! amerikai filmdráma, 127 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "behemoth"
-  },
-  {
    "id": "mom:27591",
    "cinemaId": "mom",
    "rawTitle": "Dűne - Harmadik rész",
@@ -3155,72 +1551,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556658",
-   "cinemaId": "urania",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-25T19:15:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-201354/1556658",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556584",
-   "cinemaId": "urania",
-   "rawTitle": "Mommy Blue",
-   "title": "Mommy Blue",
-   "startsAt": "2026-12-25T19:15:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "SUB-EN",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/mommy-blue-198184/1556584",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Mommy Blue magyar játékfilm, 96 perc, 2026 magyar nyelven, angol felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "mommy blue"
-  },
-  {
-   "id": "urania:1556547",
-   "cinemaId": "urania",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-25T19:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/karacsonyra-megjovok-200752/1556547",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar családi vígjáték, 90 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
   },
   {
    "id": "mom:27574",
@@ -3419,72 +1749,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556673",
-   "cinemaId": "urania",
-   "rawTitle": "De Gaulle – Az ellenállás hajnala",
-   "title": "De Gaulle – Az ellenállás hajnala",
-   "startsAt": "2026-12-26T11:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/de-gaulle-az-ellenallas-hajnala-198835/1556673",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "La bataille de Gaulle: L'âge de fer francia-belga-amerikai történelmi film, 160 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "de gaulle az ellenallas hajnala"
-  },
-  {
-   "id": "urania:1556625",
-   "cinemaId": "urania",
-   "rawTitle": "Mohács – Világok harca",
-   "title": "Mohács – Világok harca",
-   "startsAt": "2026-12-26T11:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/mohacs-vilagok-harca-193150/1556625",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Mohács – Világok harca magyar dokumentumfilm, 80 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "mohacs vilagok harca"
-  },
-  {
-   "id": "urania:1556587",
-   "cinemaId": "urania",
-   "rawTitle": "Shaun, a bárány és Moszatvég szörnye",
-   "title": "Shaun, a bárány és Moszatvég szörnye",
-   "startsAt": "2026-12-26T11:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": null,
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/shaun-a-barany-es-moszatveg-szornye-197465/1556587",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Shaun the Sheep: The Beast of Mossy Bottom angol-francia animációs film, 81 perc, 2026 párbeszédek nélkül"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "shaun a barany es moszatveg szornye"
-  },
-  {
    "id": "cirko:48586",
    "cinemaId": "cirko",
    "rawTitle": "Vilma és a férfiak",
@@ -3596,50 +1860,6 @@
     "basis": "show"
    },
    "filmId": "jumanji a nagy szokes"
-  },
-  {
-   "id": "urania:1556627",
-   "cinemaId": "urania",
-   "rawTitle": "A Velázquez-rejtély",
-   "title": "A Velázquez-rejtély",
-   "startsAt": "2026-12-26T13:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-velazquez-rejtely-196034/1556627",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "L'énigme Velázquez francia dokumentumfilm, 90 perc, 2025 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a velazquez rejtely"
-  },
-  {
-   "id": "urania:1556590",
-   "cinemaId": "urania",
-   "rawTitle": "Magyar menyegző",
-   "title": "Magyar menyegző",
-   "startsAt": "2026-12-26T13:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/magyar-menyegzo-187297/1556590",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés, romantikus film, 93 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "magyar menyegzo"
   },
   {
    "id": "mom:27586",
@@ -3808,28 +2028,6 @@
    "filmId": "bosszuallok doctor doom ebredese"
   },
   {
-   "id": "urania:1556659",
-   "cinemaId": "urania",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-26T14:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-201354/1556659",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
    "id": "mom:27568",
    "cinemaId": "mom",
    "rawTitle": "Karácsonyra megjövök",
@@ -3893,75 +2091,6 @@
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
    "filmId": "csaladi kviz"
-  },
-  {
-   "id": "urania:1556616",
-   "cinemaId": "urania",
-   "rawTitle": "Családi kvíz",
-   "title": "Családi kvíz",
-   "startsAt": "2026-12-26T15:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/csaladi-kviz-201525/1556616",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Camembert francia vígjáték, 91 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "csaladi kviz"
-  },
-  {
-   "id": "urania:1556592",
-   "cinemaId": "urania",
-   "rawTitle": "SACRÉ COEUR - A Szent Szív csodálatos hatalma",
-   "title": "SACRÉ COEUR - A Szent Szív csodálatos hatalma",
-   "startsAt": "2026-12-26T15:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/sacre-coeur-a-szent-sziv-csodalatos-hatalma-193153/1556592",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Sacré Cœur : Son règne n'a pas de fin francia dokumentumfilm, 95 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "sacre coeur a szent sziv csodalatos hatalma"
-  },
-  {
-   "id": "urania:1551338",
-   "cinemaId": "urania",
-   "rawTitle": "Wicker - A vesszőből font férj - Premier előtti vetítés",
-   "title": "Wicker - A vesszőből font férj",
-   "startsAt": "2026-12-26T15:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/wicker-a-vesszobol-font-ferj-premier-elotti-vetites-200601/1551338",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Wicker brit–amerikai–ausztrál romantikus fantasy, 105 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "wicker a vesszobol font ferj"
   },
   {
    "id": "mom:27592",
@@ -4195,103 +2324,6 @@
    "filmId": "jumanji a nagy szokes"
   },
   {
-   "id": "urania:1548261",
-   "cinemaId": "urania",
-   "rawTitle": "A tehetséges gyilkos - Premier előtti vetítés",
-   "title": "A tehetséges gyilkos",
-   "startsAt": "2026-12-26T17:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-tehetseges-gyilkos-premier-elotti-vetites-201032/1548261",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "A Talent For Murder svájci-osztrák-olasz-amerikai-angol életrajzi dráma, thriller, 106 perc, 2027 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a tehetseges gyilkos"
-  },
-  {
-   "id": "urania:1551388",
-   "cinemaId": "urania",
-   "rawTitle": "Holnap szerelmes leszek - Premier előtti vetítés",
-   "title": "Holnap szerelmes leszek",
-   "startsAt": "2026-12-26T17:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/holnap-szerelmes-leszek-premier-elotti-vetites-201263/1551388",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Demain je tombe amoureux francia-belga romantikus film, 107 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "holnap szerelmes leszek"
-  },
-  {
-   "id": "urania:1556628",
-   "cinemaId": "urania",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-26T17:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/karacsonyra-megjovok-200753/1556628",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar családi vígjáték, 90 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "urania:1556666",
-   "cinemaId": "urania",
-   "rawTitle": "Szikrázó csók - Premier előtti vetítés",
-   "title": "Szikrázó csók",
-   "startsAt": "2026-12-26T17:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/szikrazo-csok-premier-elotti-vetites-201529/1556666",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "La Vénus électrique francia-belga kosztümös romantikus vígjáték, 123 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "szikrazo csok"
-  },
-  {
    "id": "mom:27520",
    "cinemaId": "mom",
    "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
@@ -4448,28 +2480,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556620",
-   "cinemaId": "urania",
-   "rawTitle": "Behemoth!",
-   "title": "Behemoth!",
-   "startsAt": "2026-12-26T19:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/behemoth--200751/1556620",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Behemoth! amerikai filmdráma, 127 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "behemoth"
-  },
-  {
    "id": "mom:27593",
    "cinemaId": "mom",
    "rawTitle": "Dűne - Harmadik rész",
@@ -4508,75 +2518,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1543651",
-   "cinemaId": "urania",
-   "rawTitle": "Fjord - Premier előtti vetítés",
-   "title": "Fjord",
-   "startsAt": "2026-12-26T19:15:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/fjord-premier-elotti-vetites-198969/1543651",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Fjord román dráma, 146 perc, 2026 eredeti nyelven (angol, norvég, román, svéd), magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "fjord"
-  },
-  {
-   "id": "urania:1556578",
-   "cinemaId": "urania",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-26T19:15:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/hogyan-tudnek-elni-nelkuled-2--199980/1556578",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés vígjáték, 116 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
-  },
-  {
-   "id": "urania:1556675",
-   "cinemaId": "urania",
-   "rawTitle": "A szabadság ára",
-   "title": "A szabadság ára",
-   "startsAt": "2026-12-26T19:30:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-szabadsag-ara-201528/1556675",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "The Weight kanadai-amerikai-német thriller, 113 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a szabadsag ara"
   },
   {
    "id": "mom:27576",
@@ -4773,90 +2714,6 @@
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
    "filmId": "csaladi kviz"
-  },
-  {
-   "id": "urania:1556593",
-   "cinemaId": "urania",
-   "rawTitle": "A Hókirálynő",
-   "title": "A Hókirálynő",
-   "startsAt": "2026-12-27T11:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-hokiralyno-201091/1556593",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Reisen mot nord norvég animációs film, 85 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a hokiralyno"
-  },
-  {
-   "id": "urania:1556631",
-   "cinemaId": "urania",
-   "rawTitle": "A Mikulás műhelye",
-   "title": "A Mikulás műhelye",
-   "startsAt": "2026-12-27T11:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-mikulas-muhelye-201352/1556631",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Julenissens verksted norvég animációs film, 75 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a mikulas muhelye"
-  },
-  {
-   "id": "urania:1543417",
-   "cinemaId": "urania",
-   "rawTitle": "Exhibition on Screen: Turner & Constable",
-   "title": "Exhibition on Screen: Turner & Constable",
-   "startsAt": "2026-12-27T11:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/exhibition-on-screen-turner-constable-200655/1543417",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "angol képzőművészeti dokumentumfilm, 91 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": null,
-   "filmId": "exhibition on screen turner constable"
-  },
-  {
-   "id": "urania:1556677",
-   "cinemaId": "urania",
-   "rawTitle": "SACRÉ COEUR - A Szent Szív csodálatos hatalma",
-   "title": "SACRÉ COEUR - A Szent Szív csodálatos hatalma",
-   "startsAt": "2026-12-27T11:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/sacre-coeur-a-szent-sziv-csodalatos-hatalma-200504/1556677",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Sacré Cœur : Son règne n'a pas de fin francia dokumentumfilm, 95 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "sacre coeur a szent sziv csodalatos hatalma"
   },
   {
    "id": "mom:27512",
@@ -5088,50 +2945,6 @@
    "filmId": "jumanji a nagy szokes"
   },
   {
-   "id": "urania:1556607",
-   "cinemaId": "urania",
-   "rawTitle": "Az erdő zenéje",
-   "title": "Az erdő zenéje",
-   "startsAt": "2026-12-27T13:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-erdo-zeneje-200115/1556607",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Le chant des forêts francia természetfilm, 93 perc, 2025 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az erdo zeneje"
-  },
-  {
-   "id": "urania:1556555",
-   "cinemaId": "urania",
-   "rawTitle": "Családi kvíz",
-   "title": "Családi kvíz",
-   "startsAt": "2026-12-27T13:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/csaladi-kviz-201404/1556555",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Camembert francia vígjáték, 91 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "csaladi kviz"
-  },
-  {
    "id": "mom:27541",
    "cinemaId": "mom",
    "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
@@ -5170,28 +2983,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556594",
-   "cinemaId": "urania",
-   "rawTitle": "A nyomorultak",
-   "title": "A nyomorultak",
-   "startsAt": "2026-12-27T13:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-nyomorultak-201526/1556594",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Les Misérables francia történelmi dráma, 180 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a nyomorultak"
   },
   {
    "id": "cirko:48674",
@@ -5282,28 +3073,6 @@
    "filmId": "bosszuallok doctor doom ebredese"
   },
   {
-   "id": "urania:1556679",
-   "cinemaId": "urania",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-27T14:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/hogyan-tudnek-elni-nelkuled-2--200757/1556679",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés vígjáték, 116 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
-  },
-  {
    "id": "mom:27569",
    "cinemaId": "mom",
    "rawTitle": "Karácsonyra megjövök",
@@ -5367,53 +3136,6 @@
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
    "filmId": "csaladi kviz"
-  },
-  {
-   "id": "urania:1551353",
-   "cinemaId": "urania",
-   "rawTitle": "Az új dolgok hangja - Premier előtti vetítés",
-   "title": "Az új dolgok hangja",
-   "startsAt": "2026-12-27T15:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-uj-dolgok-hangja-premier-elotti-vetites-200135/1551353",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Il rumore delle cose nuove olasz dráma, 113 perc, 2026 olasz nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az uj dolgok hangja"
-  },
-  {
-   "id": "urania:1556629",
-   "cinemaId": "urania",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-27T15:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/karacsonyra-megjovok-200753/1556629",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar családi vígjáték, 90 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
   },
   {
    "id": "mom:27594",
@@ -5542,28 +3264,6 @@
    "filmId": "karacsonyra megjovok"
   },
   {
-   "id": "urania:1556680",
-   "cinemaId": "urania",
-   "rawTitle": "Értelem és érzelem",
-   "title": "Értelem és érzelem",
-   "startsAt": "2026-12-27T16:30:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/ertelem-es-erzelem-201072/1556680",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Sense and Sensibility amerikai filmdráma, 131 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "ertelem es erzelem"
-  },
-  {
    "id": "mom:27533",
    "cinemaId": "mom",
    "rawTitle": "Avengers: Doomsday - Original language with Hungarian subtitles",
@@ -5669,50 +3369,6 @@
    "filmId": "jumanji a nagy szokes"
   },
   {
-   "id": "urania:1556633",
-   "cinemaId": "urania",
-   "rawTitle": "Az örökség",
-   "title": "Az örökség",
-   "startsAt": "2026-12-27T17:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "SUB-EN",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-orokseg-198836/1556633",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar thriller, 91 perc, 2026 magyar nyelven, angol felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az orokseg"
-  },
-  {
-   "id": "urania:1556595",
-   "cinemaId": "urania",
-   "rawTitle": "Vadló Kilenc",
-   "title": "Vadló Kilenc",
-   "startsAt": "2026-12-27T17:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/vadlo-kilenc-199364/1556595",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Wild Horse Nine amerikai-angol vígjáték, 117 perc, 2027 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "vadlo kilenc"
-  },
-  {
    "id": "mom:27521",
    "cinemaId": "mom",
    "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
@@ -5751,31 +3407,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1543656",
-   "cinemaId": "urania",
-   "rawTitle": "Apaföld - Premier előtti vetítés",
-   "title": "Apaföld",
-   "startsAt": "2026-12-27T17:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/apafold-premier-elotti-vetites-199038/1543656",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Fatherland fekete-fehér történelmi dráma, 82 perc, 2026 német és angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "apafold"
   },
   {
    "id": "cirko:48676",
@@ -5894,50 +3525,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556660",
-   "cinemaId": "urania",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-27T19:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-201354/1556660",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556611",
-   "cinemaId": "urania",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
-   "startsAt": "2026-12-27T19:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/szep-uj-szerelem-201059/1556611",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Fagre nye kærlighed dán-svéd-görög filmdráma, 105 perc, 2026 dán, norvég és angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "szep uj szerelem"
-  },
-  {
    "id": "mom:27595",
    "cinemaId": "mom",
    "rawTitle": "Dűne - Harmadik rész",
@@ -5976,53 +3563,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1551360",
-   "cinemaId": "urania",
-   "rawTitle": "Papírtigris - Premier előtti vetítés",
-   "title": "Papírtigris",
-   "startsAt": "2026-12-27T19:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/papirtigris-premier-elotti-vetites-201257/1551360",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Paper Tiger francia-angol-lengyel-olasz thriller, 115 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "papirtigris"
-  },
-  {
-   "id": "urania:1556597",
-   "cinemaId": "urania",
-   "rawTitle": "Wildwood - A tiltott Vadon",
-   "title": "Wildwood - A tiltott Vadon",
-   "startsAt": "2026-12-27T19:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/wildwood-a-tiltott-vadon-199095/1556597",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Wildwood amerikai családi animációs film, 139 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "wildwood a tiltott vadon"
   },
   {
    "id": "mom:27578",
@@ -6221,94 +3761,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556635",
-   "cinemaId": "urania",
-   "rawTitle": "Andy Warhol, az amerikai álom",
-   "title": "Andy Warhol, az amerikai álom",
-   "startsAt": "2026-12-28T11:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/andy-warhol-az-amerikai-alom-200402/1556635",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Andy Warhol - americký sen szlovák dokumentumfilm, 104 perc, 2023 szlovák és angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "andy warhol az amerikai alom"
-  },
-  {
-   "id": "urania:1556557",
-   "cinemaId": "urania",
-   "rawTitle": "Moulin",
-   "title": "Moulin",
-   "startsAt": "2026-12-28T11:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/moulin-199769/1556557",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Moulin francia történelmi dráma, 130 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "moulin"
-  },
-  {
-   "id": "urania:1556588",
-   "cinemaId": "urania",
-   "rawTitle": "Shaun, a bárány és Moszatvég szörnye",
-   "title": "Shaun, a bárány és Moszatvég szörnye",
-   "startsAt": "2026-12-28T11:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": null,
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/shaun-a-barany-es-moszatveg-szornye-197465/1556588",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Shaun the Sheep: The Beast of Mossy Bottom angol-francia animációs film, 81 perc, 2026 párbeszédek nélkül"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "shaun a barany es moszatveg szornye"
-  },
-  {
-   "id": "urania:1556672",
-   "cinemaId": "urania",
-   "rawTitle": "A legmagányosabb ember a városban",
-   "title": "A legmagányosabb ember a városban",
-   "startsAt": "2026-12-28T11:30:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-legmaganyosabb-ember-a-varosban-200105/1556672",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Wiener Blues - The Loneliest Man in Town osztrák dráma, 86 perc, 2026 német és angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a legmaganyosabb ember a varosban"
-  },
-  {
    "id": "cirko:48691",
    "cinemaId": "cirko",
    "rawTitle": "Alattunk dobog",
@@ -6395,28 +3847,6 @@
    "filmId": "jumanji a nagy szokes"
   },
   {
-   "id": "urania:1556612",
-   "cinemaId": "urania",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
-   "startsAt": "2026-12-28T13:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/szep-uj-szerelem-201059/1556612",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Fagre nye kærlighed dán-svéd-görög filmdráma, 105 perc, 2026 dán, norvég és angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "szep uj szerelem"
-  },
-  {
    "id": "mom:27587",
    "cinemaId": "mom",
    "rawTitle": "Hexe - A varázslat birodalma",
@@ -6493,53 +3923,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556599",
-   "cinemaId": "urania",
-   "rawTitle": "A Hókirálynő",
-   "title": "A Hókirálynő",
-   "startsAt": "2026-12-28T13:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-hokiralyno-201091/1556599",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Reisen mot nord norvég animációs film, 85 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a hokiralyno"
-  },
-  {
-   "id": "urania:1556667",
-   "cinemaId": "urania",
-   "rawTitle": "Szikrázó csók - Premier előtti vetítés",
-   "title": "Szikrázó csók",
-   "startsAt": "2026-12-28T13:30:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/szikrazo-csok-premier-elotti-vetites-201529/1556667",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "La Vénus électrique francia-belga kosztümös romantikus vígjáték, 123 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "szikrazo csok"
   },
   {
    "id": "cirko:48692",
@@ -6630,28 +4013,6 @@
    "filmId": "bosszuallok doctor doom ebredese"
   },
   {
-   "id": "urania:1556550",
-   "cinemaId": "urania",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-28T14:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/karacsonyra-megjovok-200752/1556550",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar családi vígjáték, 90 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
    "id": "mom:27570",
    "cinemaId": "mom",
    "rawTitle": "Karácsonyra megjövök",
@@ -6717,50 +4078,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556634",
-   "cinemaId": "urania",
-   "rawTitle": "Az örökség",
-   "title": "Az örökség",
-   "startsAt": "2026-12-28T15:30:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "SUB-EN",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-orokseg-198836/1556634",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar thriller, 91 perc, 2026 magyar nyelven, angol felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az orokseg"
-  },
-  {
-   "id": "urania:1556600",
-   "cinemaId": "urania",
-   "rawTitle": "Az utolsó New York-i zsebtolvaj",
-   "title": "Az utolsó New York-i zsebtolvaj",
-   "startsAt": "2026-12-28T15:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-utolso-new-york-i-zsebtolvaj-198829/1556600",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "The Only Living Pickpocket in New York amerikai krimi, thriller, 88 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az utolso new york i zsebtolvaj"
-  },
-  {
    "id": "mom:27596",
    "cinemaId": "mom",
    "rawTitle": "Dűne - Harmadik rész",
@@ -6823,50 +4140,6 @@
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
    "filmId": "a hajfonat"
-  },
-  {
-   "id": "urania:1556559",
-   "cinemaId": "urania",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-28T16:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/hogyan-tudnek-elni-nelkuled-2--199218/1556559",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés vígjáték, 116 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
-  },
-  {
-   "id": "urania:1556683",
-   "cinemaId": "urania",
-   "rawTitle": "Még egyet az útra",
-   "title": "Még egyet az útra",
-   "startsAt": "2026-12-28T16:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/meg-egyet-az-utra-201651/1556683",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Le città di pianura olasz dráma, 100 perc, 2026 olasz nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "meg egyet az utra"
   },
   {
    "id": "cirko:48693",
@@ -7076,50 +4349,6 @@
    "filmId": "dune harmadik resz"
   },
   {
-   "id": "urania:1556617",
-   "cinemaId": "urania",
-   "rawTitle": "Családi kvíz",
-   "title": "Családi kvíz",
-   "startsAt": "2026-12-28T17:30:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/csaladi-kviz-201525/1556617",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Camembert francia vígjáték, 91 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "csaladi kviz"
-  },
-  {
-   "id": "urania:1556583",
-   "cinemaId": "urania",
-   "rawTitle": "Három nap szeptemberben",
-   "title": "Három nap szeptemberben",
-   "startsAt": "2026-12-28T17:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/harom-nap-szeptemberben-201351/1556583",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "3 zile în septembrie román filmdráma, vígjáték, 77 perc, 2026 román nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "harom nap szeptemberben"
-  },
-  {
    "id": "cirko:48689",
    "cinemaId": "cirko",
    "rawTitle": "El Camino - Találd meg az utad",
@@ -7169,31 +4398,6 @@
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
    "filmId": "szikrazo csok"
-  },
-  {
-   "id": "urania:1551361",
-   "cinemaId": "urania",
-   "rawTitle": "A fekete golyó - Premier előtti vetítés",
-   "title": "A fekete golyó",
-   "startsAt": "2026-12-28T18:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-fekete-golyo-premier-elotti-vetites-200011/1551361",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "La bola negra spanyol-francia dráma, 160 perc, 2026 spanyol, angol és olasz nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a fekete golyo"
   },
   {
    "id": "mom:27563",
@@ -7261,28 +4465,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556662",
-   "cinemaId": "urania",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-28T19:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-201354/1556662",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
    "id": "mom:27597",
    "cinemaId": "mom",
    "rawTitle": "Dűne - Harmadik rész",
@@ -7321,50 +4503,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556636",
-   "cinemaId": "urania",
-   "rawTitle": "Analóg szerelem",
-   "title": "Analóg szerelem",
-   "startsAt": "2026-12-28T19:30:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/analog-szerelem-200401/1556636",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Juste une illusion francia vígjáték, felnövéstörténet, 114 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "analog szerelem"
-  },
-  {
-   "id": "urania:1556596",
-   "cinemaId": "urania",
-   "rawTitle": "Vadló Kilenc",
-   "title": "Vadló Kilenc",
-   "startsAt": "2026-12-28T19:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/vadlo-kilenc-199364/1556596",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Wild Horse Nine amerikai-angol vígjáték, 117 perc, 2027 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "vadlo kilenc"
   },
   {
    "id": "mom:27580",
@@ -7563,94 +4701,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556632",
-   "cinemaId": "urania",
-   "rawTitle": "A Mikulás műhelye",
-   "title": "A Mikulás műhelye",
-   "startsAt": "2026-12-29T11:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-mikulas-muhelye-201352/1556632",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Julenissens verksted norvég animációs film, 75 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a mikulas muhelye"
-  },
-  {
-   "id": "urania:1556674",
-   "cinemaId": "urania",
-   "rawTitle": "De Gaulle – Az ellenállás hajnala",
-   "title": "De Gaulle – Az ellenállás hajnala",
-   "startsAt": "2026-12-29T11:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/de-gaulle-az-ellenallas-hajnala-198835/1556674",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "La bataille de Gaulle: L'âge de fer francia-belga-amerikai történelmi film, 160 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "de gaulle az ellenallas hajnala"
-  },
-  {
-   "id": "urania:1556602",
-   "cinemaId": "urania",
-   "rawTitle": "Egy szobalány naplója",
-   "title": "Egy szobalány naplója",
-   "startsAt": "2026-12-29T11:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/egy-szobalany-naploja-200107/1556602",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Le journal d'une femme de chambre román–francia film, 94 perc, 2026 francia és román nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "egy szobalany naploja"
-  },
-  {
-   "id": "urania:1556560",
-   "cinemaId": "urania",
-   "rawTitle": "SACRÉ COEUR - A Szent Szív csodálatos hatalma",
-   "title": "SACRÉ COEUR - A Szent Szív csodálatos hatalma",
-   "startsAt": "2026-12-29T11:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/sacre-coeur-a-szent-sziv-csodalatos-hatalma-192672/1556560",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Sacré Cœur : Son règne n'a pas de fin francia dokumentumfilm, 95 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "sacre coeur a szent sziv csodalatos hatalma"
-  },
-  {
    "id": "cirko:48707",
    "cinemaId": "cirko",
    "rawTitle": "Argentin történetek",
@@ -7764,28 +4814,6 @@
    "filmId": "jumanji a nagy szokes"
   },
   {
-   "id": "urania:1556638",
-   "cinemaId": "urania",
-   "rawTitle": "Az apám és Victor Hugo",
-   "title": "Az apám és Victor Hugo",
-   "startsAt": "2026-12-29T13:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-apam-es-victor-hugo-192871/1556638",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Victor comme tout le monde francia dráma, 88 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az apam es victor hugo"
-  },
-  {
    "id": "mom:27588",
    "cinemaId": "mom",
    "rawTitle": "Hexe - A varázslat birodalma",
@@ -7862,28 +4890,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556561",
-   "cinemaId": "urania",
-   "rawTitle": "Három nap szeptemberben",
-   "title": "Három nap szeptemberben",
-   "startsAt": "2026-12-29T13:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/harom-nap-szeptemberben-201559/1556561",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "3 zile în septembrie román filmdráma, vígjáték, 77 perc, 2026 román nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "harom nap szeptemberben"
   },
   {
    "id": "cirko:48724",
@@ -7974,50 +4980,6 @@
    "filmId": "bosszuallok doctor doom ebredese"
   },
   {
-   "id": "urania:1556676",
-   "cinemaId": "urania",
-   "rawTitle": "A szabadság ára",
-   "title": "A szabadság ára",
-   "startsAt": "2026-12-29T14:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-szabadsag-ara-201528/1556676",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "The Weight kanadai-amerikai-német thriller, 113 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a szabadsag ara"
-  },
-  {
-   "id": "urania:1556579",
-   "cinemaId": "urania",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-29T14:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/hogyan-tudnek-elni-nelkuled-2--199980/1556579",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés vígjáték, 116 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
-  },
-  {
    "id": "mom:27571",
    "cinemaId": "mom",
    "rawTitle": "Karácsonyra megjövök",
@@ -8081,50 +5043,6 @@
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
    "filmId": "csaladi kviz"
-  },
-  {
-   "id": "urania:1556613",
-   "cinemaId": "urania",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
-   "startsAt": "2026-12-29T15:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/szep-uj-szerelem-201059/1556613",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Fagre nye kærlighed dán-svéd-görög filmdráma, 105 perc, 2026 dán, norvég és angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "szep uj szerelem"
-  },
-  {
-   "id": "urania:1556563",
-   "cinemaId": "urania",
-   "rawTitle": "A nyomorultak",
-   "title": "A nyomorultak",
-   "startsAt": "2026-12-29T15:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-nyomorultak-201403/1556563",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Les Misérables francia történelmi dráma, 180 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a nyomorultak"
   },
   {
    "id": "mom:27598",
@@ -8253,50 +5171,6 @@
    "filmId": "karacsonyra megjovok"
   },
   {
-   "id": "urania:1556670",
-   "cinemaId": "urania",
-   "rawTitle": "Moulin",
-   "title": "Moulin",
-   "startsAt": "2026-12-29T16:30:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/moulin-200121/1556670",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Moulin francia történelmi dráma, 130 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "moulin"
-  },
-  {
-   "id": "urania:1556598",
-   "cinemaId": "urania",
-   "rawTitle": "Wildwood - A tiltott Vadon",
-   "title": "Wildwood - A tiltott Vadon",
-   "startsAt": "2026-12-29T16:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/wildwood-a-tiltott-vadon-199095/1556598",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Wildwood amerikai családi animációs film, 139 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "wildwood a tiltott vadon"
-  },
-  {
    "id": "mom:27535",
    "cinemaId": "mom",
    "rawTitle": "Avengers: Doomsday - Original language with Hungarian subtitles",
@@ -8400,28 +5274,6 @@
     "basis": "show"
    },
    "filmId": "jumanji a nagy szokes"
-  },
-  {
-   "id": "urania:1556630",
-   "cinemaId": "urania",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-29T17:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/karacsonyra-megjovok-200753/1556630",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar családi vígjáték, 90 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
   },
   {
    "id": "mom:27523",
@@ -8580,50 +5432,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556618",
-   "cinemaId": "urania",
-   "rawTitle": "Családi kvíz",
-   "title": "Családi kvíz",
-   "startsAt": "2026-12-29T19:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/csaladi-kviz-201525/1556618",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Camembert francia vígjáték, 91 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "csaladi kviz"
-  },
-  {
-   "id": "urania:1556663",
-   "cinemaId": "urania",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-29T19:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-201354/1556663",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
    "id": "mom:27599",
    "cinemaId": "mom",
    "rawTitle": "Dűne - Harmadik rész",
@@ -8662,28 +5470,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556603",
-   "cinemaId": "urania",
-   "rawTitle": "A pokol élővilága",
-   "title": "A pokol élővilága",
-   "startsAt": "2026-12-29T19:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-pokol-elovilaga-200404/1556603",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "A pokol élővilága magyar misztikus thriller, 90 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a pokol elovilaga"
   },
   {
    "id": "mom:27582",
@@ -8882,94 +5668,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556608",
-   "cinemaId": "urania",
-   "rawTitle": "Az erdő zenéje",
-   "title": "Az erdő zenéje",
-   "startsAt": "2026-12-30T11:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-erdo-zeneje-200115/1556608",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Le chant des forêts francia természetfilm, 93 perc, 2025 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az erdo zeneje"
-  },
-  {
-   "id": "urania:1556591",
-   "cinemaId": "urania",
-   "rawTitle": "Magyar menyegző",
-   "title": "Magyar menyegző",
-   "startsAt": "2026-12-30T11:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/magyar-menyegzo-187297/1556591",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés, romantikus film, 93 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "magyar menyegzo"
-  },
-  {
-   "id": "urania:1556565",
-   "cinemaId": "urania",
-   "rawTitle": "Még egyet az útra",
-   "title": "Még egyet az útra",
-   "startsAt": "2026-12-30T11:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/meg-egyet-az-utra-201064/1556565",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Le città di pianura olasz dráma, 100 perc, 2026 olasz nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "meg egyet az utra"
-  },
-  {
-   "id": "urania:1556678",
-   "cinemaId": "urania",
-   "rawTitle": "SACRÉ COEUR - A Szent Szív csodálatos hatalma",
-   "title": "SACRÉ COEUR - A Szent Szív csodálatos hatalma",
-   "startsAt": "2026-12-30T11:30:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/sacre-coeur-a-szent-sziv-csodalatos-hatalma-200504/1556678",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Sacré Cœur : Son règne n'a pas de fin francia dokumentumfilm, 95 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "sacre coeur a szent sziv csodalatos hatalma"
-  },
-  {
    "id": "cirko:48708",
    "cinemaId": "cirko",
    "rawTitle": "Argentin történetek",
@@ -9083,50 +5781,6 @@
    "filmId": "jumanji a nagy szokes"
   },
   {
-   "id": "urania:1556553",
-   "cinemaId": "urania",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-30T13:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/karacsonyra-megjovok-200752/1556553",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar családi vígjáték, 90 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
-  {
-   "id": "urania:1556640",
-   "cinemaId": "urania",
-   "rawTitle": "Tony – Egy séf születése",
-   "title": "Tony – Egy séf születése",
-   "startsAt": "2026-12-30T13:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/tony-egy-sef-szuletese-197808/1556640",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Tony amerikai -kanadai életrajzi dráma, 106 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "tony egy sef szuletese"
-  },
-  {
    "id": "mom:27589",
    "cinemaId": "mom",
    "rawTitle": "Hexe - A varázslat birodalma",
@@ -9205,28 +5859,6 @@
    "filmId": "dune harmadik resz"
   },
   {
-   "id": "urania:1556589",
-   "cinemaId": "urania",
-   "rawTitle": "Shaun, a bárány és Moszatvég szörnye",
-   "title": "Shaun, a bárány és Moszatvég szörnye",
-   "startsAt": "2026-12-30T13:45:00+01:00",
-   "hall": "Fábri terem",
-   "lang": null,
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/shaun-a-barany-es-moszatveg-szornye-197465/1556589",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Shaun the Sheep: The Beast of Mossy Bottom angol-francia animációs film, 81 perc, 2026 párbeszédek nélkül"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "shaun a barany es moszatveg szornye"
-  },
-  {
    "id": "cirko:48709",
    "cinemaId": "cirko",
    "rawTitle": "Egy szobalány naplója",
@@ -9289,31 +5921,6 @@
     "basis": "show"
    },
    "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "urania:1556668",
-   "cinemaId": "urania",
-   "rawTitle": "Szikrázó csók - Premier előtti vetítés",
-   "title": "Szikrázó csók",
-   "startsAt": "2026-12-30T14:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/szikrazo-csok-premier-elotti-vetites-201529/1556668",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "La Vénus électrique francia-belga kosztümös romantikus vígjáték, 123 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "szikrazo csok"
   },
   {
    "id": "mom:27572",
@@ -9379,72 +5986,6 @@
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
    "filmId": "csaladi kviz"
-  },
-  {
-   "id": "urania:1556566",
-   "cinemaId": "urania",
-   "rawTitle": "A szabadság ára",
-   "title": "A szabadság ára",
-   "startsAt": "2026-12-30T15:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-szabadsag-ara-201055/1556566",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "The Weight kanadai-amerikai-német thriller, 113 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a szabadsag ara"
-  },
-  {
-   "id": "urania:1556637",
-   "cinemaId": "urania",
-   "rawTitle": "Analóg szerelem",
-   "title": "Analóg szerelem",
-   "startsAt": "2026-12-30T15:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/analog-szerelem-200401/1556637",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Juste une illusion francia vígjáték, felnövéstörténet, 114 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "analog szerelem"
-  },
-  {
-   "id": "urania:1556601",
-   "cinemaId": "urania",
-   "rawTitle": "Az utolsó New York-i zsebtolvaj",
-   "title": "Az utolsó New York-i zsebtolvaj",
-   "startsAt": "2026-12-30T15:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-utolso-new-york-i-zsebtolvaj-198829/1556601",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "The Only Living Pickpocket in New York amerikai krimi, thriller, 88 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az utolso new york i zsebtolvaj"
   },
   {
    "id": "cirko:48718",
@@ -9576,28 +6117,6 @@
    "filmId": "karacsonyra megjovok"
   },
   {
-   "id": "urania:1556681",
-   "cinemaId": "urania",
-   "rawTitle": "Értelem és érzelem",
-   "title": "Értelem és érzelem",
-   "startsAt": "2026-12-30T16:30:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/ertelem-es-erzelem-201072/1556681",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Sense and Sensibility amerikai filmdráma, 131 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "ertelem es erzelem"
-  },
-  {
    "id": "mom:27536",
    "cinemaId": "mom",
    "rawTitle": "Avengers: Doomsday - Original language with Hungarian subtitles",
@@ -9714,72 +6233,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556556",
-   "cinemaId": "urania",
-   "rawTitle": "Családi kvíz",
-   "title": "Családi kvíz",
-   "startsAt": "2026-12-30T17:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/csaladi-kviz-201404/1556556",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Camembert francia vígjáték, 91 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "csaladi kviz"
-  },
-  {
-   "id": "urania:1556586",
-   "cinemaId": "urania",
-   "rawTitle": "Mommy Blue",
-   "title": "Mommy Blue",
-   "startsAt": "2026-12-30T17:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "SUB-EN",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/mommy-blue-198184/1556586",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Mommy Blue magyar játékfilm, 96 perc, 2026 magyar nyelven, angol felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "mommy blue"
-  },
-  {
-   "id": "urania:1556614",
-   "cinemaId": "urania",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
-   "startsAt": "2026-12-30T17:30:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/szep-uj-szerelem-201059/1556614",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Fagre nye kærlighed dán-svéd-görög filmdráma, 105 perc, 2026 dán, norvég és angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "szep uj szerelem"
   },
   {
    "id": "cirko:48713",
@@ -9925,28 +6378,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1556664",
-   "cinemaId": "urania",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-30T19:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-201354/1556664",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
    "id": "mom:27601",
    "cinemaId": "mom",
    "rawTitle": "Dűne - Harmadik rész",
@@ -9985,75 +6416,6 @@
     "basis": "show"
    },
    "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556621",
-   "cinemaId": "urania",
-   "rawTitle": "Behemoth!",
-   "title": "Behemoth!",
-   "startsAt": "2026-12-30T19:30:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/behemoth--200751/1556621",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Behemoth! amerikai filmdráma, 127 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "behemoth"
-  },
-  {
-   "id": "urania:1551216",
-   "cinemaId": "urania",
-   "rawTitle": "Egyke - Premier előtti vetítés",
-   "title": "Egyke",
-   "startsAt": "2026-12-30T19:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/egyke-premier-elotti-vetites-201238/1551216",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Egyke magyar thriller, 85 perc, 2027 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "egyke premier elotti vetites es kozonsegtalalkozo"
-  },
-  {
-   "id": "urania:1556580",
-   "cinemaId": "urania",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-30T19:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/hogyan-tudnek-elni-nelkuled-2--199980/1556580",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés vígjáték, 116 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
   },
   {
    "id": "mom:27584",
@@ -10627,218 +6989,6 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "urania:1551389",
-   "cinemaId": "urania",
-   "rawTitle": "Holnap szerelmes leszek - Premier előtti vetítés",
-   "title": "Holnap szerelmes leszek",
-   "startsAt": "2027-01-01T16:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/holnap-szerelmes-leszek-premier-elotti-vetites-201263/1551389",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Demain je tombe amoureux francia-belga romantikus film, 107 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "holnap szerelmes leszek"
-  },
-  {
-   "id": "urania:1549674",
-   "cinemaId": "urania",
-   "rawTitle": "Vérfarkas - Premier előtti vetítés",
-   "title": "Vérfarkas",
-   "startsAt": "2027-01-01T20:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/verfarkas-premier-elotti-vetites-201094/1549674",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Werwulf amerikai horror, 120 perc, 2027 régies angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "verfarkas"
-  },
-  {
-   "id": "urania:1543418",
-   "cinemaId": "urania",
-   "rawTitle": "Exhibition on Screen: Turner & Constable",
-   "title": "Exhibition on Screen: Turner & Constable",
-   "startsAt": "2027-01-02T11:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/exhibition-on-screen-turner-constable-200655/1543418",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "angol képzőművészeti dokumentumfilm, 91 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": null,
-   "filmId": "exhibition on screen turner constable"
-  },
-  {
-   "id": "urania:1551364",
-   "cinemaId": "urania",
-   "rawTitle": "Elsinore - Premier előtti vetítés",
-   "title": "Elsinore",
-   "startsAt": "2027-01-02T16:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/elsinore-premier-elotti-vetites-200051/1551364",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Elsinore angol-amerikai-olasz életrajzi dráma, 111 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "elsinore"
-  },
-  {
-   "id": "urania:1555391",
-   "cinemaId": "urania",
-   "rawTitle": "A példakép - Premier előtti vetítés",
-   "title": "A példakép",
-   "startsAt": "2027-01-02T19:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-peldakep-premier-elotti-vetites-201601/1555391",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "El ser querido spanyol-francia filmdráma, 135 perc, 2027 spanyol, angol és francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a peldakep"
-  },
-  {
-   "id": "urania:1551390",
-   "cinemaId": "urania",
-   "rawTitle": "Holnap szerelmes leszek - Premier előtti vetítés",
-   "title": "Holnap szerelmes leszek",
-   "startsAt": "2027-01-03T15:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/holnap-szerelmes-leszek-premier-elotti-vetites-201263/1551390",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Demain je tombe amoureux francia-belga romantikus film, 107 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "holnap szerelmes leszek"
-  },
-  {
-   "id": "urania:1551380",
-   "cinemaId": "urania",
-   "rawTitle": "Club Kid",
-   "title": "Club Kid",
-   "startsAt": "2027-01-03T19:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/club-kid-201260/1551380",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "amerikai dramedy, 122 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "club kid"
-  },
-  {
-   "id": "urania:1554846",
-   "cinemaId": "urania",
-   "rawTitle": "Vérfarkas - Premier előtti vetítés",
-   "title": "Vérfarkas",
-   "startsAt": "2027-01-05T20:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/verfarkas-premier-elotti-vetites-201094/1554846",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Werwulf amerikai horror, 120 perc, 2027 régies angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "verfarkas"
-  },
-  {
-   "id": "urania:1554862",
-   "cinemaId": "urania",
-   "rawTitle": "Mindent láthattok - Közönségtalálkozó",
-   "title": "Mindent láthattok - Közönségtalálkozó",
-   "startsAt": "2027-01-07T18:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/mindent-lathattok-kozonsegtalalkozo-201523/1554862",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "You Can See Everything amerikai dokumentumfilm, 174 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "mindent lathattok kozonsegtalalkozo"
-  },
-  {
    "id": "mom:27471",
    "cinemaId": "mom",
    "rawTitle": "Exhibition: Egy zseni látomásai - Hieronymus Bosch különös világa",
@@ -10870,28 +7020,6 @@
    "filmId": "exhibition egy zseni latomasai hieronymus bosch kulonos vilaga"
   },
   {
-   "id": "urania:1554849",
-   "cinemaId": "urania",
-   "rawTitle": "Egyke - Premier előtti vetítés és közönségtalálkozó",
-   "title": "Egyke - Premier előtti vetítés és közönségtalálkozó",
-   "startsAt": "2027-01-09T19:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/egyke-premier-elotti-vetites-es-kozonsegtalalkozo-201520/1554849",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Egyke magyar thriller, 85 perc, 2027 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "egyke premier elotti vetites es kozonsegtalalkozo"
-  },
-  {
    "id": "cirko:48726",
    "cinemaId": "cirko",
    "rawTitle": "Akkor éjjel",
@@ -10916,50 +7044,6 @@
    "filmId": "akkor ejjel"
   },
   {
-   "id": "urania:1554957",
-   "cinemaId": "urania",
-   "rawTitle": "Sárga borítékok | Premier előtti vetítés és beszélgetés",
-   "title": "Sárga borítékok | Premier előtti vetítés és beszélgetés",
-   "startsAt": "2027-01-13T19:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/sarga-boritekok-premier-elotti-vetites-es-beszelgetes-201542/1554957",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Gelbe Briefe német-francia-török filmdráma, 127 perc, 2026 török nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "sarga boritekok premier elotti vetites es beszelgetes"
-  },
-  {
-   "id": "urania:1555108",
-   "cinemaId": "urania",
-   "rawTitle": "Celluloid Nights by Cinema Niche: Ház a sziklák alatt",
-   "title": "Celluloid Nights by Cinema Niche: Ház a sziklák alatt",
-   "startsAt": "2027-01-14T19:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/celluloid-nights-by-cinema-niche-haz-a-sziklak-alatt-201571/1555108",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Ház a sziklák alatt magyar filmdráma, 96 perc, 1958 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "celluloid nights by cinema niche haz a sziklak alatt"
-  },
-  {
    "id": "cirko:48727",
    "cinemaId": "cirko",
    "rawTitle": "Fekete kutya",
@@ -10982,28 +7066,6 @@
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
    "filmId": "fekete kutya"
-  },
-  {
-   "id": "urania:1556402",
-   "cinemaId": "urania",
-   "rawTitle": "A fekete golyó - Premier előtti vetítés és irodalmi est",
-   "title": "A fekete golyó - Premier előtti vetítés és irodalmi est",
-   "startsAt": "2027-01-24T15:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-fekete-golyo-premier-elotti-vetites-es-irodalmi-est-201637/1556402",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "La bola negra spanyol-francia dráma, 160 perc, 2026 spanyol, angol és olasz nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a fekete golyo"
   },
   {
    "id": "cirko:48728",
