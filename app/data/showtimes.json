@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-24T00:28:45.580Z",
+ "generatedAt": "2026-12-24T13:54:02.456Z",
  "timezone": "Europe/Budapest",
  "cinemas": {
   "cc-arena": {
    "name": "Cinema City Arena",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -16,7 +16,7 @@
   "cc-westend": {
    "name": "Cinema City WestEnd",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -26,7 +26,7 @@
   "cc-allee": {
    "name": "Cinema City Allee",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -36,8 +36,8 @@
   "mom": {
    "name": "Cinema MOM (MOM Park)",
    "website": "https://cinemamom.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
-   "lastSuccessAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastSuccessAt": "2026-12-24T13:54:02.456Z",
    "status": "ok",
    "count": 91,
    "priceStatus": "ok",
@@ -53,7 +53,7 @@
   "etele": {
    "name": "ETELE Cinema",
    "website": "https://etelecinema.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": "2026-12-21T15:23:47.813Z",
    "status": "error",
    "count": 0,
@@ -62,7 +62,7 @@
   "gobuda": {
    "name": "GOBUDA Mozi",
    "website": "https://gobudamozi.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": "2026-12-21T23:35:29.688Z",
    "status": "structure_changed",
    "count": 0,
@@ -71,7 +71,7 @@
   "puskin": {
    "name": "Puskin Art Mozi",
    "website": "https://puskinmozi.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -81,7 +81,7 @@
   "muvesz": {
    "name": "Művész Art Mozi",
    "website": "https://muveszmozi.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -91,7 +91,7 @@
   "toldi": {
    "name": "Toldi Art Mozi",
    "website": "https://toldimozi.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -101,7 +101,7 @@
   "taban": {
    "name": "Tabán Art Mozi",
    "website": "https://tabanartmozi.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -111,7 +111,7 @@
   "kino": {
    "name": "Kino Cafe Mozi",
    "website": "https://kinocafemozi.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -121,10 +121,10 @@
   "urania": {
    "name": "Uránia Nemzeti Filmszínház",
    "website": "https://urania-nf.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
-   "lastSuccessAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastSuccessAt": "2026-12-24T13:54:02.456Z",
    "status": "ok",
-   "count": 120,
+   "count": 111,
    "priceStatus": "ok",
    "price": {
     "huf": 3100,
@@ -145,7 +145,7 @@
   "bem": {
    "name": "Bem Mozi",
    "website": null,
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "no_source",
@@ -155,8 +155,8 @@
   "cirko": {
    "name": "Cirko-Gejzír Mozi",
    "website": "https://www.cirkogejzir.hu",
-   "lastRunAt": "2026-12-24T00:28:45.580Z",
-   "lastSuccessAt": "2026-12-24T00:28:45.580Z",
+   "lastRunAt": "2026-12-24T13:54:02.456Z",
+   "lastSuccessAt": "2026-12-24T13:54:02.456Z",
    "status": "ok",
    "count": 108,
    "priceStatus": "ok",
@@ -171,158 +171,6 @@
   }
  },
  "films": {
-  "a hokiralyno": {
-   "id": "a hokiralyno",
-   "title": "A Hókirálynő",
-   "titles": [
-    "A Hókirálynő"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Reisen mot nord",
-   "year": 2026,
-   "runtimeMin": 85,
-   "ageRating": "6",
-   "distributor": "ADS Service",
-   "director": "Bente Lohne",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261124121419_8e7fwywrwz4.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-hokiralyno"
-   }
-  },
-  "az erdo zeneje": {
-   "id": "az erdo zeneje",
-   "title": "Az erdő zenéje",
-   "titles": [
-    "Az erdő zenéje"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Le chant des forêts",
-   "year": 2025,
-   "runtimeMin": 93,
-   "ageRating": "12",
-   "distributor": "Mozinet",
-   "director": "Vincent Munier",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261002172133_2m408yraspe.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/az-erdo-zeneje"
-   }
-  },
-  "dune harmadik resz": {
-   "id": "dune harmadik resz",
-   "title": "Dűne - Harmadik rész",
-   "titles": [
-    "Dune: Part Three",
-    "Dűne - Harmadik rész"
-   ],
-   "sources": {
-    "originalTitle": "mom",
-    "year": "mom",
-    "runtimeMin": "mom",
-    "ageRating": "mom",
-    "distributor": "urania",
-    "director": "mom",
-    "posterUrl": "mom",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Dune: Part Three",
-   "year": 2026,
-   "runtimeMin": 150,
-   "ageRating": "16",
-   "distributor": "InterCom",
-   "director": "Denis Villeneuve",
-   "imdbId": null,
-   "posterUrl": "https://cinemamom.hu/cache/images/1112/poster_540x800.jpg?1795046421",
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118135826_cg7cb1f2tar.jpg",
-   "genres": [
-    "akció",
-    "dráma",
-    "kaland",
-    "sci-fi"
-   ],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/dune-harmadik-resz",
-    "mom": "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112"
-   }
-  },
-  "hogyan tudnek elni nelkuled 2": {
-   "id": "hogyan tudnek elni nelkuled 2",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "titles": [
-    "Hogyan tudnék élni nélküled? 2."
-   ],
-   "sources": {
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": null,
-   "year": 2026,
-   "runtimeMin": 116,
-   "ageRating": "12",
-   "distributor": "InterCom",
-   "director": "Dyga Zsombor",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261026112240_6np4qn6qp9f.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/hogyan-tudnek-elni-nelkuled-2-"
-   }
-  },
-  "a mikulas muhelye": {
-   "id": "a mikulas muhelye",
-   "title": "A Mikulás műhelye",
-   "titles": [
-    "A Mikulás műhelye"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Julenissens verksted",
-   "year": 2026,
-   "runtimeMin": 75,
-   "ageRating": "KN",
-   "distributor": "ADS Service",
-   "director": "Rasmus A. Sivertsen, Mette Tange",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261124132144_kx0u4c726f9.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/a-mikulas-muhelye"
-   }
-  },
   "szikrazo csok": {
    "id": "szikrazo csok",
    "title": "Szikrázó csók",
@@ -337,7 +185,7 @@
     "distributor": "urania",
     "director": "urania",
     "imdbId": "cirko",
-    "stillUrl": "urania"
+    "stillUrl": "cirko"
    },
    "conflicts": {
     "originalTitle": [
@@ -355,120 +203,11 @@
    "director": "Pierre Salvadori",
    "imdbId": "tt37163509",
    "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261217154714_x96axqbgheb.jpg",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4370&ext=jpg&th=main_premier",
    "genres": [],
    "detailUrls": {
-    "urania": "https://urania-nf.hu/film/szikrazo-csok-premier-elotti-vetites",
-    "cirko": "https://www.cirkogejzir.hu/filmek/szikrazo-csok/1242/"
-   }
-  },
-  "holnap szerelmes leszek": {
-   "id": "holnap szerelmes leszek",
-   "title": "Holnap szerelmes leszek",
-   "titles": [
-    "Holnap szerelmes leszek"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Demain je tombe amoureux",
-   "year": 2026,
-   "runtimeMin": 107,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Martin Provost",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261210155258_nghpn18hpmy.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/holnap-szerelmes-leszek-premier-elotti-vetites"
-   }
-  },
-  "szep uj szerelem": {
-   "id": "szep uj szerelem",
-   "title": "Szép új szerelem",
-   "titles": [
-    "Szép új szerelem"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "imdbId": "cirko",
-    "stillUrl": "urania"
-   },
-   "conflicts": {
-    "originalTitle": [
-     {
-      "cinemaId": "cirko",
-      "value": "Brave New Love"
-     }
-    ]
-   },
-   "originalTitle": "Fagre nye kærlighed",
-   "year": 2026,
-   "runtimeMin": 105,
-   "ageRating": "18",
-   "distributor": "Cirko Film",
-   "director": "Maria Bäck",
-   "imdbId": "tt38783328",
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261207095939_kzssvtxkmce.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/szep-uj-szerelem",
-    "cirko": "https://www.cirkogejzir.hu/filmek/szep-uj-szerelem/1258/"
-   }
-  },
-  "karacsonyra megjovok": {
-   "id": "karacsonyra megjovok",
-   "title": "Karácsonyra megjövök",
-   "titles": [
-    "Karácsonyra megjövök"
-   ],
-   "sources": {
-    "year": "mom",
-    "runtimeMin": "mom",
-    "ageRating": "mom",
-    "distributor": "urania",
-    "director": "mom",
-    "posterUrl": "mom",
-    "stillUrl": "urania"
-   },
-   "conflicts": {
-    "runtimeMin": [
-     {
-      "cinemaId": "urania",
-      "value": 90
-     }
-    ]
-   },
-   "originalTitle": null,
-   "year": 2026,
-   "runtimeMin": 96,
-   "ageRating": "12",
-   "distributor": "Vertigo Média",
-   "director": "Herendi Gábor",
-   "imdbId": null,
-   "posterUrl": "https://cinemamom.hu/cache/images/1117/poster_540x800.jpg?1795430976",
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118155824_ff1ka4jgb7b.jpg",
-   "genres": [
-    "családi",
-    "vígjáték"
-   ],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/karacsonyra-megjovok",
-    "mom": "https://cinemamom.hu/film/karacsonyra-megjovok-1117"
+    "cirko": "https://www.cirkogejzir.hu/filmek/szikrazo-csok/1242/",
+    "urania": "https://urania-nf.hu/film/szikrazo-csok-premier-elotti-vetites"
    }
   },
   "csaladi kviz": {
@@ -546,6 +285,43 @@
     "cirko": "https://www.cirkogejzir.hu/filmek/vilma-es-a-ferfiak/1044/"
    }
   },
+  "dune harmadik resz": {
+   "id": "dune harmadik resz",
+   "title": "Dűne - Harmadik rész",
+   "titles": [
+    "Dune: Part Three",
+    "Dűne - Harmadik rész"
+   ],
+   "sources": {
+    "originalTitle": "mom",
+    "year": "mom",
+    "runtimeMin": "mom",
+    "ageRating": "mom",
+    "distributor": "urania",
+    "director": "mom",
+    "posterUrl": "mom",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Dune: Part Three",
+   "year": 2026,
+   "runtimeMin": 150,
+   "ageRating": "16",
+   "distributor": "InterCom",
+   "director": "Denis Villeneuve",
+   "imdbId": null,
+   "posterUrl": "https://cinemamom.hu/cache/images/1112/poster_540x800.jpg?1795046421",
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118135826_cg7cb1f2tar.jpg",
+   "genres": [
+    "akció",
+    "dráma",
+    "kaland",
+    "sci-fi"
+   ],
+   "detailUrls": {
+    "mom": "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112",
+    "urania": "https://urania-nf.hu/film/dune-harmadik-resz"
+   }
+  },
   "bosszuallok doctor doom ebredese": {
    "id": "bosszuallok doctor doom ebredese",
    "title": "Bosszúállók: Doctor Doom ébredése",
@@ -577,6 +353,76 @@
    ],
    "detailUrls": {
     "mom": "https://cinemamom.hu/film/bosszuallok-doctor-doom-ebredese-1119"
+   }
+  },
+  "karacsonyra megjovok": {
+   "id": "karacsonyra megjovok",
+   "title": "Karácsonyra megjövök",
+   "titles": [
+    "Karácsonyra megjövök"
+   ],
+   "sources": {
+    "year": "mom",
+    "runtimeMin": "mom",
+    "ageRating": "mom",
+    "distributor": "urania",
+    "director": "mom",
+    "posterUrl": "mom",
+    "stillUrl": "urania"
+   },
+   "conflicts": {
+    "runtimeMin": [
+     {
+      "cinemaId": "urania",
+      "value": 90
+     }
+    ]
+   },
+   "originalTitle": null,
+   "year": 2026,
+   "runtimeMin": 96,
+   "ageRating": "12",
+   "distributor": "Vertigo Média",
+   "director": "Herendi Gábor",
+   "imdbId": null,
+   "posterUrl": "https://cinemamom.hu/cache/images/1117/poster_540x800.jpg?1795430976",
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118155824_ff1ka4jgb7b.jpg",
+   "genres": [
+    "családi",
+    "vígjáték"
+   ],
+   "detailUrls": {
+    "mom": "https://cinemamom.hu/film/karacsonyra-megjovok-1117",
+    "urania": "https://urania-nf.hu/film/karacsonyra-megjovok"
+   }
+  },
+  "az erdo zeneje": {
+   "id": "az erdo zeneje",
+   "title": "Az erdő zenéje",
+   "titles": [
+    "Az erdő zenéje"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Le chant des forêts",
+   "year": 2025,
+   "runtimeMin": 93,
+   "ageRating": "12",
+   "distributor": "Mozinet",
+   "director": "Vincent Munier",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261002172133_2m408yraspe.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/az-erdo-zeneje"
    }
   },
   "harom nap szeptemberben": {
@@ -637,6 +483,34 @@
     "urania": "https://urania-nf.hu/film/moulin"
    }
   },
+  "hogyan tudnek elni nelkuled 2": {
+   "id": "hogyan tudnek elni nelkuled 2",
+   "title": "Hogyan tudnék élni nélküled? 2.",
+   "titles": [
+    "Hogyan tudnék élni nélküled? 2."
+   ],
+   "sources": {
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": null,
+   "year": 2026,
+   "runtimeMin": 116,
+   "ageRating": "12",
+   "distributor": "InterCom",
+   "director": "Dyga Zsombor",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261026112240_6np4qn6qp9f.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/hogyan-tudnek-elni-nelkuled-2-"
+   }
+  },
   "jumanji a nagy szokes": {
    "id": "jumanji a nagy szokes",
    "title": "Jumanji – A nagy szökés",
@@ -695,6 +569,45 @@
    "genres": [],
    "detailUrls": {
     "urania": "https://urania-nf.hu/film/a-legmaganyosabb-ember-a-varosban"
+   }
+  },
+  "szep uj szerelem": {
+   "id": "szep uj szerelem",
+   "title": "Szép új szerelem",
+   "titles": [
+    "Szép új szerelem"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "conflicts": {
+    "originalTitle": [
+     {
+      "cinemaId": "cirko",
+      "value": "Brave New Love"
+     }
+    ]
+   },
+   "originalTitle": "Fagre nye kærlighed",
+   "year": 2026,
+   "runtimeMin": 105,
+   "ageRating": "18",
+   "distributor": "Cirko Film",
+   "director": "Maria Bäck",
+   "imdbId": "tt38783328",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4462&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/szep-uj-szerelem/1258/",
+    "urania": "https://urania-nf.hu/film/szep-uj-szerelem"
    }
   },
   "behemoth": {
@@ -1174,6 +1087,35 @@
     "urania": "https://urania-nf.hu/film/a-tehetseges-gyilkos-premier-elotti-vetites"
    }
   },
+  "holnap szerelmes leszek": {
+   "id": "holnap szerelmes leszek",
+   "title": "Holnap szerelmes leszek",
+   "titles": [
+    "Holnap szerelmes leszek"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Demain je tombe amoureux",
+   "year": 2026,
+   "runtimeMin": 107,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Martin Provost",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261210155258_nghpn18hpmy.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/holnap-szerelmes-leszek-premier-elotti-vetites"
+   }
+  },
   "el camino talald meg az utad": {
    "id": "el camino talald meg az utad",
    "title": "El Camino - Találd meg az utad",
@@ -1290,6 +1232,64 @@
    "genres": [],
    "detailUrls": {
     "cirko": "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/"
+   }
+  },
+  "a hokiralyno": {
+   "id": "a hokiralyno",
+   "title": "A Hókirálynő",
+   "titles": [
+    "A Hókirálynő"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Reisen mot nord",
+   "year": 2026,
+   "runtimeMin": 85,
+   "ageRating": "6",
+   "distributor": "ADS Service",
+   "director": "Bente Lohne",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261124121419_8e7fwywrwz4.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/a-hokiralyno"
+   }
+  },
+  "a mikulas muhelye": {
+   "id": "a mikulas muhelye",
+   "title": "A Mikulás műhelye",
+   "titles": [
+    "A Mikulás műhelye"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Julenissens verksted",
+   "year": 2026,
+   "runtimeMin": 75,
+   "ageRating": "KN",
+   "distributor": "ADS Service",
+   "director": "Rasmus A. Sivertsen, Mette Tange",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261124132144_kx0u4c726f9.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/a-mikulas-muhelye"
    }
   },
   "exhibition on screen turner constable": {
@@ -2376,210 +2376,6 @@
   }
  },
  "showtimes": [
-  {
-   "id": "urania:1556540",
-   "cinemaId": "urania",
-   "rawTitle": "A Hókirálynő",
-   "title": "A Hókirálynő",
-   "startsAt": "2026-12-24T11:00:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-hokiralyno-200749/1556540",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Reisen mot nord norvég animációs film, 85 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a hokiralyno"
-  },
-  {
-   "id": "urania:1556605",
-   "cinemaId": "urania",
-   "rawTitle": "Az erdő zenéje",
-   "title": "Az erdő zenéje",
-   "startsAt": "2026-12-24T11:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/az-erdo-zeneje-200115/1556605",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Le chant des forêts francia természetfilm, 93 perc, 2025 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "az erdo zeneje"
-  },
-  {
-   "id": "urania:1556657",
-   "cinemaId": "urania",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-24T11:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-201354/1556657",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556576",
-   "cinemaId": "urania",
-   "rawTitle": "Hogyan tudnék élni nélküled? 2.",
-   "title": "Hogyan tudnék élni nélküled? 2.",
-   "startsAt": "2026-12-24T11:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/hogyan-tudnek-elni-nelkuled-2--199980/1556576",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar zenés vígjáték, 116 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "hogyan tudnek elni nelkuled 2"
-  },
-  {
-   "id": "urania:1556545",
-   "cinemaId": "urania",
-   "rawTitle": "A Mikulás műhelye",
-   "title": "A Mikulás műhelye",
-   "startsAt": "2026-12-24T12:45:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-mikulas-muhelye-201643/1556545",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Julenissens verksted norvég animációs film, 75 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a mikulas muhelye"
-  },
-  {
-   "id": "urania:1556665",
-   "cinemaId": "urania",
-   "rawTitle": "Szikrázó csók - Premier előtti vetítés",
-   "title": "Szikrázó csók",
-   "startsAt": "2026-12-24T13:45:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/szikrazo-csok-premier-elotti-vetites-201529/1556665",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "La Vénus électrique francia-belga kosztümös romantikus vígjáték, 123 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "szikrazo csok"
-  },
-  {
-   "id": "urania:1551387",
-   "cinemaId": "urania",
-   "rawTitle": "Holnap szerelmes leszek - Premier előtti vetítés",
-   "title": "Holnap szerelmes leszek",
-   "startsAt": "2026-12-24T14:00:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/holnap-szerelmes-leszek-premier-elotti-vetites-201263/1551387",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "Demain je tombe amoureux francia-belga romantikus film, 107 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "holnap szerelmes leszek"
-  },
-  {
-   "id": "urania:1556609",
-   "cinemaId": "urania",
-   "rawTitle": "Szép új szerelem",
-   "title": "Szép új szerelem",
-   "startsAt": "2026-12-24T14:00:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/szep-uj-szerelem-201059/1556609",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Fagre nye kærlighed dán-svéd-görög filmdráma, 105 perc, 2026 dán, norvég és angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "szep uj szerelem"
-  },
-  {
-   "id": "urania:1556546",
-   "cinemaId": "urania",
-   "rawTitle": "Karácsonyra megjövök",
-   "title": "Karácsonyra megjövök",
-   "startsAt": "2026-12-24T14:15:00+01:00",
-   "hall": "Díszterem",
-   "lang": "HU",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/karacsonyra-megjovok-200752/1556546",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "magyar családi vígjáték, 90 perc, 2026 magyar nyelven"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "karacsonyra megjovok"
-  },
   {
    "id": "cirko:48372",
    "cinemaId": "cirko",
