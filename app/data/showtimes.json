@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-23T19:59:40.732Z",
+ "generatedAt": "2026-12-24T00:28:45.580Z",
  "timezone": "Europe/Budapest",
  "cinemas": {
   "cc-arena": {
    "name": "Cinema City Arena",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -16,7 +16,7 @@
   "cc-westend": {
    "name": "Cinema City WestEnd",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -26,7 +26,7 @@
   "cc-allee": {
    "name": "Cinema City Allee",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -36,10 +36,10 @@
   "mom": {
    "name": "Cinema MOM (MOM Park)",
    "website": "https://cinemamom.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
-   "lastSuccessAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastSuccessAt": "2026-12-24T00:28:45.580Z",
    "status": "ok",
-   "count": 90,
+   "count": 91,
    "priceStatus": "ok",
    "price": {
     "huf": 3790,
@@ -53,7 +53,7 @@
   "etele": {
    "name": "ETELE Cinema",
    "website": "https://etelecinema.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": "2026-12-21T15:23:47.813Z",
    "status": "error",
    "count": 0,
@@ -62,7 +62,7 @@
   "gobuda": {
    "name": "GOBUDA Mozi",
    "website": "https://gobudamozi.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": "2026-12-21T23:35:29.688Z",
    "status": "structure_changed",
    "count": 0,
@@ -71,7 +71,7 @@
   "puskin": {
    "name": "Puskin Art Mozi",
    "website": "https://puskinmozi.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -81,7 +81,7 @@
   "muvesz": {
    "name": "Művész Art Mozi",
    "website": "https://muveszmozi.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -91,7 +91,7 @@
   "toldi": {
    "name": "Toldi Art Mozi",
    "website": "https://toldimozi.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -101,7 +101,7 @@
   "taban": {
    "name": "Tabán Art Mozi",
    "website": "https://tabanartmozi.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -111,7 +111,7 @@
   "kino": {
    "name": "Kino Cafe Mozi",
    "website": "https://kinocafemozi.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -121,8 +121,8 @@
   "urania": {
    "name": "Uránia Nemzeti Filmszínház",
    "website": "https://urania-nf.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
-   "lastSuccessAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastSuccessAt": "2026-12-24T00:28:45.580Z",
    "status": "ok",
    "count": 120,
    "priceStatus": "ok",
@@ -145,7 +145,7 @@
   "bem": {
    "name": "Bem Mozi",
    "website": null,
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "no_source",
@@ -155,8 +155,8 @@
   "cirko": {
    "name": "Cirko-Gejzír Mozi",
    "website": "https://www.cirkogejzir.hu",
-   "lastRunAt": "2026-12-23T19:59:40.732Z",
-   "lastSuccessAt": "2026-12-23T19:59:40.732Z",
+   "lastRunAt": "2026-12-24T00:28:45.580Z",
+   "lastSuccessAt": "2026-12-24T00:28:45.580Z",
    "status": "ok",
    "count": 108,
    "priceStatus": "ok",
@@ -2046,6 +2046,36 @@
    "genres": [],
    "detailUrls": {
     "urania": "https://urania-nf.hu/film/mindent-lathattok-kozonsegtalalkozo"
+   }
+  },
+  "exhibition egy zseni latomasai hieronymus bosch kulonos vilaga": {
+   "id": "exhibition egy zseni latomasai hieronymus bosch kulonos vilaga",
+   "title": "Exhibition: Egy zseni látomásai - Hieronymus Bosch különös világa",
+   "titles": [
+    "Exhibition: Egy zseni látomásai - Hieronymus Bosch különös világa"
+   ],
+   "sources": {
+    "originalTitle": "mom",
+    "year": "mom",
+    "runtimeMin": "mom",
+    "ageRating": "mom",
+    "director": "mom",
+    "posterUrl": "mom"
+   },
+   "originalTitle": "Exhibition: The Curious World of Hieronymus Bosch",
+   "year": 2027,
+   "runtimeMin": 87,
+   "ageRating": "12",
+   "distributor": null,
+   "director": "David Bickerstaff",
+   "imdbId": null,
+   "posterUrl": "https://cinemamom.hu/cache/images/382/poster_540x800.jpg?1797364806",
+   "stillUrl": null,
+   "genres": [
+    "dokumentumfilm"
+   ],
+   "detailUrls": {
+    "mom": "https://cinemamom.hu/film/exhibition-egy-zseni-latomasai-hieronymus-bosch-kulonos-vilaga-382"
    }
   },
   "akkor ejjel": {
@@ -11011,6 +11041,37 @@
     "basis": "cinema"
    },
    "filmId": "mindent lathattok kozonsegtalalkozo"
+  },
+  {
+   "id": "mom:27471",
+   "cinemaId": "mom",
+   "rawTitle": "Exhibition: Egy zseni látomásai - Hieronymus Bosch különös világa",
+   "title": "Exhibition: Egy zseni látomásai - Hieronymus Bosch különös világa",
+   "startsAt": "2027-01-09T11:30:00+01:00",
+   "hall": "3",
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27471",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "other",
+     "label": "Exhibition sorozat",
+     "huf": 2690,
+     "feeHuf": 140
+    }
+   ],
+   "extra": {
+    "langLine": "Feliratos (angol hang)",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 2690,
+    "label": "Exhibition sorozat",
+    "basis": "show",
+    "note": "only"
+   },
+   "filmId": "exhibition egy zseni latomasai hieronymus bosch kulonos vilaga"
   },
   {
    "id": "urania:1554849",

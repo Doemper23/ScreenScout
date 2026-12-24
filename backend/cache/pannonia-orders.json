@@ -1,5 +1,19 @@
 {
  "mom": {
+  "27471": {
+   "lang": "OV",
+   "hall": "3",
+   "formats": [],
+   "prices": [
+    {
+     "type": "other",
+     "label": "Exhibition sorozat",
+     "huf": 2690,
+     "feeHuf": 140
+    }
+   ],
+   "langLine": "Feliratos (angol hang)"
+  },
   "27512": {
    "lang": "DUB",
    "hall": "1",

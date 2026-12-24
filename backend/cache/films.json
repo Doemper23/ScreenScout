@@ -84,7 +84,7 @@
   }
  },
  "https://cinemamom.hu/film/karacsonyra-megjovok-1117": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
   "data": {
    "originalTitle": null,
    "year": 2026,
@@ -100,7 +100,7 @@
   }
  },
  "https://gobudamozi.hu/film/karacsonyra-megjovok-956": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
   "data": {
    "originalTitle": null,
    "year": 2026,
@@ -116,7 +116,7 @@
   }
  },
  "https://gobudamozi.hu/film/hogyan-tudnek-elni-nelkuled-2-923": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
   "data": {
    "originalTitle": null,
    "year": 2026,
@@ -133,7 +133,7 @@
   }
  },
  "https://gobudamozi.hu/film/menyemre-utok-953": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
   "data": {
    "originalTitle": "Focker In-Law",
    "year": 2026,
@@ -148,7 +148,7 @@
   }
  },
  "https://gobudamozi.hu/film/hexe-a-varazslat-birodalma-954": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
   "data": {
    "originalTitle": "Hexed",
    "year": 2026,
@@ -274,7 +274,7 @@
   }
  },
  "https://cinemamom.hu/film/bosszuallok-doctor-doom-ebredese-1119": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
   "data": {
    "originalTitle": "Avengers: Doomsday",
    "year": 2026,
@@ -291,7 +291,7 @@
   }
  },
  "https://cinemamom.hu/film/dune-harmadik-resz-1111": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
   "data": {
    "originalTitle": "Dune: Part Three",
    "year": 2026,
@@ -309,7 +309,7 @@
   }
  },
  "https://cinemamom.hu/film/avengers-doomsday-original-language-with-hungarian-subtitles-1120": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
   "data": {
    "originalTitle": "Avengers: Doomsday",
    "year": 2026,
@@ -326,7 +326,7 @@
   }
  },
  "https://gobudamozi.hu/film/bosszuallok-doctor-doom-ebredese-959": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
   "data": {
    "originalTitle": "Avengers: Doomsday",
    "year": 2026,
@@ -400,7 +400,7 @@
   }
  },
  "https://gobudamozi.hu/film/jumanji-a-nagy-szokes-961": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
   "data": {
    "originalTitle": "Jumanji: Open World",
    "year": 2026,
@@ -572,6 +572,21 @@
    "imdbId": "tt14961016",
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=3637&ext=jpg&th=main_premier",
    "genres": []
+  }
+ },
+ "https://cinemamom.hu/film/exhibition-egy-zseni-latomasai-hieronymus-bosch-kulonos-vilaga-382": {
+  "fetchedAt": "2026-12-24T00:28:45.580Z",
+  "data": {
+   "originalTitle": "Exhibition: The Curious World of Hieronymus Bosch",
+   "year": 2027,
+   "director": "David Bickerstaff",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 87,
+   "posterUrl": "https://cinemamom.hu/cache/images/382/poster_540x800.jpg?1797364806",
+   "genres": [
+    "Dokumentumfilm"
+   ]
   }
  }
 }
