@@ -588,5 +588,18 @@
     "Dokumentumfilm"
    ]
   }
+ },
+ "https://cinemamom.hu/film/a-makktunder-csodai-babszinhaz-256": {
+  "fetchedAt": "2026-12-26T13:04:40.123Z",
+  "data": {
+   "originalTitle": "A Makktündér csodái",
+   "year": 2027,
+   "director": "Niklesz Ildikó, Ametist Bábszínház",
+   "ageRating": null,
+   "ageText": "A tartalom nem rendelkezik korhatár besorolással",
+   "runtimeMin": 50,
+   "posterUrl": "https://cinemamom.hu/cache/images/256/poster_540x800.jpg?1783339449",
+   "genres": []
+  }
  }
 }
