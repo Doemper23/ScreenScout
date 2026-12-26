@@ -1,6 +1,6 @@
 {
  "https://www.cirkogejzir.hu/filmek/egy-szobalany-naploja/1255/": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": "Le journal d'une femme de chambre / Diary of a Chambermaid",
    "year": 2026,
@@ -14,7 +14,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/alattunk-dobog/1252/": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": null,
    "year": 2026,
@@ -28,7 +28,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/el-camino-talald-meg-az-utad/1230/": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": "Compostelle / Santiago: The Camino Therapy",
    "year": 2026,
@@ -42,7 +42,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/szikrazo-csok/1242/": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": "La Vénus électrique / The Electric Kiss",
    "year": 2026,
@@ -56,7 +56,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/csaladi-kviz/1262/": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": "Camembert / Family Quiz",
    "year": 2026,
@@ -70,7 +70,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/vilma-es-a-ferfiak/1044/": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": "Tre menn til Vilma",
    "year": 2024,
@@ -238,7 +238,7 @@
   }
  },
  "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": "Dune: Part Three",
    "year": 2026,
@@ -256,7 +256,7 @@
   }
  },
  "https://gobudamozi.hu/film/dune-harmadik-resz-946": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": "Dune: Part Three",
    "year": 2026,
@@ -372,7 +372,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/dragakovek/1092/": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": "Diamanti / Diamonds",
    "year": 2024,
@@ -386,7 +386,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/a-hajfonat/1084/": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": "The Braid",
    "year": 2023,
@@ -561,7 +561,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/en-meg-itt-vagyok/1072/": {
-  "fetchedAt": "2026-12-23T19:59:40.732Z",
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
    "originalTitle": "Ainda Estou Aqui / I'm Still Here",
    "year": 2024,
@@ -599,6 +599,20 @@
    "ageText": "A tartalom nem rendelkezik korhatár besorolással",
    "runtimeMin": 50,
    "posterUrl": "https://cinemamom.hu/cache/images/256/poster_540x800.jpg?1783339449",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/satantango/158/": {
+  "fetchedAt": "2026-12-26T20:54:41.731Z",
+  "data": {
+   "originalTitle": null,
+   "year": 1994,
+   "runtimeMin": 439,
+   "ageRating": "12",
+   "director": "Tarr Béla, a rendező munkatársa: Hranitzky Ágnes",
+   "distributor": "Cirko Film",
+   "imdbId": "tt0111341",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=1270&ext=jpg&th=main_premier",
    "genres": []
   }
  }
