@@ -342,20 +342,6 @@
    ]
   }
  },
- "https://www.cirkogejzir.hu/filmek/keseru-karacsony/1192/": {
-  "fetchedAt": "2026-12-24T21:59:17.074Z",
-  "data": {
-   "originalTitle": "Amarga Navidad / Bitter Christmas",
-   "year": 2026,
-   "runtimeMin": 111,
-   "ageRating": "16",
-   "director": "Pedro Almodóvar",
-   "distributor": "Cirko Film",
-   "imdbId": "tt28088049",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4110&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://gobudamozi.hu/film/angry-birds-3-a-film-962": {
   "fetchedAt": "2026-12-24T21:59:17.074Z",
   "data": {
