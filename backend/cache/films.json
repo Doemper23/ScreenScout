@@ -182,7 +182,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/szep-uj-szerelem/1258/": {
-  "fetchedAt": "2026-12-24T21:59:17.074Z",
+  "fetchedAt": "2026-12-28T16:41:04.874Z",
   "data": {
    "originalTitle": "Brave New Love",
    "year": 2026,
@@ -196,7 +196,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/szerelmem-marokko/1177/": {
-  "fetchedAt": "2026-12-24T21:59:17.074Z",
+  "fetchedAt": "2026-12-28T16:41:04.874Z",
   "data": {
    "originalTitle": "Calle Málaga",
    "year": 2025,
@@ -210,7 +210,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/": {
-  "fetchedAt": "2026-12-24T21:59:17.074Z",
+  "fetchedAt": "2026-12-28T16:41:04.874Z",
   "data": {
    "originalTitle": "Homo Argentum",
    "year": 2025,
@@ -224,7 +224,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/father-mother-sister-brother/1142/": {
-  "fetchedAt": "2026-12-24T21:59:17.074Z",
+  "fetchedAt": "2026-12-28T16:41:04.874Z",
   "data": {
    "originalTitle": null,
    "year": 2025,
@@ -343,7 +343,7 @@
   }
  },
  "https://gobudamozi.hu/film/angry-birds-3-a-film-962": {
-  "fetchedAt": "2026-12-24T21:59:17.074Z",
+  "fetchedAt": "2026-12-28T16:41:04.874Z",
   "data": {
    "originalTitle": "Angry Birds 3",
    "year": 2026,
@@ -416,7 +416,7 @@
   }
  },
  "https://cinemamom.hu/film/jumanji-a-nagy-szokes-1121": {
-  "fetchedAt": "2026-12-25T13:48:26.576Z",
+  "fetchedAt": "2026-12-28T16:41:04.874Z",
   "data": {
    "originalTitle": "Jumanji: Open World",
    "year": 2026,
@@ -432,7 +432,7 @@
   }
  },
  "https://cinemamom.hu/film/hexe-a-varazslat-birodalma-1115": {
-  "fetchedAt": "2026-12-25T13:48:26.576Z",
+  "fetchedAt": "2026-12-28T16:41:04.874Z",
   "data": {
    "originalTitle": "Hexed",
    "year": 2026,
@@ -560,34 +560,6 @@
    "genres": []
   }
  },
- "https://cinemamom.hu/film/exhibition-egy-zseni-latomasai-hieronymus-bosch-kulonos-vilaga-382": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
-  "data": {
-   "originalTitle": "Exhibition: The Curious World of Hieronymus Bosch",
-   "year": 2027,
-   "director": "David Bickerstaff",
-   "ageRating": "12",
-   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
-   "runtimeMin": 87,
-   "posterUrl": "https://cinemamom.hu/cache/images/382/poster_540x800.jpg?1797364806",
-   "genres": [
-    "Dokumentumfilm"
-   ]
-  }
- },
- "https://cinemamom.hu/film/a-makktunder-csodai-babszinhaz-256": {
-  "fetchedAt": "2026-12-26T13:04:40.123Z",
-  "data": {
-   "originalTitle": "A Makktündér csodái",
-   "year": 2027,
-   "director": "Niklesz Ildikó, Ametist Bábszínház",
-   "ageRating": null,
-   "ageText": "A tartalom nem rendelkezik korhatár besorolással",
-   "runtimeMin": 50,
-   "posterUrl": "https://cinemamom.hu/cache/images/256/poster_540x800.jpg?1783339449",
-   "genres": []
-  }
- },
  "https://www.cirkogejzir.hu/filmek/satantango/158/": {
   "fetchedAt": "2026-12-26T20:54:41.731Z",
   "data": {
@@ -602,19 +574,18 @@
    "genres": []
   }
  },
- "https://cinemamom.hu/film/exhibition-on-screen-en-claude-monet-1123": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
+ "https://www.cirkogejzir.hu/filmek/kiki-a-csoportban/1186/": {
+  "fetchedAt": "2026-12-28T16:41:04.874Z",
   "data": {
-   "originalTitle": "I, Claude Monet",
-   "year": 2027,
-   "director": "Phil Grabsky",
-   "ageRating": "12",
-   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
-   "runtimeMin": 90,
-   "posterUrl": "https://cinemamom.hu/cache/images/1123/poster_540x800.jpg?1797338242",
-   "genres": [
-    "Dokumentumfilm"
-   ]
+   "originalTitle": null,
+   "year": 2010,
+   "runtimeMin": 53,
+   "ageRating": "16",
+   "director": "Xantus János",
+   "distributor": "Cirko Film",
+   "imdbId": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4081&ext=png&th=main_premier",
+   "genres": []
   }
  }
 }
