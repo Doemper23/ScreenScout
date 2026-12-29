@@ -1,12 +1,12 @@
 {
  "schema": 2,
- "generatedAt": "2026-12-28T16:41:04.874Z",
+ "generatedAt": "2026-12-29T01:05:59.493Z",
  "timezone": "Europe/Budapest",
  "cinemas": {
   "cc-arena": {
    "name": "Cinema City Arena",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -16,7 +16,7 @@
   "cc-westend": {
    "name": "Cinema City WestEnd",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -26,7 +26,7 @@
   "cc-allee": {
    "name": "Cinema City Allee",
    "website": "https://www.cinemacity.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -36,10 +36,10 @@
   "mom": {
    "name": "Cinema MOM (MOM Park)",
    "website": "https://cinemamom.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
-   "lastSuccessAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
+   "lastSuccessAt": "2026-12-29T01:05:59.493Z",
    "status": "ok",
-   "count": 92,
+   "count": 98,
    "priceStatus": "ok",
    "price": {
     "huf": 3790,
@@ -53,7 +53,7 @@
   "etele": {
    "name": "ETELE Cinema",
    "website": "https://etelecinema.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": "2026-12-21T15:23:47.813Z",
    "status": "error",
    "count": 0,
@@ -62,7 +62,7 @@
   "gobuda": {
    "name": "GOBUDA Mozi",
    "website": "https://gobudamozi.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": "2026-12-21T23:35:29.688Z",
    "status": "structure_changed",
    "count": 0,
@@ -71,7 +71,7 @@
   "puskin": {
    "name": "Puskin Art Mozi",
    "website": "https://puskinmozi.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -81,7 +81,7 @@
   "muvesz": {
    "name": "Művész Art Mozi",
    "website": "https://muveszmozi.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -91,7 +91,7 @@
   "toldi": {
    "name": "Toldi Art Mozi",
    "website": "https://toldimozi.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -101,7 +101,7 @@
   "taban": {
    "name": "Tabán Art Mozi",
    "website": "https://tabanartmozi.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -111,7 +111,7 @@
   "kino": {
    "name": "Kino Cafe Mozi",
    "website": "https://kinocafemozi.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "terms",
@@ -121,10 +121,10 @@
   "urania": {
    "name": "Uránia Nemzeti Filmszínház",
    "website": "https://urania-nf.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
-   "lastSuccessAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
+   "lastSuccessAt": "2026-12-29T01:05:59.493Z",
    "status": "ok",
-   "count": 139,
+   "count": 135,
    "priceStatus": "ok",
    "price": {
     "huf": 3100,
@@ -145,7 +145,7 @@
   "bem": {
    "name": "Bem Mozi",
    "website": null,
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
    "lastSuccessAt": null,
    "status": "disabled",
    "disabledBy": "no_source",
@@ -155,10 +155,10 @@
   "cirko": {
    "name": "Cirko-Gejzír Mozi",
    "website": "https://www.cirkogejzir.hu",
-   "lastRunAt": "2026-12-28T16:41:04.874Z",
-   "lastSuccessAt": "2026-12-28T16:41:04.874Z",
+   "lastRunAt": "2026-12-29T01:05:59.493Z",
+   "lastSuccessAt": "2026-12-29T01:05:59.493Z",
    "status": "ok",
-   "count": 82,
+   "count": 122,
    "priceStatus": "ok",
    "price": {
     "huf": 3500,
@@ -171,339 +171,6 @@
   }
  },
  "films": {
-  "el camino talald meg az utad": {
-   "id": "el camino talald meg az utad",
-   "title": "El Camino - Találd meg az utad",
-   "titles": [
-    "El Camino - Találd meg az utad"
-   ],
-   "sources": {
-    "originalTitle": "cirko",
-    "year": "cirko",
-    "runtimeMin": "cirko",
-    "ageRating": "cirko",
-    "distributor": "cirko",
-    "director": "cirko",
-    "imdbId": "cirko",
-    "stillUrl": "cirko"
-   },
-   "originalTitle": "Compostelle / Santiago: The Camino Therapy",
-   "year": 2026,
-   "runtimeMin": 113,
-   "ageRating": "12",
-   "distributor": "Cirko Film",
-   "director": "Yann Samuell",
-   "imdbId": "tt39814688",
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4318&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/el-camino-talald-meg-az-utad/1230/"
-   }
-  },
-  "szikrazo csok": {
-   "id": "szikrazo csok",
-   "title": "Szikrázó csók",
-   "titles": [
-    "Szikrázó csók"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "imdbId": "cirko",
-    "stillUrl": "cirko"
-   },
-   "conflicts": {
-    "originalTitle": [
-     {
-      "cinemaId": "cirko",
-      "value": "La Vénus électrique / The Electric Kiss"
-     }
-    ]
-   },
-   "originalTitle": "La Vénus électrique",
-   "year": 2026,
-   "runtimeMin": 123,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Pierre Salvadori",
-   "imdbId": "tt37163509",
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4370&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/szikrazo-csok/1242/",
-    "urania": "https://urania-nf.hu/film/szikrazo-csok-premier-elotti-vetites"
-   }
-  },
-  "a fekete golyo": {
-   "id": "a fekete golyo",
-   "title": "A fekete golyó",
-   "titles": [
-    "A fekete golyó",
-    "A fekete golyó - Premier előtti vetítés és irodalmi est"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "La bola negra",
-   "year": 2026,
-   "runtimeMin": 160,
-   "ageRating": "16",
-   "distributor": "Mozinet",
-   "director": "Javier Ambrossi, Javier Calvo",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261112170157_rjfrk6hxkw6.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/-a-fekete-golyo-premier-elotti-vetites"
-   }
-  },
-  "bosszuallok doctor doom ebredese": {
-   "id": "bosszuallok doctor doom ebredese",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "titles": [
-    "Avengers: Doomsday",
-    "Bosszúállók: Doctor Doom ébredése"
-   ],
-   "sources": {
-    "originalTitle": "mom",
-    "year": "mom",
-    "runtimeMin": "mom",
-    "ageRating": "mom",
-    "director": "mom",
-    "posterUrl": "mom"
-   },
-   "originalTitle": "Avengers: Doomsday",
-   "year": 2026,
-   "runtimeMin": 150,
-   "ageRating": "16",
-   "distributor": null,
-   "director": "Anthony Russo, Joe Russo",
-   "imdbId": null,
-   "posterUrl": "https://cinemamom.hu/cache/images/1119/poster_540x800.jpg?1796338867",
-   "stillUrl": null,
-   "genres": [
-    "akció",
-    "kaland",
-    "sci-fi"
-   ],
-   "detailUrls": {
-    "mom": "https://cinemamom.hu/film/bosszuallok-doctor-doom-ebredese-1119"
-   }
-  },
-  "csaladi kviz": {
-   "id": "csaladi kviz",
-   "title": "Családi kvíz",
-   "titles": [
-    "Családi kvíz"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "imdbId": "cirko",
-    "stillUrl": "cirko"
-   },
-   "conflicts": {
-    "originalTitle": [
-     {
-      "cinemaId": "cirko",
-      "value": "Camembert / Family Quiz"
-     }
-    ],
-    "director": [
-     {
-      "cinemaId": "cirko",
-      "value": "Matthieu Rumani és Nicolas Slomka"
-     }
-    ]
-   },
-   "originalTitle": "Camembert",
-   "year": 2026,
-   "runtimeMin": 91,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Nicolas Slomka, Matthieu Rumani",
-   "imdbId": "tt39314834",
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4477&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/csaladi-kviz/1262/",
-    "urania": "https://urania-nf.hu/film/csaladi-kviz"
-   }
-  },
-  "dune harmadik resz": {
-   "id": "dune harmadik resz",
-   "title": "Dűne - Harmadik rész",
-   "titles": [
-    "Dune: Part Three",
-    "Dűne - Harmadik rész"
-   ],
-   "sources": {
-    "originalTitle": "mom",
-    "year": "mom",
-    "runtimeMin": "mom",
-    "ageRating": "mom",
-    "distributor": "urania",
-    "director": "mom",
-    "posterUrl": "mom",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Dune: Part Three",
-   "year": 2026,
-   "runtimeMin": 150,
-   "ageRating": "16",
-   "distributor": "InterCom",
-   "director": "Denis Villeneuve",
-   "imdbId": null,
-   "posterUrl": "https://cinemamom.hu/cache/images/1111/poster_540x800.jpg?1795046465",
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118135826_cg7cb1f2tar.jpg",
-   "genres": [
-    "akció",
-    "dráma",
-    "kaland",
-    "sci-fi"
-   ],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/dune-harmadik-resz",
-    "mom": "https://cinemamom.hu/film/dune-harmadik-resz-1111"
-   }
-  },
-  "analog szerelem": {
-   "id": "analog szerelem",
-   "title": "Analóg szerelem",
-   "titles": [
-    "Analóg szerelem"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Juste une illusion",
-   "year": 2026,
-   "runtimeMin": 114,
-   "ageRating": "12",
-   "distributor": "Budapest Film",
-   "director": "Éric Toledano, Olivier Nakache",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261030144123_0myrc3k1g89.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/analog-szerelem"
-   }
-  },
-  "vadlo kilenc": {
-   "id": "vadlo kilenc",
-   "title": "Vadló Kilenc",
-   "titles": [
-    "Vadló Kilenc"
-   ],
-   "sources": {
-    "originalTitle": "urania",
-    "year": "urania",
-    "runtimeMin": "urania",
-    "ageRating": "urania",
-    "distributor": "urania",
-    "director": "urania",
-    "stillUrl": "urania"
-   },
-   "originalTitle": "Wild Horse Nine",
-   "year": 2027,
-   "runtimeMin": 117,
-   "ageRating": "16",
-   "distributor": "Fórum Hungary",
-   "director": "Martin McDonagh",
-   "imdbId": null,
-   "posterUrl": null,
-   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261029134135_btfnx5k6n39.jpg",
-   "genres": [],
-   "detailUrls": {
-    "urania": "https://urania-nf.hu/film/vadlo-kilenc"
-   }
-  },
-  "jumanji a nagy szokes": {
-   "id": "jumanji a nagy szokes",
-   "title": "Jumanji – A nagy szökés",
-   "titles": [
-    "Jumanji – A nagy szökés"
-   ],
-   "sources": {
-    "originalTitle": "mom",
-    "year": "mom",
-    "runtimeMin": "mom",
-    "ageRating": "mom",
-    "director": "mom",
-    "posterUrl": "mom"
-   },
-   "originalTitle": "Jumanji: Open World",
-   "year": 2026,
-   "runtimeMin": 120,
-   "ageRating": "12",
-   "distributor": null,
-   "director": "Jake Kasdan",
-   "imdbId": null,
-   "posterUrl": "https://cinemamom.hu/cache/images/1121/poster_540x800.jpg?1796918263",
-   "stillUrl": null,
-   "genres": [
-    "kaland",
-    "vígjáték"
-   ],
-   "detailUrls": {
-    "mom": "https://cinemamom.hu/film/jumanji-a-nagy-szokes-1121"
-   }
-  },
-  "argentin tortenetek": {
-   "id": "argentin tortenetek",
-   "title": "Argentin történetek",
-   "titles": [
-    "Argentin történetek"
-   ],
-   "sources": {
-    "originalTitle": "cirko",
-    "year": "cirko",
-    "runtimeMin": "cirko",
-    "ageRating": "cirko",
-    "distributor": "cirko",
-    "director": "cirko",
-    "imdbId": "cirko",
-    "stillUrl": "cirko"
-   },
-   "originalTitle": "Homo Argentum",
-   "year": 2025,
-   "runtimeMin": 98,
-   "ageRating": "16",
-   "distributor": "Cirko Film",
-   "director": "Mariano Cohn és Gastón Duprat",
-   "imdbId": "tt34996428",
-   "posterUrl": null,
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4258&ext=jpg&th=main_premier",
-   "genres": [],
-   "detailUrls": {
-    "cirko": "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/"
-   }
-  },
   "a mikulas muhelye": {
    "id": "a mikulas muhelye",
    "title": "A Mikulás műhelye",
@@ -630,6 +297,36 @@
     "urania": "https://urania-nf.hu/film/sacre-coeur-a-szent-sziv-csodalatos-hatalma"
    }
   },
+  "argentin tortenetek": {
+   "id": "argentin tortenetek",
+   "title": "Argentin történetek",
+   "titles": [
+    "Argentin történetek"
+   ],
+   "sources": {
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "originalTitle": "Homo Argentum",
+   "year": 2025,
+   "runtimeMin": 98,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Mariano Cohn és Gastón Duprat",
+   "imdbId": "tt34996428",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4258&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/"
+   }
+  },
   "alattunk dobog": {
    "id": "alattunk dobog",
    "title": "Alattunk dobog",
@@ -656,6 +353,82 @@
    "genres": [],
    "detailUrls": {
     "cirko": "https://www.cirkogejzir.hu/filmek/alattunk-dobog/1252/"
+   }
+  },
+  "csaladi kviz": {
+   "id": "csaladi kviz",
+   "title": "Családi kvíz",
+   "titles": [
+    "Családi kvíz"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "conflicts": {
+    "originalTitle": [
+     {
+      "cinemaId": "cirko",
+      "value": "Camembert / Family Quiz"
+     }
+    ],
+    "director": [
+     {
+      "cinemaId": "cirko",
+      "value": "Matthieu Rumani és Nicolas Slomka"
+     }
+    ]
+   },
+   "originalTitle": "Camembert",
+   "year": 2026,
+   "runtimeMin": 91,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Nicolas Slomka, Matthieu Rumani",
+   "imdbId": "tt39314834",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4477&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/csaladi-kviz/1262/",
+    "urania": "https://urania-nf.hu/film/csaladi-kviz"
+   }
+  },
+  "jumanji a nagy szokes": {
+   "id": "jumanji a nagy szokes",
+   "title": "Jumanji – A nagy szökés",
+   "titles": [
+    "Jumanji – A nagy szökés"
+   ],
+   "sources": {
+    "originalTitle": "mom",
+    "year": "mom",
+    "runtimeMin": "mom",
+    "ageRating": "mom",
+    "director": "mom",
+    "posterUrl": "mom"
+   },
+   "originalTitle": "Jumanji: Open World",
+   "year": 2026,
+   "runtimeMin": 120,
+   "ageRating": "12",
+   "distributor": null,
+   "director": "Jake Kasdan",
+   "imdbId": null,
+   "posterUrl": "https://cinemamom.hu/cache/images/1121/poster_540x800.jpg?1796918263",
+   "stillUrl": null,
+   "genres": [
+    "kaland",
+    "vígjáték"
+   ],
+   "detailUrls": {
+    "mom": "https://cinemamom.hu/film/jumanji-a-nagy-szokes-1121"
    }
   },
   "az apam es victor hugo": {
@@ -719,6 +492,43 @@
     "mom": "https://cinemamom.hu/film/hexe-a-varazslat-birodalma-1115"
    }
   },
+  "dune harmadik resz": {
+   "id": "dune harmadik resz",
+   "title": "Dűne - Harmadik rész",
+   "titles": [
+    "Dune: Part Three",
+    "Dűne - Harmadik rész"
+   ],
+   "sources": {
+    "originalTitle": "mom",
+    "year": "mom",
+    "runtimeMin": "mom",
+    "ageRating": "mom",
+    "distributor": "urania",
+    "director": "mom",
+    "posterUrl": "mom",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Dune: Part Three",
+   "year": 2026,
+   "runtimeMin": 150,
+   "ageRating": "16",
+   "distributor": "InterCom",
+   "director": "Denis Villeneuve",
+   "imdbId": null,
+   "posterUrl": "https://cinemamom.hu/cache/images/1112/poster_540x800.jpg?1795046421",
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261118135826_cg7cb1f2tar.jpg",
+   "genres": [
+    "akció",
+    "dráma",
+    "kaland",
+    "sci-fi"
+   ],
+   "detailUrls": {
+    "mom": "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112",
+    "urania": "https://urania-nf.hu/film/dune-harmadik-resz"
+   }
+  },
   "harom nap szeptemberben": {
    "id": "harom nap szeptemberben",
    "title": "Három nap szeptemberben",
@@ -776,6 +586,39 @@
    "genres": [],
    "detailUrls": {
     "cirko": "https://www.cirkogejzir.hu/filmek/dragakovek/1092/"
+   }
+  },
+  "bosszuallok doctor doom ebredese": {
+   "id": "bosszuallok doctor doom ebredese",
+   "title": "Bosszúállók: Doctor Doom ébredése",
+   "titles": [
+    "Avengers: Doomsday",
+    "Bosszúállók: Doctor Doom ébredése"
+   ],
+   "sources": {
+    "originalTitle": "mom",
+    "year": "mom",
+    "runtimeMin": "mom",
+    "ageRating": "mom",
+    "director": "mom",
+    "posterUrl": "mom"
+   },
+   "originalTitle": "Avengers: Doomsday",
+   "year": 2026,
+   "runtimeMin": 150,
+   "ageRating": "16",
+   "distributor": null,
+   "director": "Anthony Russo, Joe Russo",
+   "imdbId": null,
+   "posterUrl": "https://cinemamom.hu/cache/images/1119/poster_540x800.jpg?1796338867",
+   "stillUrl": null,
+   "genres": [
+    "akció",
+    "kaland",
+    "sci-fi"
+   ],
+   "detailUrls": {
+    "mom": "https://cinemamom.hu/film/bosszuallok-doctor-doom-ebredese-1119"
    }
   },
   "a szabadsag ara": {
@@ -1032,6 +875,75 @@
     "urania": "https://urania-nf.hu/film/wildwood-a-tiltott-vadon"
    }
   },
+  "el camino talald meg az utad": {
+   "id": "el camino talald meg az utad",
+   "title": "El Camino - Találd meg az utad",
+   "titles": [
+    "El Camino - Találd meg az utad"
+   ],
+   "sources": {
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "originalTitle": "Compostelle / Santiago: The Camino Therapy",
+   "year": 2026,
+   "runtimeMin": 113,
+   "ageRating": "12",
+   "distributor": "Cirko Film",
+   "director": "Yann Samuell",
+   "imdbId": "tt39814688",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4318&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/el-camino-talald-meg-az-utad/1230/"
+   }
+  },
+  "szikrazo csok": {
+   "id": "szikrazo csok",
+   "title": "Szikrázó csók",
+   "titles": [
+    "Szikrázó csók"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "conflicts": {
+    "originalTitle": [
+     {
+      "cinemaId": "cirko",
+      "value": "La Vénus électrique / The Electric Kiss"
+     }
+    ]
+   },
+   "originalTitle": "La Vénus électrique",
+   "year": 2026,
+   "runtimeMin": 123,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Pierre Salvadori",
+   "imdbId": "tt37163509",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4370&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/szikrazo-csok/1242/",
+    "urania": "https://urania-nf.hu/film/szikrazo-csok-premier-elotti-vetites"
+   }
+  },
   "a pokol elovilaga": {
    "id": "a pokol elovilaga",
    "title": "A pokol élővilága",
@@ -1233,6 +1145,35 @@
    "genres": [],
    "detailUrls": {
     "urania": "https://urania-nf.hu/film/shaun-a-barany-es-moszatveg-szornye"
+   }
+  },
+  "analog szerelem": {
+   "id": "analog szerelem",
+   "title": "Analóg szerelem",
+   "titles": [
+    "Analóg szerelem"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Juste une illusion",
+   "year": 2026,
+   "runtimeMin": 114,
+   "ageRating": "12",
+   "distributor": "Budapest Film",
+   "director": "Éric Toledano, Olivier Nakache",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261030144123_0myrc3k1g89.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/analog-szerelem"
    }
   },
   "az utolso new york i zsebtolvaj": {
@@ -1528,6 +1469,35 @@
     "urania": "https://urania-nf.hu/film/papirtigris"
    }
   },
+  "vadlo kilenc": {
+   "id": "vadlo kilenc",
+   "title": "Vadló Kilenc",
+   "titles": [
+    "Vadló Kilenc"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "Wild Horse Nine",
+   "year": 2027,
+   "runtimeMin": 117,
+   "ageRating": "16",
+   "distributor": "Fórum Hungary",
+   "director": "Martin McDonagh",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261029134135_btfnx5k6n39.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/vadlo-kilenc"
+   }
+  },
   "holnap szerelmes leszek": {
    "id": "holnap szerelmes leszek",
    "title": "Holnap szerelmes leszek",
@@ -1614,6 +1584,36 @@
     "urania": "https://urania-nf.hu/film/verfarkas-premier-elotti-vetites"
    }
   },
+  "szenvedelyes szomszedok": {
+   "id": "szenvedelyes szomszedok",
+   "title": "Szenvedélyes szomszédok",
+   "titles": [
+    "Szenvedélyes szomszédok"
+   ],
+   "sources": {
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "originalTitle": "Sentimental",
+   "year": 2020,
+   "runtimeMin": 82,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Cesc Gay",
+   "imdbId": "tt11028768",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=2000&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/szenvedelyes-szomszedok/649/"
+   }
+  },
   "a hokiralyno": {
    "id": "a hokiralyno",
    "title": "A Hókirálynő",
@@ -1669,6 +1669,36 @@
    "genres": [],
    "detailUrls": {
     "urania": "https://urania-nf.hu/film/exhibition-on-screen-turner-constable"
+   }
+  },
+  "parhuzamos tortenetek": {
+   "id": "parhuzamos tortenetek",
+   "title": "Párhuzamos történetek",
+   "titles": [
+    "Párhuzamos történetek"
+   ],
+   "sources": {
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "originalTitle": "Histoires parallèles / Parallel Tales",
+   "year": 2026,
+   "runtimeMin": 139,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Asghar Farhadi",
+   "imdbId": "tt36646880",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4329&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/parhuzamos-tortenetek/1234/"
    }
   },
   "az uj dolgok hangja": {
@@ -1842,6 +1872,65 @@
    "genres": [],
    "detailUrls": {
     "urania": "https://urania-nf.hu/film/az-orokseg"
+   }
+  },
+  "foldszint": {
+   "id": "foldszint",
+   "title": "Földszint",
+   "titles": [
+    "Földszint"
+   ],
+   "sources": {
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "originalTitle": null,
+   "year": 2026,
+   "runtimeMin": 107,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Reisz Gábor",
+   "imdbId": "tt42685861",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4327&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/foldszint/1233/"
+   }
+  },
+  "rose": {
+   "id": "rose",
+   "title": "Rose",
+   "titles": [
+    "Rose"
+   ],
+   "sources": {
+    "originalTitle": "cirko",
+    "year": "cirko",
+    "runtimeMin": "cirko",
+    "ageRating": "cirko",
+    "distributor": "cirko",
+    "director": "cirko",
+    "imdbId": "cirko",
+    "stillUrl": "cirko"
+   },
+   "originalTitle": "Rose",
+   "year": 2026,
+   "runtimeMin": 94,
+   "ageRating": "16",
+   "distributor": "Cirko Film",
+   "director": "Markus Schleinzer",
+   "imdbId": "tt25399154",
+   "posterUrl": null,
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4351&ext=jpg&th=main_premier",
+   "genres": [],
+   "detailUrls": {
+    "cirko": "https://www.cirkogejzir.hu/filmek/rose/1239/"
    }
   },
   "tancstudio tokio": {
@@ -2076,6 +2165,35 @@
     "cirko": "https://www.cirkogejzir.hu/filmek/fekete-kutya/1103/"
    }
   },
+  "a fekete golyo premier elotti vetites es irodalmi est": {
+   "id": "a fekete golyo premier elotti vetites es irodalmi est",
+   "title": "A fekete golyó - Premier előtti vetítés és irodalmi est",
+   "titles": [
+    "A fekete golyó - Premier előtti vetítés és irodalmi est"
+   ],
+   "sources": {
+    "originalTitle": "urania",
+    "year": "urania",
+    "runtimeMin": "urania",
+    "ageRating": "urania",
+    "distributor": "urania",
+    "director": "urania",
+    "stillUrl": "urania"
+   },
+   "originalTitle": "La bola negra",
+   "year": 2026,
+   "runtimeMin": 160,
+   "ageRating": "16",
+   "distributor": "Mozinet",
+   "director": "Javier Ambrossi, Javier Calvo",
+   "imdbId": null,
+   "posterUrl": null,
+   "stillUrl": "https://urania-nf.hu/images/musor/orig/pic_20261221092143_9w90w6ax8g4.jpg",
+   "genres": [],
+   "detailUrls": {
+    "urania": "https://urania-nf.hu/film/a-fekete-golyo-premier-elotti-vetites-es-irodalmi-est"
+   }
+  },
   "kafarnaum a remeny utja": {
    "id": "kafarnaum a remeny utja",
    "title": "Kafarnaum - A remény útja",
@@ -2257,449 +2375,6 @@
   }
  },
  "showtimes": [
-  {
-   "id": "cirko:2026-12-28-18:15-/filmek/el-camino-talald-meg-az-utad/1230/",
-   "cinemaId": "cirko",
-   "rawTitle": "El Camino - Találd meg az utad",
-   "title": "El Camino - Találd meg az utad",
-   "startsAt": "2026-12-28T18:15:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": null,
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'",
-    "filmPath": "/filmek/el-camino-talald-meg-az-utad/1230/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "el camino talald meg az utad"
-  },
-  {
-   "id": "cirko:48694",
-   "cinemaId": "cirko",
-   "rawTitle": "Szikrázó csók | PREMIER ELŐTT",
-   "title": "Szikrázó csók",
-   "startsAt": "2026-12-28T18:30:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48694",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
-    "filmPath": "/filmek/szikrazo-csok/1242/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "szikrazo csok"
-  },
-  {
-   "id": "urania:1551361",
-   "cinemaId": "urania",
-   "rawTitle": "A fekete golyó - Premier előtti vetítés",
-   "title": "A fekete golyó",
-   "startsAt": "2026-12-28T18:30:00+01:00",
-   "hall": "Díszterem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/a-fekete-golyo-premier-elotti-vetites-200011/1551361",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "info": "La bola negra spanyol-francia dráma, 160 perc, 2026 spanyol, angol és olasz nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "a fekete golyo"
-  },
-  {
-   "id": "mom:27563",
-   "cinemaId": "mom",
-   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
-   "title": "Bosszúállók: Doctor Doom ébredése",
-   "startsAt": "2026-12-28T18:45:00+01:00",
-   "hall": "3",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27563",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "cirko:48685",
-   "cinemaId": "cirko",
-   "rawTitle": "Családi kvíz | PREMIER",
-   "title": "Családi kvíz",
-   "startsAt": "2026-12-28T19:00:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48685",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "premiere"
-   ],
-   "extra": {
-    "description": "Camembert / Family Quiz, színes francia-belga vígjáték, francia nyelven, magyar felirattal, Matthieu Rumani és Nicolas Slomka, 91'",
-    "filmPath": "/filmek/csaladi-kviz/1262/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "csaladi kviz"
-  },
-  {
-   "id": "urania:1556662",
-   "cinemaId": "urania",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-28T19:00:00+01:00",
-   "hall": "Törőcsik Mari terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/dune-harmadik-resz-201354/1556662",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Dune: Part Three amerikai sci-fi, 150 perc, 2026 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "mom:27597",
-   "cinemaId": "mom",
-   "rawTitle": "Dűne - Harmadik rész",
-   "title": "Dűne - Harmadik rész",
-   "startsAt": "2026-12-28T19:15:00+01:00",
-   "hall": "5",
-   "lang": "DUB",
-   "formats": [
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27597",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált INFINITY VISION",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "urania:1556636",
-   "cinemaId": "urania",
-   "rawTitle": "Analóg szerelem",
-   "title": "Analóg szerelem",
-   "startsAt": "2026-12-28T19:30:00+01:00",
-   "hall": "Csortos terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/analog-szerelem-200401/1556636",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Juste une illusion francia vígjáték, felnövéstörténet, 114 perc, 2026 francia nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "analog szerelem"
-  },
-  {
-   "id": "urania:1556596",
-   "cinemaId": "urania",
-   "rawTitle": "Vadló Kilenc",
-   "title": "Vadló Kilenc",
-   "startsAt": "2026-12-28T19:30:00+01:00",
-   "hall": "Fábri terem",
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://urania.jegy.hu/program/vadlo-kilenc-199364/1556596",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "info": "Wild Horse Nine amerikai-angol vígjáték, 117 perc, 2027 angol nyelven, magyar felirattal"
-   },
-   "price": {
-    "huf": 3100,
-    "label": "Teljes árú jegy",
-    "basis": "cinema"
-   },
-   "filmId": "vadlo kilenc"
-  },
-  {
-   "id": "mom:27580",
-   "cinemaId": "mom",
-   "rawTitle": "Jumanji – A nagy szökés",
-   "title": "Jumanji – A nagy szökés",
-   "startsAt": "2026-12-28T19:45:00+01:00",
-   "hall": "4",
-   "lang": "DUB",
-   "formats": [],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27580",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Szinkronizált",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "jumanji a nagy szokes"
-  },
-  {
-   "id": "mom:27544",
-   "cinemaId": "mom",
-   "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
-   "title": "Dune: Part Three",
-   "startsAt": "2026-12-28T20:15:00+01:00",
-   "hall": "2",
-   "lang": "OV",
-   "formats": [
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27544",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Feliratos (angol hang) 4K, INFINITY VISION",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "dune harmadik resz"
-  },
-  {
-   "id": "cirko:48690",
-   "cinemaId": "cirko",
-   "rawTitle": "Argentin történetek",
-   "title": "Argentin történetek",
-   "startsAt": "2026-12-28T20:30:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48690",
-   "soldOut": null,
-   "prices": null,
-   "extra": {
-    "description": "Homo Argentum, színes argentin vígjáték, spanyol nyelven, magyar felirattal, Mariano Cohn és Gastón Duprat, 98'",
-    "filmPath": "/filmek/argentin-tortenetek/1218/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "argentin tortenetek"
-  },
-  {
-   "id": "cirko:48695",
-   "cinemaId": "cirko",
-   "rawTitle": "Szikrázó csók | PREMIER ELŐTT",
-   "title": "Szikrázó csók",
-   "startsAt": "2026-12-28T20:45:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48695",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "preview"
-   ],
-   "extra": {
-    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
-    "filmPath": "/filmek/szikrazo-csok/1242/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "szikrazo csok"
-  },
-  {
-   "id": "mom:27528",
-   "cinemaId": "mom",
-   "rawTitle": "Avengers: Doomsday - Original language with Hungarian subtitles",
-   "title": "Avengers: Doomsday",
-   "startsAt": "2026-12-28T20:45:00+01:00",
-   "hall": "1",
-   "lang": "OV",
-   "formats": [
-    "INFINITY VISION"
-   ],
-   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27528",
-   "soldOut": null,
-   "prices": [
-    {
-     "type": "reduced",
-     "label": "Kedvezményes jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3330,
-     "feeHuf": 150
-    },
-    {
-     "type": "full",
-     "label": "Teljes árú jegy",
-     "validFrom": "2026-12-10",
-     "huf": 3790,
-     "feeHuf": 150
-    }
-   ],
-   "extra": {
-    "langLine": "Feliratos (angol hang) 4K, INFINITY VISION",
-    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
-   },
-   "price": {
-    "huf": 3790,
-    "label": "Teljes árú jegy",
-    "basis": "show"
-   },
-   "filmId": "bosszuallok doctor doom ebredese"
-  },
-  {
-   "id": "cirko:48696",
-   "cinemaId": "cirko",
-   "rawTitle": "Családi kvíz | PREMIER",
-   "title": "Családi kvíz",
-   "startsAt": "2026-12-28T21:00:00+01:00",
-   "hall": null,
-   "lang": "OV",
-   "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48696",
-   "soldOut": null,
-   "prices": null,
-   "tags": [
-    "premiere"
-   ],
-   "extra": {
-    "description": "Camembert / Family Quiz, színes francia-belga vígjáték, francia nyelven, magyar felirattal, Matthieu Rumani és Nicolas Slomka, 91'",
-    "filmPath": "/filmek/csaladi-kviz/1262/"
-   },
-   "price": {
-    "huf": 3500,
-    "label": "Alapár",
-    "basis": "cinema",
-    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
-   },
-   "filmId": "csaladi kviz"
-  },
   {
    "id": "urania:1556632",
    "cinemaId": "urania",
@@ -6324,7 +5999,7 @@
    "filmId": "csaladi kviz"
   },
   {
-   "id": "cirko:48500",
+   "id": "cirko:2026-12-31-20:45-/filmek/szikrazo-csok/1242/",
    "cinemaId": "cirko",
    "rawTitle": "Szikrázó csók | PREMIER",
    "title": "Szikrázó csók",
@@ -6332,7 +6007,7 @@
    "hall": null,
    "lang": "OV",
    "formats": [],
-   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48500",
+   "bookingUrl": null,
    "soldOut": null,
    "prices": null,
    "tags": [
@@ -6373,6 +6048,54 @@
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
    "filmId": "csaladi kviz"
+  },
+  {
+   "id": "cirko:48786",
+   "cinemaId": "cirko",
+   "rawTitle": "A hajfonat",
+   "title": "A hajfonat",
+   "startsAt": "2027-01-01T13:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48786",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "The Braid, színes francia-kanadai-olasz-belga film, eredeti nyelven, magyar felirattal, Laetitia Colombani, 121'",
+    "filmPath": "/filmek/a-hajfonat/1084/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "a hajfonat"
+  },
+  {
+   "id": "cirko:48808",
+   "cinemaId": "cirko",
+   "rawTitle": "Alattunk dobog",
+   "title": "Alattunk dobog",
+   "startsAt": "2027-01-01T14:00:00+01:00",
+   "hall": null,
+   "lang": null,
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48808",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'",
+    "filmPath": "/filmek/alattunk-dobog/1252/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "alattunk dobog"
   },
   {
    "id": "mom:27640",
@@ -6515,6 +6238,33 @@
    "filmId": "dune harmadik resz"
   },
   {
+   "id": "cirko:48766",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-01T15:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48766",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
    "id": "urania:1558466",
    "cinemaId": "urania",
    "rawTitle": "Karácsonyra megjövök",
@@ -6535,6 +6285,30 @@
     "basis": "cinema"
    },
    "filmId": "karacsonyra megjovok"
+  },
+  {
+   "id": "cirko:48787",
+   "cinemaId": "cirko",
+   "rawTitle": "Szép új szerelem",
+   "title": "Szép új szerelem",
+   "startsAt": "2027-01-01T16:00:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48787",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
+    "filmPath": "/filmek/szep-uj-szerelem/1258/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szep uj szerelem"
   },
   {
    "id": "mom:27660",
@@ -6788,6 +6562,57 @@
     "basis": "cinema"
    },
    "filmId": "csaladi kviz"
+  },
+  {
+   "id": "cirko:48777",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-01T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48777",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48794",
+   "cinemaId": "cirko",
+   "rawTitle": "El Camino - Találd meg az utad",
+   "title": "El Camino - Találd meg az utad",
+   "startsAt": "2027-01-01T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48794",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'",
+    "filmPath": "/filmek/el-camino-talald-meg-az-utad/1230/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "el camino talald meg az utad"
   },
   {
    "id": "mom:27644",
@@ -7119,6 +6944,57 @@
     "basis": "cinema"
    },
    "filmId": "papirtigris"
+  },
+  {
+   "id": "cirko:48806",
+   "cinemaId": "cirko",
+   "rawTitle": "Szenvedélyes szomszédok",
+   "title": "Szenvedélyes szomszédok",
+   "startsAt": "2027-01-01T20:30:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48806",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Sentimental, spanyol vígjáték, eredeti nyelven, magyar felirattal, Cesc Gay, 82'",
+    "filmPath": "/filmek/szenvedelyes-szomszedok/649/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szenvedelyes szomszedok"
+  },
+  {
+   "id": "cirko:48778",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-01T20:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48778",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
   },
   {
    "id": "mom:27650",
@@ -7505,6 +7381,57 @@
    "filmId": "tony egy sef szuletese"
   },
   {
+   "id": "cirko:48811",
+   "cinemaId": "cirko",
+   "rawTitle": "Párhuzamos történetek",
+   "title": "Párhuzamos történetek",
+   "startsAt": "2027-01-02T13:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48811",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Histoires parallèles / Parallel Tales, színes francia-olasz-belga-szaúd-arábiai-amerikai filmdráma, francia nyelven, magyar felirattal, Asghar Farhadi, 139'",
+    "filmPath": "/filmek/parhuzamos-tortenetek/1234/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "parhuzamos tortenetek"
+  },
+  {
+   "id": "cirko:48784",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-02T13:30:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48784",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
    "id": "mom:27607",
    "cinemaId": "mom",
    "rawTitle": "Jumanji – A nagy szökés",
@@ -7774,6 +7701,57 @@
    "filmId": "dune harmadik resz"
   },
   {
+   "id": "cirko:48767",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-02T15:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48767",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48788",
+   "cinemaId": "cirko",
+   "rawTitle": "Szép új szerelem",
+   "title": "Szép új szerelem",
+   "startsAt": "2027-01-02T16:00:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48788",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
+    "filmPath": "/filmek/szep-uj-szerelem/1258/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szep uj szerelem"
+  },
+  {
    "id": "mom:27661",
    "cinemaId": "mom",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése",
@@ -8003,6 +7981,57 @@
     "basis": "cinema"
    },
    "filmId": "karacsonyra megjovok"
+  },
+  {
+   "id": "cirko:48776",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-02T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48776",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48792",
+   "cinemaId": "cirko",
+   "rawTitle": "El Camino - Találd meg az utad",
+   "title": "El Camino - Találd meg az utad",
+   "startsAt": "2027-01-02T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48792",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'",
+    "filmPath": "/filmek/el-camino-talald-meg-az-utad/1230/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "el camino talald meg az utad"
   },
   {
    "id": "mom:27645",
@@ -8312,6 +8341,57 @@
     "basis": "show"
    },
    "filmId": "jumanji a nagy szokes"
+  },
+  {
+   "id": "cirko:48807",
+   "cinemaId": "cirko",
+   "rawTitle": "Szenvedélyes szomszédok",
+   "title": "Szenvedélyes szomszédok",
+   "startsAt": "2027-01-02T20:30:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48807",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Sentimental, spanyol vígjáték, eredeti nyelven, magyar felirattal, Cesc Gay, 82'",
+    "filmPath": "/filmek/szenvedelyes-szomszedok/649/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szenvedelyes szomszedok"
+  },
+  {
+   "id": "cirko:48779",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-02T20:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48779",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
   },
   {
    "id": "mom:27651",
@@ -8724,6 +8804,57 @@
    "filmId": "ertelem es erzelem"
   },
   {
+   "id": "cirko:48812",
+   "cinemaId": "cirko",
+   "rawTitle": "Párhuzamos történetek",
+   "title": "Párhuzamos történetek",
+   "startsAt": "2027-01-03T13:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48812",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Histoires parallèles / Parallel Tales, színes francia-olasz-belga-szaúd-arábiai-amerikai filmdráma, francia nyelven, magyar felirattal, Asghar Farhadi, 139'",
+    "filmPath": "/filmek/parhuzamos-tortenetek/1234/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "parhuzamos tortenetek"
+  },
+  {
+   "id": "cirko:48785",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-03T13:30:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48785",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
    "id": "mom:27608",
    "cinemaId": "mom",
    "rawTitle": "Jumanji – A nagy szökés",
@@ -8993,6 +9124,57 @@
    "filmId": "csaladi kviz"
   },
   {
+   "id": "cirko:48768",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-03T15:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48768",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48789",
+   "cinemaId": "cirko",
+   "rawTitle": "Szép új szerelem",
+   "title": "Szép új szerelem",
+   "startsAt": "2027-01-03T16:00:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48789",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
+    "filmPath": "/filmek/szep-uj-szerelem/1258/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szep uj szerelem"
+  },
+  {
    "id": "mom:27662",
    "cinemaId": "mom",
    "rawTitle": "Bosszúállók: Doctor Doom ébredése",
@@ -9222,6 +9404,57 @@
     "basis": "cinema"
    },
    "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48775",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-03T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48775",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48793",
+   "cinemaId": "cirko",
+   "rawTitle": "El Camino - Találd meg az utad",
+   "title": "El Camino - Találd meg az utad",
+   "startsAt": "2027-01-03T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48793",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Compostelle / Santiago: The Camino Therapy, színes francia-belga filmdráma, francia nyelven, magyar felirattal, Yann Samuell, 113'",
+    "filmPath": "/filmek/el-camino-talald-meg-az-utad/1230/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "el camino talald meg az utad"
   },
   {
    "id": "mom:27646",
@@ -9552,6 +9785,57 @@
    "filmId": "vadlo kilenc"
   },
   {
+   "id": "cirko:48802",
+   "cinemaId": "cirko",
+   "rawTitle": "Földszint",
+   "title": "Földszint",
+   "startsAt": "2027-01-03T20:30:00+01:00",
+   "hall": null,
+   "lang": null,
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48802",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "színes magyar-olasz film, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Reisz Gábor, 107'",
+    "filmPath": "/filmek/foldszint/1233/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "foldszint"
+  },
+  {
+   "id": "cirko:48780",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-03T20:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48780",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
    "id": "mom:27652",
    "cinemaId": "mom",
    "rawTitle": "Avengers: Doomsday - Original language with Hungarian subtitles",
@@ -9660,6 +9944,44 @@
    "filmId": "csaladi kviz"
   },
   {
+   "id": "mom:27678",
+   "cinemaId": "mom",
+   "rawTitle": "Karácsonyra megjövök",
+   "title": "Karácsonyra megjövök",
+   "startsAt": "2027-01-04T15:00:00+01:00",
+   "hall": "5",
+   "lang": "HU",
+   "formats": [],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27678",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Magyar nyelvű",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "karacsonyra megjovok"
+  },
+  {
    "id": "urania:1558558",
    "cinemaId": "urania",
    "rawTitle": "Értelem és érzelem",
@@ -9680,6 +10002,46 @@
     "basis": "cinema"
    },
    "filmId": "ertelem es erzelem"
+  },
+  {
+   "id": "mom:27628",
+   "cinemaId": "mom",
+   "rawTitle": "Dűne - Harmadik rész",
+   "title": "Dűne - Harmadik rész",
+   "startsAt": "2027-01-04T15:30:00+01:00",
+   "hall": "2",
+   "lang": "DUB",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27628",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Szinkronizált 4K, INFINITY VISION",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "dune harmadik resz"
   },
   {
    "id": "urania:1558529",
@@ -9726,6 +10088,135 @@
    "filmId": "mommy blue"
   },
   {
+   "id": "cirko:48769",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-04T15:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48769",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "mom:27663",
+   "cinemaId": "mom",
+   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
+   "title": "Bosszúállók: Doctor Doom ébredése",
+   "startsAt": "2027-01-04T16:00:00+01:00",
+   "hall": "4",
+   "lang": "DUB",
+   "formats": [],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27663",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Szinkronizált",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "bosszuallok doctor doom ebredese"
+  },
+  {
+   "id": "cirko:48809",
+   "cinemaId": "cirko",
+   "rawTitle": "Alattunk dobog",
+   "title": "Alattunk dobog",
+   "startsAt": "2027-01-04T16:30:00+01:00",
+   "hall": null,
+   "lang": null,
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48809",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'",
+    "filmPath": "/filmek/alattunk-dobog/1252/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "alattunk dobog"
+  },
+  {
+   "id": "mom:27613",
+   "cinemaId": "mom",
+   "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
+   "title": "Dune: Part Three",
+   "startsAt": "2027-01-04T16:30:00+01:00",
+   "hall": "1",
+   "lang": "OV",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27613",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Feliratos (angol hang) 4K, INFINITY VISION",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "dune harmadik resz"
+  },
+  {
    "id": "urania:1558475",
    "cinemaId": "urania",
    "rawTitle": "Szikrázó csók",
@@ -9770,6 +10261,44 @@
     "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
    },
    "filmId": "csaladi kviz"
+  },
+  {
+   "id": "mom:27685",
+   "cinemaId": "mom",
+   "rawTitle": "Jumanji – A nagy szökés",
+   "title": "Jumanji – A nagy szökés",
+   "startsAt": "2027-01-04T17:30:00+01:00",
+   "hall": "5",
+   "lang": "DUB",
+   "formats": [],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27685",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Szinkronizált 4K",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "jumanji a nagy szokes"
   },
   {
    "id": "urania:1558530",
@@ -9838,6 +10367,135 @@
    "filmId": "vadlo kilenc"
   },
   {
+   "id": "cirko:48774",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-04T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48774",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48797",
+   "cinemaId": "cirko",
+   "rawTitle": "Egy szobalány naplója",
+   "title": "Egy szobalány naplója",
+   "startsAt": "2027-01-04T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48797",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Le journal d'une femme de chambre / Diary of a Chambermaid, színes román-francia film, eredeti nyelven, magyar felirattal, Radu Jude, 94'",
+    "filmPath": "/filmek/egy-szobalany-naploja/1255/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "egy szobalany naploja"
+  },
+  {
+   "id": "mom:27647",
+   "cinemaId": "mom",
+   "rawTitle": "Karácsonyra megjövök",
+   "title": "Karácsonyra megjövök",
+   "startsAt": "2027-01-04T18:15:00+01:00",
+   "hall": "3",
+   "lang": "HU",
+   "formats": [],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27647",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Magyar nyelvű",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "karacsonyra megjovok"
+  },
+  {
+   "id": "mom:27634",
+   "cinemaId": "mom",
+   "rawTitle": "Dűne - Harmadik rész",
+   "title": "Dűne - Harmadik rész",
+   "startsAt": "2027-01-04T18:45:00+01:00",
+   "hall": "2",
+   "lang": "DUB",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27634",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Szinkronizált 4K, INFINITY VISION",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "dune harmadik resz"
+  },
+  {
    "id": "cirko:48755",
    "cinemaId": "cirko",
    "rawTitle": "Családi kvíz",
@@ -9884,6 +10542,44 @@
    "filmId": "dune harmadik resz"
   },
   {
+   "id": "mom:27669",
+   "cinemaId": "mom",
+   "rawTitle": "Bosszúállók: Doctor Doom ébredése",
+   "title": "Bosszúállók: Doctor Doom ébredése",
+   "startsAt": "2027-01-04T19:15:00+01:00",
+   "hall": "4",
+   "lang": "DUB",
+   "formats": [],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27669",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Szinkronizált",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "bosszuallok doctor doom ebredese"
+  },
+  {
    "id": "urania:1558560",
    "cinemaId": "urania",
    "rawTitle": "Hogyan tudnék élni nélküled? 2.",
@@ -9904,6 +10600,46 @@
     "basis": "cinema"
    },
    "filmId": "hogyan tudnek elni nelkuled 2"
+  },
+  {
+   "id": "mom:27619",
+   "cinemaId": "mom",
+   "rawTitle": "Dune: Part Three - Original language with Hungarian subtitles",
+   "title": "Dune: Part Three",
+   "startsAt": "2027-01-04T19:45:00+01:00",
+   "hall": "1",
+   "lang": "OV",
+   "formats": [
+    "INFINITY VISION"
+   ],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27619",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Feliratos (angol hang) 4K, INFINITY VISION",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "dune harmadik resz"
   },
   {
    "id": "urania:1558501",
@@ -9948,6 +10684,133 @@
     "basis": "cinema"
    },
    "filmId": "meg egyet az utra"
+  },
+  {
+   "id": "mom:27691",
+   "cinemaId": "mom",
+   "rawTitle": "Jumanji – A nagy szökés",
+   "title": "Jumanji – A nagy szökés",
+   "startsAt": "2027-01-04T20:15:00+01:00",
+   "hall": "5",
+   "lang": "DUB",
+   "formats": [],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27691",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Szinkronizált 4K",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "jumanji a nagy szokes"
+  },
+  {
+   "id": "cirko:48803",
+   "cinemaId": "cirko",
+   "rawTitle": "Rose",
+   "title": "Rose",
+   "startsAt": "2027-01-04T20:30:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48803",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Rose, fekete-fehér osztrák-német kosztümös filmdráma, német nyelven, magyar felirattal, Markus Schleinzer, 94'",
+    "filmPath": "/filmek/rose/1239/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "rose"
+  },
+  {
+   "id": "cirko:48781",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-04T20:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48781",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "mom:27653",
+   "cinemaId": "mom",
+   "rawTitle": "Avengers: Doomsday - Original language with Hungarian subtitles",
+   "title": "Avengers: Doomsday",
+   "startsAt": "2027-01-04T20:45:00+01:00",
+   "hall": "3",
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://cinemamom.hu/jegyrendeles/27653",
+   "soldOut": null,
+   "prices": [
+    {
+     "type": "reduced",
+     "label": "Kedvezményes jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3330,
+     "feeHuf": 150
+    },
+    {
+     "type": "full",
+     "label": "Teljes árú jegy",
+     "validFrom": "2026-12-10",
+     "huf": 3790,
+     "feeHuf": 150
+    }
+   ],
+   "extra": {
+    "langLine": "Feliratos (angol hang)",
+    "pricesNote": "huf = jegyár; feeHuf = online kényelmi díj, a pénztári árhoz nem tartozik"
+   },
+   "price": {
+    "huf": 3790,
+    "label": "Teljes árú jegy",
+    "basis": "show"
+   },
+   "filmId": "bosszuallok doctor doom ebredese"
   },
   {
    "id": "cirko:48754",
@@ -10086,6 +10949,57 @@
    "filmId": "az utolso new york i zsebtolvaj"
   },
   {
+   "id": "cirko:48770",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-05T15:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48770",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48810",
+   "cinemaId": "cirko",
+   "rawTitle": "Alattunk dobog",
+   "title": "Alattunk dobog",
+   "startsAt": "2027-01-05T16:30:00+01:00",
+   "hall": null,
+   "lang": null,
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48810",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "színes magyar dokumentumfilm, magyar nyelven, angol felirattal - WITH ENGLISH SUBTITLES, Timár Sára, 80'",
+    "filmPath": "/filmek/alattunk-dobog/1252/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "alattunk dobog"
+  },
+  {
    "id": "cirko:48759",
    "cinemaId": "cirko",
    "rawTitle": "Családi kvíz",
@@ -10199,6 +11113,57 @@
     "basis": "cinema"
    },
    "filmId": "ertelem es erzelem"
+  },
+  {
+   "id": "cirko:48773",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-05T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48773",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48798",
+   "cinemaId": "cirko",
+   "rawTitle": "Egy szobalány naplója",
+   "title": "Egy szobalány naplója",
+   "startsAt": "2027-01-05T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48798",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Le journal d'une femme de chambre / Diary of a Chambermaid, színes román-francia film, eredeti nyelven, magyar felirattal, Radu Jude, 94'",
+    "filmPath": "/filmek/egy-szobalany-naploja/1255/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "egy szobalany naploja"
   },
   {
    "id": "cirko:48760",
@@ -10316,6 +11281,57 @@
    "filmId": "verfarkas"
   },
   {
+   "id": "cirko:48804",
+   "cinemaId": "cirko",
+   "rawTitle": "Rose",
+   "title": "Rose",
+   "startsAt": "2027-01-05T20:30:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48804",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Rose, fekete-fehér osztrák-német kosztümös filmdráma, német nyelven, magyar felirattal, Markus Schleinzer, 94'",
+    "filmPath": "/filmek/rose/1239/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "rose"
+  },
+  {
+   "id": "cirko:48782",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-05T20:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48782",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
    "id": "cirko:48761",
    "cinemaId": "cirko",
    "rawTitle": "Családi kvíz",
@@ -10360,6 +11376,30 @@
     "basis": "cinema"
    },
    "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48765",
+   "cinemaId": "cirko",
+   "rawTitle": "Családi kvíz",
+   "title": "Családi kvíz",
+   "startsAt": "2027-01-06T15:00:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48765",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Camembert / Family Quiz, színes francia-belga vígjáték, francia nyelven, magyar felirattal, Matthieu Rumani és Nicolas Slomka, 91'",
+    "filmPath": "/filmek/csaladi-kviz/1262/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "csaladi kviz"
   },
   {
    "id": "urania:1558564",
@@ -10428,6 +11468,57 @@
    "filmId": "szep uj szerelem"
   },
   {
+   "id": "cirko:48771",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-06T15:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48771",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48790",
+   "cinemaId": "cirko",
+   "rawTitle": "Szép új szerelem",
+   "title": "Szép új szerelem",
+   "startsAt": "2027-01-06T16:00:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48790",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Brave New Love, színes dán-svéd-görög filmdráma, eredeti nyelven, magyar felirattal, Maria Bäck, 105'",
+    "filmPath": "/filmek/szep-uj-szerelem/1258/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szep uj szerelem"
+  },
+  {
    "id": "urania:1558479",
    "cinemaId": "urania",
    "rawTitle": "Papírtigris",
@@ -10448,6 +11539,30 @@
     "basis": "cinema"
    },
    "filmId": "papirtigris"
+  },
+  {
+   "id": "cirko:48764",
+   "cinemaId": "cirko",
+   "rawTitle": "Családi kvíz",
+   "title": "Családi kvíz",
+   "startsAt": "2027-01-06T17:00:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48764",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Camembert / Family Quiz, színes francia-belga vígjáték, francia nyelven, magyar felirattal, Matthieu Rumani és Nicolas Slomka, 91'",
+    "filmPath": "/filmek/csaladi-kviz/1262/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "csaladi kviz"
   },
   {
    "id": "urania:1558565",
@@ -10514,6 +11629,81 @@
     "basis": "cinema"
    },
    "filmId": "mommy blue"
+  },
+  {
+   "id": "cirko:48772",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-06T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48772",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48799",
+   "cinemaId": "cirko",
+   "rawTitle": "Egy szobalány naplója",
+   "title": "Egy szobalány naplója",
+   "startsAt": "2027-01-06T18:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48799",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Le journal d'une femme de chambre / Diary of a Chambermaid, színes román-francia film, eredeti nyelven, magyar felirattal, Radu Jude, 94'",
+    "filmPath": "/filmek/egy-szobalany-naploja/1255/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "egy szobalany naploja"
+  },
+  {
+   "id": "cirko:48763",
+   "cinemaId": "cirko",
+   "rawTitle": "Családi kvíz",
+   "title": "Családi kvíz",
+   "startsAt": "2027-01-06T19:00:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48763",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Camembert / Family Quiz, színes francia-belga vígjáték, francia nyelven, magyar felirattal, Matthieu Rumani és Nicolas Slomka, 91'",
+    "filmPath": "/filmek/csaladi-kviz/1262/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "csaladi kviz"
   },
   {
    "id": "urania:1558480",
@@ -10602,6 +11792,81 @@
     "basis": "cinema"
    },
    "filmId": "hogyan tudnek elni nelkuled 2"
+  },
+  {
+   "id": "cirko:48805",
+   "cinemaId": "cirko",
+   "rawTitle": "Párhuzamos történetek",
+   "title": "Párhuzamos történetek",
+   "startsAt": "2027-01-06T20:15:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48805",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Histoires parallèles / Parallel Tales, színes francia-olasz-belga-szaúd-arábiai-amerikai filmdráma, francia nyelven, magyar felirattal, Asghar Farhadi, 139'",
+    "filmPath": "/filmek/parhuzamos-tortenetek/1234/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "parhuzamos tortenetek"
+  },
+  {
+   "id": "cirko:48783",
+   "cinemaId": "cirko",
+   "rawTitle": "Szikrázó csók | PREMIER",
+   "title": "Szikrázó csók",
+   "startsAt": "2027-01-06T20:45:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48783",
+   "soldOut": null,
+   "prices": null,
+   "tags": [
+    "premiere"
+   ],
+   "extra": {
+    "description": "La Vénus électrique / The Electric Kiss, színes francia-belga kosztümös romantikus film, francia nyelven, magyar felirattal, Pierre Salvadori, 123'",
+    "filmPath": "/filmek/szikrazo-csok/1242/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "szikrazo csok"
+  },
+  {
+   "id": "cirko:48762",
+   "cinemaId": "cirko",
+   "rawTitle": "Családi kvíz",
+   "title": "Családi kvíz",
+   "startsAt": "2027-01-06T21:00:00+01:00",
+   "hall": null,
+   "lang": "OV",
+   "formats": [],
+   "bookingUrl": "https://www.cirkogejzir.hu/foglalas/?id=48762",
+   "soldOut": null,
+   "prices": null,
+   "extra": {
+    "description": "Camembert / Family Quiz, színes francia-belga vígjáték, francia nyelven, magyar felirattal, Matthieu Rumani és Nicolas Slomka, 91'",
+    "filmPath": "/filmek/csaladi-kviz/1262/"
+   },
+   "price": {
+    "huf": 3500,
+    "label": "Alapár",
+    "basis": "cinema",
+    "note": "Hétfő–kedd kedvezményes nap: 2500 Ft (ünnepnapok és rendezvények kivételével)"
+   },
+   "filmId": "csaladi kviz"
   },
   {
    "id": "urania:1554862",
@@ -10807,7 +12072,7 @@
     "label": "Teljes árú jegy",
     "basis": "cinema"
    },
-   "filmId": "a fekete golyo"
+   "filmId": "a fekete golyo premier elotti vetites es irodalmi est"
   },
   {
    "id": "cirko:48728",
