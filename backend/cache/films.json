@@ -84,7 +84,7 @@
   }
  },
  "https://cinemamom.hu/film/karacsonyra-megjovok-1117": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
    "originalTitle": null,
    "year": 2026,
@@ -100,7 +100,7 @@
   }
  },
  "https://gobudamozi.hu/film/karacsonyra-megjovok-956": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
    "originalTitle": null,
    "year": 2026,
@@ -116,7 +116,7 @@
   }
  },
  "https://gobudamozi.hu/film/hogyan-tudnek-elni-nelkuled-2-923": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
    "originalTitle": null,
    "year": 2026,
@@ -132,23 +132,8 @@
    ]
   }
  },
- "https://gobudamozi.hu/film/menyemre-utok-953": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
-  "data": {
-   "originalTitle": "Focker In-Law",
-   "year": 2026,
-   "director": "John Hamburg",
-   "ageRating": "12",
-   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
-   "runtimeMin": 105,
-   "posterUrl": "https://gobudamozi.hu/cache/images/953/poster_540x800.jpg?1795355203",
-   "genres": [
-    "Vígjáték"
-   ]
-  }
- },
  "https://gobudamozi.hu/film/hexe-a-varazslat-birodalma-954": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
    "originalTitle": "Hexed",
    "year": 2026,
@@ -161,23 +146,6 @@
     "Animáció",
     "kaland",
     "vígjáték"
-   ]
-  }
- },
- "https://gobudamozi.hu/film/az-ehezok-viadala-az-aratas-hajnala-924": {
-  "fetchedAt": "2026-12-20T20:35:12.562Z",
-  "data": {
-   "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-   "year": 2026,
-   "director": "Francis Lawrence",
-   "ageRating": "16",
-   "ageText": "Tizenhat éven aluliak számára nem ajánlott",
-   "runtimeMin": 150,
-   "posterUrl": "https://gobudamozi.hu/cache/images/924/poster_540x800.jpg?1794164467",
-   "genres": [
-    "Akció",
-    "dráma",
-    "sci-fi"
    ]
   }
  },
@@ -223,20 +191,6 @@
    "genres": []
   }
  },
- "https://www.cirkogejzir.hu/filmek/father-mother-sister-brother/1142/": {
-  "fetchedAt": "2026-12-28T16:41:04.874Z",
-  "data": {
-   "originalTitle": null,
-   "year": 2025,
-   "runtimeMin": 110,
-   "ageRating": "16",
-   "director": "Jim Jarmusch",
-   "distributor": "Cirko Film",
-   "imdbId": "tt31189315",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3935&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://cinemamom.hu/film/dune-part-three-original-language-with-hungarian-subtitles-1112": {
   "fetchedAt": "2026-12-29T21:18:07.670Z",
   "data": {
@@ -256,7 +210,7 @@
   }
  },
  "https://gobudamozi.hu/film/dune-harmadik-resz-946": {
-  "fetchedAt": "2026-12-26T20:54:41.731Z",
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
    "originalTitle": "Dune: Part Three",
    "year": 2026,
@@ -274,7 +228,7 @@
   }
  },
  "https://cinemamom.hu/film/bosszuallok-doctor-doom-ebredese-1119": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
    "originalTitle": "Avengers: Doomsday",
    "year": 2026,
@@ -291,7 +245,7 @@
   }
  },
  "https://cinemamom.hu/film/dune-harmadik-resz-1111": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
    "originalTitle": "Dune: Part Three",
    "year": 2026,
@@ -309,7 +263,7 @@
   }
  },
  "https://cinemamom.hu/film/avengers-doomsday-original-language-with-hungarian-subtitles-1120": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
    "originalTitle": "Avengers: Doomsday",
    "year": 2026,
@@ -326,7 +280,7 @@
   }
  },
  "https://gobudamozi.hu/film/bosszuallok-doctor-doom-ebredese-959": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
    "originalTitle": "Avengers: Doomsday",
    "year": 2026,
@@ -372,7 +326,7 @@
   }
  },
  "https://gobudamozi.hu/film/jumanji-a-nagy-szokes-961": {
-  "fetchedAt": "2026-12-27T13:18:33.090Z",
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
    "originalTitle": "Jumanji: Open World",
    "year": 2026,
@@ -385,20 +339,6 @@
     "Kaland",
     "vígjáték"
    ]
-  }
- },
- "https://www.cirkogejzir.hu/filmek/uj-ev-uj-szerelem/1141/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
-  "data": {
-   "originalTitle": "Det nye år / To New Beginnings",
-   "year": 2025,
-   "runtimeMin": 95,
-   "ageRating": "16",
-   "director": "Paprika Steen",
-   "distributor": "Cirko Film",
-   "imdbId": "tt38285001",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3928&ext=jpg&th=main_premier",
-   "genres": []
   }
  },
  "https://cinemamom.hu/film/jumanji-a-nagy-szokes-1121": {
@@ -627,6 +567,33 @@
    "distributor": "Cirko Film",
    "imdbId": "tt25399154",
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=4351&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://gobudamozi.hu/film/holnemvolt-kapitany-kalandjai-babszinhaz-878": {
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2027,
+   "director": "Völgyhajó bábszínház",
+   "ageRating": null,
+   "ageText": "A tartalom nem rendelkezik korhatár besorolással",
+   "runtimeMin": 60,
+   "posterUrl": "https://gobudamozi.hu/cache/images/878/poster_540x800.jpg?1783280563",
+   "genres": []
+  }
+ },
+ "https://www.cirkogejzir.hu/filmek/nyar/613/": {
+  "fetchedAt": "2026-12-30T20:48:48.636Z",
+  "data": {
+   "originalTitle": "Leto",
+   "year": 2018,
+   "runtimeMin": 126,
+   "ageRating": "12",
+   "director": "Kyrill Szerebrennyikov",
+   "distributor": "Mozinet",
+   "imdbId": "tt7342838",
+   "stillUrl": "https://www.cirkogejzir.hu/image/?id=1596&ext=jpg&th=main_premier",
    "genres": []
   }
  }
