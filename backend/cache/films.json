@@ -69,20 +69,6 @@
    "genres": []
   }
  },
- "https://www.cirkogejzir.hu/filmek/vilma-es-a-ferfiak/1044/": {
-  "fetchedAt": "2026-12-29T21:18:07.670Z",
-  "data": {
-   "originalTitle": "Tre menn til Vilma",
-   "year": 2024,
-   "runtimeMin": 92,
-   "ageRating": "12",
-   "director": "Charlotte Blom",
-   "distributor": "Cirko Film",
-   "imdbId": "tt32766835",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3534&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://cinemamom.hu/film/karacsonyra-megjovok-1117": {
   "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
@@ -160,20 +146,6 @@
    "distributor": "Cirko Film",
    "imdbId": "tt38783328",
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=4462&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
- "https://www.cirkogejzir.hu/filmek/szerelmem-marokko/1177/": {
-  "fetchedAt": "2026-12-28T16:41:04.874Z",
-  "data": {
-   "originalTitle": "Calle Málaga",
-   "year": 2025,
-   "runtimeMin": 116,
-   "ageRating": "16",
-   "director": "Maryam Touzani",
-   "distributor": "Cirko Film",
-   "imdbId": "tt32429174",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4053&ext=jpg&th=main_premier",
    "genres": []
   }
  },
