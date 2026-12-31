@@ -136,7 +136,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/szep-uj-szerelem/1258/": {
-  "fetchedAt": "2026-12-28T16:41:04.874Z",
+  "fetchedAt": "2026-12-31T22:40:10.322Z",
   "data": {
    "originalTitle": "Brave New Love",
    "year": 2026,
@@ -146,20 +146,6 @@
    "distributor": "Cirko Film",
    "imdbId": "tt38783328",
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=4462&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
- "https://www.cirkogejzir.hu/filmek/argentin-tortenetek/1218/": {
-  "fetchedAt": "2026-12-28T16:41:04.874Z",
-  "data": {
-   "originalTitle": "Homo Argentum",
-   "year": 2025,
-   "runtimeMin": 98,
-   "ageRating": "16",
-   "director": "Mariano Cohn és Gastón Duprat",
-   "distributor": "Cirko Film",
-   "imdbId": "tt34996428",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=4258&ext=jpg&th=main_premier",
    "genres": []
   }
  },
@@ -269,7 +255,7 @@
   }
  },
  "https://gobudamozi.hu/film/angry-birds-3-a-film-962": {
-  "fetchedAt": "2026-12-28T16:41:04.874Z",
+  "fetchedAt": "2026-12-31T22:40:10.322Z",
   "data": {
    "originalTitle": "Angry Birds 3",
    "year": 2026,
@@ -314,7 +300,7 @@
   }
  },
  "https://cinemamom.hu/film/jumanji-a-nagy-szokes-1121": {
-  "fetchedAt": "2026-12-28T16:41:04.874Z",
+  "fetchedAt": "2026-12-31T22:40:10.322Z",
   "data": {
    "originalTitle": "Jumanji: Open World",
    "year": 2026,
@@ -330,7 +316,7 @@
   }
  },
  "https://cinemamom.hu/film/hexe-a-varazslat-birodalma-1115": {
-  "fetchedAt": "2026-12-28T16:41:04.874Z",
+  "fetchedAt": "2026-12-31T22:40:10.322Z",
   "data": {
    "originalTitle": "Hexed",
    "year": 2026,
@@ -473,7 +459,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/kiki-a-csoportban/1186/": {
-  "fetchedAt": "2026-12-28T16:41:04.874Z",
+  "fetchedAt": "2026-12-31T22:40:10.322Z",
   "data": {
    "originalTitle": null,
    "year": 2010,
