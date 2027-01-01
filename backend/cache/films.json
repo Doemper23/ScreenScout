@@ -269,20 +269,6 @@
    ]
   }
  },
- "https://www.cirkogejzir.hu/filmek/a-hajfonat/1084/": {
-  "fetchedAt": "2026-12-29T21:18:07.670Z",
-  "data": {
-   "originalTitle": "The Braid",
-   "year": 2023,
-   "runtimeMin": 121,
-   "ageRating": "12",
-   "director": "Laetitia Colombani",
-   "distributor": "Cirko Film",
-   "imdbId": "tt19894774",
-   "stillUrl": "https://www.cirkogejzir.hu/image/?id=3677&ext=jpg&th=main_premier",
-   "genres": []
-  }
- },
  "https://gobudamozi.hu/film/jumanji-a-nagy-szokes-961": {
   "fetchedAt": "2026-12-30T20:48:48.636Z",
   "data": {
@@ -333,7 +319,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/akkor-ejjel/833/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": "La nuit du 12 / The Night of the 12th",
    "year": 2022,
@@ -347,7 +333,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/fekete-kutya/1103/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": "Gouzhen / Black Dog",
    "year": 2024,
@@ -361,7 +347,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/kafarnaum-a-remeny-utja/612/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": "Capharnaüm",
    "year": 2018,
@@ -375,7 +361,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/volt-egyszer-egy-nyar/988/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": "Aftersun",
    "year": 2022,
@@ -389,7 +375,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/ha-tudnek-beled-rugnek/1204/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": "If I Had Legs I'd Kick You",
    "year": 2025,
@@ -403,7 +389,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/bird/1214/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": "Bird",
    "year": 2024,
@@ -417,7 +403,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/fiume-vagy-halal/1202/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": "Fiume o morte!",
    "year": 2025,
@@ -473,7 +459,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/szenvedelyes-szomszedok/649/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": "Sentimental",
    "year": 2020,
@@ -487,7 +473,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/parhuzamos-tortenetek/1234/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": "Histoires parallèles / Parallel Tales",
    "year": 2026,
@@ -501,7 +487,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/foldszint/1233/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": null,
    "year": 2026,
@@ -515,7 +501,7 @@
   }
  },
  "https://www.cirkogejzir.hu/filmek/rose/1239/": {
-  "fetchedAt": "2026-12-29T01:05:59.493Z",
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
   "data": {
    "originalTitle": "Rose",
    "year": 2026,
@@ -552,6 +538,34 @@
    "distributor": "Mozinet",
    "imdbId": "tt7342838",
    "stillUrl": "https://www.cirkogejzir.hu/image/?id=1596&ext=jpg&th=main_premier",
+   "genres": []
+  }
+ },
+ "https://cinemamom.hu/film/exhibition-egy-zseni-latomasai-hieronymus-bosch-kulonos-vilaga-382": {
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
+  "data": {
+   "originalTitle": "Exhibition: The Curious World of Hieronymus Bosch",
+   "year": 2027,
+   "director": "David Bickerstaff",
+   "ageRating": "12",
+   "ageText": "Tizenkét éven aluliak számára nem ajánlott",
+   "runtimeMin": 87,
+   "posterUrl": "https://cinemamom.hu/cache/images/382/poster_540x800.jpg?1797364806",
+   "genres": [
+    "Dokumentumfilm"
+   ]
+  }
+ },
+ "https://gobudamozi.hu/film/a-telhetetlen-mehecske-babszinhaz-311": {
+  "fetchedAt": "2027-01-01T14:58:06.762Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2027,
+   "director": "Habakuk bábszínház",
+   "ageRating": null,
+   "ageText": "A tartalom nem rendelkezik korhatár besorolással",
+   "runtimeMin": 50,
+   "posterUrl": "https://gobudamozi.hu/cache/images/311/poster_540x800.jpg?1783351817",
    "genres": []
   }
  }
