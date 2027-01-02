@@ -568,5 +568,31 @@
    "posterUrl": "https://gobudamozi.hu/cache/images/311/poster_540x800.jpg?1783351817",
    "genres": []
   }
+ },
+ "https://cinemamom.hu/film/a-makktunder-csodai-babszinhaz-256": {
+  "fetchedAt": "2027-01-02T13:44:49.607Z",
+  "data": {
+   "originalTitle": "A Makktündér csodái",
+   "year": 2027,
+   "director": "Niklesz Ildikó, Ametist Bábszínház",
+   "ageRating": null,
+   "ageText": "A tartalom nem rendelkezik korhatár besorolással",
+   "runtimeMin": 50,
+   "posterUrl": "https://cinemamom.hu/cache/images/256/poster_540x800.jpg?1783339449",
+   "genres": []
+  }
+ },
+ "https://gobudamozi.hu/film/mesel-az-erdo-babszinhaz-879": {
+  "fetchedAt": "2027-01-02T13:44:49.607Z",
+  "data": {
+   "originalTitle": null,
+   "year": 2027,
+   "director": "Völgyhajó bábszínház",
+   "ageRating": null,
+   "ageText": "A tartalom nem rendelkezik korhatár besorolással",
+   "runtimeMin": 60,
+   "posterUrl": "https://gobudamozi.hu/cache/images/879/poster_540x800.jpg?1783277390",
+   "genres": []
+  }
  }
 }
